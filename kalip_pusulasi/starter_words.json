@@ -1,0 +1,364 @@
+[
+  {
+    "term": "despite",
+    "meaning": "…-e rağmen",
+    "explanation": "Ardından isim, -ing veya “what you think” gibi bir yapı gelir.",
+    "example": "Despite the rain, we went out.",
+    "translation": "Yağmura rağmen dışarı çıktık.",
+    "aliases": []
+  },
+  {
+    "term": "as well",
+    "meaning": "de / da; ayrıca",
+    "explanation": "Genellikle cümlenin sonunda kullanılır.",
+    "example": "I watch movies as well.",
+    "translation": "Film de izliyorum.",
+    "aliases": []
+  },
+  {
+    "term": "instead of",
+    "meaning": "… yerine",
+    "explanation": "Ardından isim veya -ing gelir.",
+    "example": "I walked instead of driving.",
+    "translation": "Araba kullanmak yerine yürüdüm.",
+    "aliases": []
+  },
+  {
+    "term": "from scratch",
+    "meaning": "sıfırdan",
+    "explanation": "Bir şeyi en baştan yapmayı anlatır.",
+    "example": "We built it from scratch.",
+    "translation": "Onu sıfırdan yaptık.",
+    "aliases": []
+  },
+  {
+    "term": "take a look",
+    "meaning": "bir göz atmak",
+    "explanation": "Bir şeyi kısaca incelemek. Nesne eklemek için at kullanılır.",
+    "example": "Take a look at this.",
+    "translation": "Şuna bir göz at.",
+    "aliases": []
+  },
+  {
+    "term": "get his hands on",
+    "meaning": "ele geçirmek / elde etmek",
+    "explanation": "Bir şeyi bulup elde edebilmek; zamir kişiye göre değişir.",
+    "example": "He wants to get his hands on that book.",
+    "translation": "O kitabı ele geçirmek istiyor.",
+    "aliases": [
+      "get my hands on",
+      "get your hands on",
+      "get her hands on",
+      "get our hands on",
+      "get their hands on",
+      "got his hands on",
+      "got my hands on",
+      "gets his hands on"
+    ]
+  },
+  {
+    "term": "would say",
+    "meaning": "bence / derdim ki",
+    "explanation": "Bir görüşü daha yumuşak biçimde belirtir.",
+    "example": "I would say it is useful.",
+    "translation": "Bence faydalı.",
+    "aliases": []
+  },
+  {
+    "term": "would like to",
+    "meaning": "… yapmak isterim",
+    "explanation": "Bir isteği kibarca belirtir. Ardından fiilin yalın hâli gelir.",
+    "example": "I would like to learn more.",
+    "translation": "Daha fazlasını öğrenmek isterim.",
+    "aliases": []
+  },
+  {
+    "term": "although",
+    "meaning": "… olmasına rağmen",
+    "explanation": "Ardından özne ve fiil içeren bir cümle gelir.",
+    "example": "Although I was tired, I studied.",
+    "translation": "Yorgun olmama rağmen çalıştım.",
+    "aliases": []
+  },
+  {
+    "term": "even though",
+    "meaning": "… olmasına rağmen",
+    "explanation": "Beklentinin tersine bir durumu vurgular.",
+    "example": "Even though it was late, he called.",
+    "translation": "Geç olmasına rağmen aradı.",
+    "aliases": []
+  },
+  {
+    "term": "however",
+    "meaning": "ancak / bununla birlikte",
+    "explanation": "Önceki fikirle karşıtlık kurar.",
+    "example": "It was hard. However, I finished it.",
+    "translation": "Zordu. Ancak bitirdim.",
+    "aliases": []
+  },
+  {
+    "term": "nonetheless",
+    "meaning": "yine de / buna rağmen",
+    "explanation": "Önceki duruma rağmen sonucu belirtir.",
+    "example": "It was difficult. Nonetheless, we tried.",
+    "translation": "Zordu. Yine de denedik.",
+    "aliases": []
+  },
+  {
+    "term": "apparently",
+    "meaning": "görünüşe göre / anlaşılan",
+    "explanation": "Duyduğun veya gözlemlediğin bilgiye dayanır.",
+    "example": "Apparently, he is busy.",
+    "translation": "Anlaşılan meşgul.",
+    "aliases": []
+  },
+  {
+    "term": "remorse",
+    "meaning": "vicdan azabı / derin pişmanlık",
+    "explanation": "Genellikle yanlış bir davranıştan duyulan pişmanlık.",
+    "example": "He felt remorse.",
+    "translation": "Vicdan azabı duydu.",
+    "aliases": []
+  },
+  {
+    "term": "emptiness",
+    "meaning": "boşluk",
+    "explanation": "Fiziksel veya duygusal boşluk.",
+    "example": "She felt a sense of emptiness.",
+    "translation": "Bir boşluk hissi yaşadı.",
+    "aliases": []
+  },
+  {
+    "term": "circumstances",
+    "meaning": "koşullar / şartlar",
+    "explanation": "Bir olayın çevresindeki durumu anlatır.",
+    "example": "The circumstances have changed.",
+    "translation": "Koşullar değişti.",
+    "aliases": []
+  },
+  {
+    "term": "at once",
+    "meaning": "hemen / aynı anda",
+    "explanation": "Anlamı bağlama göre değişir.",
+    "example": "Come here at once.",
+    "translation": "Hemen buraya gel.",
+    "aliases": []
+  },
+  {
+    "term": "suited",
+    "meaning": "uygun",
+    "explanation": "Sıklıkla suited to/for biçiminde kullanılır.",
+    "example": "This job is suited to me.",
+    "translation": "Bu iş bana uygun.",
+    "aliases": []
+  },
+  {
+    "term": "beset",
+    "meaning": "kuşatmak / sıkıntıya sokmak",
+    "explanation": "Be beset by/with: sorunlarla boğuşmak.",
+    "example": "The project was beset by problems.",
+    "translation": "Proje sorunlarla boğuşuyordu.",
+    "aliases": []
+  },
+  {
+    "term": "presume",
+    "meaning": "varsaymak",
+    "explanation": "Yeterli kesinlik olmadan doğru kabul etmek.",
+    "example": "I presume you are ready.",
+    "translation": "Hazır olduğunu varsayıyorum.",
+    "aliases": []
+  },
+  {
+    "term": "ancient",
+    "meaning": "antik / çok eski",
+    "explanation": "Çok eski zamanlara ait şeyler.",
+    "example": "This is an ancient city.",
+    "translation": "Burası antik bir şehir.",
+    "aliases": []
+  },
+  {
+    "term": "came over",
+    "meaning": "geldi / uğradı",
+    "explanation": "Come over: birinin bulunduğu yere gelmek; başka anlamları da vardır.",
+    "example": "He came over for dinner.",
+    "translation": "Akşam yemeği için bize geldi.",
+    "aliases": [
+      "come over",
+      "comes over"
+    ]
+  },
+  {
+    "term": "accurately",
+    "meaning": "doğru / isabetli biçimde",
+    "explanation": "Bir işi hata yapmadan yapmayı anlatır.",
+    "example": "Please describe it accurately.",
+    "translation": "Lütfen onu doğru biçimde tarif et.",
+    "aliases": []
+  },
+  {
+    "term": "bow",
+    "meaning": "eğilerek selam vermek; yay; fiyonk",
+    "explanation": "Çok anlamlıdır. Selam vermek anlamında /baʊ/, yay anlamında /boʊ/ okunur.",
+    "example": "They bow to the teacher.",
+    "translation": "Öğretmene eğilerek selam verirler.",
+    "aliases": []
+  },
+  {
+    "term": "grateful",
+    "meaning": "minnettar",
+    "explanation": "Birine to, bir şey için for kullanılır.",
+    "example": "I am grateful for your help.",
+    "translation": "Yardımın için minnettarım.",
+    "aliases": []
+  },
+  {
+    "term": "accomplish",
+    "meaning": "başarmak / tamamlamak",
+    "explanation": "Bir hedefi veya işi başarıyla bitirmek.",
+    "example": "We accomplished our goal.",
+    "translation": "Hedefimize ulaştık.",
+    "aliases": [
+      "accomplished",
+      "accomplishing",
+      "accomplishes"
+    ]
+  },
+  {
+    "term": "dig into",
+    "meaning": "derinlemesine incelemek",
+    "explanation": "Bir konu veya veriyi ayrıntılı araştırmak.",
+    "example": "Let us dig into the data.",
+    "translation": "Verileri derinlemesine inceleyelim.",
+    "aliases": [
+      "dug into",
+      "digging into",
+      "digs into"
+    ]
+  },
+  {
+    "term": "figure out",
+    "meaning": "çözmek / anlamak",
+    "explanation": "Düşünerek veya araştırarak bir sonuca varmak.",
+    "example": "I need to figure out the problem.",
+    "translation": "Sorunu çözmem gerekiyor.",
+    "aliases": [
+      "figured out",
+      "figuring out",
+      "figures out"
+    ]
+  },
+  {
+    "term": "give up",
+    "meaning": "vazgeçmek",
+    "explanation": "Bir işi yapmayı veya denemeyi bırakmak.",
+    "example": "I will not give up.",
+    "translation": "Vazgeçmeyeceğim.",
+    "aliases": [
+      "gave up",
+      "giving up",
+      "gives up"
+    ]
+  },
+  {
+    "term": "look forward to",
+    "meaning": "dört gözle beklemek",
+    "explanation": "Buradaki to edattır; ardından isim veya -ing gelir.",
+    "example": "I look forward to meeting you.",
+    "translation": "Seninle tanışmayı dört gözle bekliyorum.",
+    "aliases": [
+      "looking forward to"
+    ]
+  },
+  {
+    "term": "used to",
+    "meaning": "eskiden … yapardım",
+    "explanation": "Geçmişteki alışkanlık. Be used to ise alışkın olmak demektir.",
+    "example": "I used to play every day.",
+    "translation": "Eskiden her gün oynardım.",
+    "aliases": []
+  },
+  {
+    "term": "in order to",
+    "meaning": "… yapmak için",
+    "explanation": "Amaç belirtir; ardından fiilin yalın hâli gelir.",
+    "example": "I study in order to improve.",
+    "translation": "Gelişmek için çalışıyorum.",
+    "aliases": []
+  },
+  {
+    "term": "because of",
+    "meaning": "… yüzünden / nedeniyle",
+    "explanation": "Ardından isim veya isim öbeği gelir.",
+    "example": "We stayed home because of the rain.",
+    "translation": "Yağmur nedeniyle evde kaldık.",
+    "aliases": []
+  },
+  {
+    "term": "as soon as",
+    "meaning": "… olur olmaz",
+    "explanation": "Bir olayın hemen ardından diğerinin olması.",
+    "example": "Call me as soon as you arrive.",
+    "translation": "Varır varmaz beni ara.",
+    "aliases": []
+  },
+  {
+    "term": "even if",
+    "meaning": "… olsa bile",
+    "explanation": "Gerçekleşmesi kesin olmayan bir koşulu anlatır.",
+    "example": "I will go even if it rains.",
+    "translation": "Yağmur yağsa bile gideceğim.",
+    "aliases": []
+  },
+  {
+    "term": "as long as",
+    "meaning": "… sürece",
+    "explanation": "Bir koşulun devam etmesine bağlılık belirtir.",
+    "example": "You can stay as long as you are quiet.",
+    "translation": "Sessiz olduğun sürece kalabilirsin.",
+    "aliases": []
+  },
+  {
+    "term": "end up",
+    "meaning": "sonunda … olmak / yapmak",
+    "explanation": "Sıklıkla end up + -ing kullanılır.",
+    "example": "We ended up staying home.",
+    "translation": "Sonunda evde kaldık.",
+    "aliases": [
+      "ended up",
+      "ends up",
+      "ending up"
+    ]
+  },
+  {
+    "term": "deal with",
+    "meaning": "ilgilenmek / başa çıkmak",
+    "explanation": "Bir durumu veya sorunu ele almak.",
+    "example": "I can deal with this problem.",
+    "translation": "Bu sorunla başa çıkabilirim.",
+    "aliases": [
+      "dealt with",
+      "dealing with",
+      "deals with"
+    ]
+  },
+  {
+    "term": "rely on",
+    "meaning": "güvenmek / bel bağlamak",
+    "explanation": "Birinin veya bir şeyin desteğine güvenmek.",
+    "example": "You can rely on me.",
+    "translation": "Bana güvenebilirsin.",
+    "aliases": [
+      "relies on",
+      "relied on",
+      "relying on"
+    ]
+  },
+  {
+    "term": "so far",
+    "meaning": "şimdiye kadar",
+    "explanation": "Başlangıçtan şu ana kadarki durumu anlatır.",
+    "example": "So far, everything is fine.",
+    "translation": "Şimdiye kadar her şey yolunda.",
+    "aliases": []
+  }
+]

@@ -1,0 +1,4 @@
+PySide6-Essentials==6.8.3
+pyobjc-framework-Vision>=10.3,<12; sys_platform == "darwin"
+pyobjc-framework-ScreenCaptureKit>=10.3,<12; sys_platform == "darwin"
+pyobjc-framework-Quartz>=10.3,<12; sys_platform == "darwin"
