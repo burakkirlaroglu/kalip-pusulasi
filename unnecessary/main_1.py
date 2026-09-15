@@ -56,13 +56,21 @@ QScrollArea#subtitleArea {
 """
 
 
-def highlighted_subtitle(text, words):
-    """Yalnızca eşleşen metni vurgula; HTML içeriğini güvenle kaçır."""
-    text = text.replace("’", "'").replace("‘", "'")
+def highlighted_subtitle(text, words=None):
+    if words is None:
+        words = []
+    elif hasattr(words, "term"):
+        words = [words]
+
     spans = []
+    cleaned = text.replace("’", "'").replace("‘", "'")
 
     for word in words:
-        if word.known:
+        if re.match(
+            r"^(?:at|to|for|by|with)\s*\+",
+            word.term.strip(),
+            re.I,
+        ):
             continue
 
         for phrase in [word.term, *word.aliases]:
@@ -71,34 +79,41 @@ def highlighted_subtitle(text, words):
                 continue
 
             pattern = r"\s+".join(
-                re.escape(part) for part in phrase.split()
+                re.escape(token) for token in phrase.split()
             )
-            pattern = rf"(?<!\w){pattern}(?!\w)"
 
-            for match in re.finditer(pattern, text, re.IGNORECASE):
-                spans.append((match.start(), match.end()))
+            for match in re.finditer(
+                r"(?<!\w)" + pattern + r"(?!\w)",
+                cleaned,
+                re.I,
+            ):
+                spans.append(match.span())
 
-    # İç içe geçen kalıpların vurgularını birleştir.
     merged = []
+
     for start, end in sorted(spans):
-        if merged and start < merged[-1][1]:
-            merged[-1] = (merged[-1][0], max(end, merged[-1][1]))
+        if merged and start <= merged[-1][1]:
+            merged[-1] = (
+                merged[-1][0],
+                max(merged[-1][1], end),
+            )
         else:
             merged.append((start, end))
 
-    pieces = []
+    parts = []
     cursor = 0
+
     for start, end in merged:
-        pieces.append(html.escape(text[cursor:start]))
-        pieces.append(
-            '<span style="color:#f6c85f;font-weight:700;">'
+        parts.append(html.escape(text[cursor:start]))
+        parts.append(
+            '<span style="color:#f6c85f; font-weight:700;">'
             + html.escape(text[start:end])
             + "</span>"
         )
         cursor = end
 
-    pieces.append(html.escape(text[cursor:]))
-    return "".join(pieces).replace("\n", "<br>")
+    parts.append(html.escape(text[cursor:]))
+    return "".join(parts).replace("\n", "<br>")
 
 
 def subtitle_panel():

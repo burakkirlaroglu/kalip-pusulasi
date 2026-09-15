@@ -48,11 +48,76 @@ class Word:
 
 
 def match_words(text: str, words: list[Word]) -> list[Word]:
-    haystack = " " + normalize(text) + " "
-    matches = [w for w in words if not w.known and any(
-        " " + normalize(alias) + " " in haystack for alias in [w.term, *w.aliases]
-    )]
-    return sorted(matches, key=lambda w: len(w.term), reverse=True)
+    def clean(value):
+        return value.replace("’", "'").replace("‘", "'")
+
+    text = clean(text)
+    candidates = []
+
+    for word in words:
+        # Bağlamsal kullanım kartlarını artık eşleştirme.
+        if re.match(
+            r"^(?:at|to|for|by|with)\s*\+",
+            word.term.strip(),
+            re.I,
+        ):
+            continue
+
+        for phrase in [word.term, *word.aliases]:
+            phrase = clean(phrase).strip()
+            if not phrase:
+                continue
+
+            pattern = r"\s+".join(
+                re.escape(token) for token in phrase.split()
+            )
+
+            for match in re.finditer(
+                r"(?<!\w)" + pattern + r"(?!\w)",
+                text,
+                re.I,
+            ):
+                candidates.append((
+                    match.start(),
+                    match.end(),
+                    word,
+                ))
+
+    # Uzun sabit kalıplar, içlerindeki tek kelimeden önce gelir.
+    chosen = []
+
+    for start, end, word in sorted(
+        candidates,
+        key=lambda item: (
+            -(item[1] - item[0]),
+            item[0],
+            item[2].term,
+        ),
+    ):
+        if any(
+            start < old_end and old_start < end
+            for old_start, old_end, _ in chosen
+        ):
+            continue
+
+        chosen.append((start, end, word))
+
+    result = []
+    seen = set()
+
+    for start, end, word in sorted(
+        chosen,
+        key=lambda item: item[0],
+    ):
+        key = word.id if word.id else word.term.casefold()
+
+        if word.known or key in seen:
+            continue
+
+        seen.add(key)
+        result.append(word)
+
+    return result
 
 
 @dataclass(frozen=True)
@@ -97,10 +162,7 @@ def parse_subtitles(text: str) -> list[Cue]:
 
 
 class MatchQueue:
-    """Kalıpları cümledeki sırayla gösterir; bekleyen kartları silmez."""
-
     def __init__(self, cooldown=None, dwell=12, ttl=None):
-        # cooldown ve ttl eski çağrılarla uyumluluk için tutuluyor.
         self.dwell = dwell
         self.reset()
 
@@ -112,7 +174,6 @@ class MatchQueue:
     def feed(self, text, words, now):
         normalized = normalize(text)
 
-        # Aynı altyazının tekrar tekrar okunması kuyruğu çoğaltmasın.
         if normalized == self.last_text:
             return
 
@@ -121,34 +182,15 @@ class MatchQueue:
         if not normalized:
             return
 
-        haystack = " " + normalized + " "
-        matches = match_words(text, words)
-
-        def position(word):
-            positions = []
-
-            for phrase in [word.term, *word.aliases]:
-                phrase = normalize(phrase)
-                if not phrase:
-                    continue
-
-                index = haystack.find(" " + phrase + " ")
-                if index >= 0:
-                    positions.append(index)
-
-            # Aynı yerde başlayan kalıplarda uzun olan önce gelsin.
-            return (
-                min(positions) if positions else math.inf,
-                -len(word.term),
-            )
-
-        for word in sorted(matches, key=position):
-            # Her karta, geçtiği cümleyi de birlikte bağla.
+        # Matcher zaten cümledeki sırayla döndürüyor.
+        for word in match_words(text, words):
             self.pending.append((word, text, now))
 
     def pop(self, now, active_ids):
-        # Sonradan silinen veya "Biliyorum" yapılan kartları atla.
-        while self.pending and self.pending[0][0].id not in active_ids:
+        while (
+            self.pending
+            and self.pending[0][0].id not in active_ids
+        ):
             self.pending.popleft()
 
         if not self.pending:
@@ -201,3 +243,81 @@ def parse_bulk(text: str) -> list[Word]:
     if len(result) > 5000:
         raise ValueError("Tek seferde en fazla 5000 kart ekleyebilirsin.")
     return result
+
+
+def clean(text):
+    # Karakter sayısı değişmez: konumlar orijinal metne aittir.
+    return text.replace("’", "'").replace("‘", "'")
+
+
+def text_key(text):
+    return re.sub(r"\s+", " ", clean(text)).strip()
+
+
+@dataclass(frozen=True)
+class Match:
+    word: object
+    start: int
+    end: int
+
+
+def find_matches(text, words):
+    """Uzun kalıp öncelikli, çakışmasız bütün kullanım yerleri."""
+    prepared = clean(text)
+    candidates = []
+    seen = set()
+
+    for word in words:
+        # Eski semantic kartları literal matcher'a sokma.
+        if re.match(
+            r"^(?:at|to|for|by|with)\s*\+",
+            word.term.strip(),
+            re.I,
+        ):
+            continue
+
+        for phrase in [word.term, *(word.aliases or [])]:
+            phrase = clean(phrase).strip()
+            if not phrase:
+                continue
+
+            pattern = r"\s+".join(
+                re.escape(token) for token in phrase.split()
+            )
+
+            for found in re.finditer(
+                r"(?<!\w)" + pattern + r"(?!\w)",
+                prepared,
+                re.I,
+            ):
+                key = (word.id, found.start(), found.end())
+                if key in seen:
+                    continue
+                seen.add(key)
+                candidates.append(
+                    Match(word, found.start(), found.end())
+                )
+
+    chosen = []
+
+    for match in sorted(
+        candidates,
+        key=lambda item: (
+            -(item.end - item.start),
+            item.start,
+            item.word.id,
+        ),
+    ):
+        if any(
+            match.start < old.end and old.start < match.end
+            for old in chosen
+        ):
+            continue
+        chosen.append(match)
+
+    # Biliyorum filtresi burada uygulanmaz.
+    # Bu kartların occurrence'ları da saklanır.
+    return sorted(
+        chosen,
+        key=lambda item: (item.start, item.end, item.word.id),
+    )
