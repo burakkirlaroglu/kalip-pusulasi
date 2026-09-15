@@ -293,7 +293,7 @@ self.word_status.setText(
 
     print("JSON kart editörü eklendi.")
     print(f"Kod yedeği: {backup}")
-    print("main_guncel.py ile uygulamayı yeniden aç.")
+    print("main.py ile uygulamayı yeniden aç.")
     print("Kelimelerim → JSON yapıştır → JSON kartlarını kaydet")
 
 

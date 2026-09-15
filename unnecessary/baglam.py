@@ -855,7 +855,7 @@ def main():
 
     print("Güncelleme tamamlandı.")
     print(f"Kod yedeği: {backup}")
-    print("Şimdi main_guncel.py dosyasını çalıştır.")
+    print("Şimdi main.py dosyasını çalıştır.")
     print("Menü: Bağlamlar → Film bağlamlarını aç")
     print("Mevcut veritabanı ve occurrence kayıtları silinmedi.")
 
