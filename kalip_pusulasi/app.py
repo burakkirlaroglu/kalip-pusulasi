@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+from .ai_analysis import NullAiAnalyzer
 from .contexts_window import ContextWindow
 
 import html
@@ -7,6 +8,7 @@ import sys
 import time
 from pathlib import Path
 
+from dotenv import load_dotenv
 from PySide6.QtCore import QObject, QThread, QTimer, Qt, Signal, Slot
 from PySide6.QtGui import QFont, QPixmap
 from PySide6.QtWidgets import (
@@ -35,7 +37,17 @@ from PySide6.QtWidgets import (
     QWidget,
 )
 
+from .ai_providers import (
+    AIAnalysisService,
+    AIAnalysisWorker,
+    AIProviderError,
+    CONTEXT_PROMPT_VERSION,
+    ContextAnalysisRequest,
+    compute_cache_key,
+    result_from_cache,
+)
 from .core import (
+    FAMILY_ROLES,
     RecallDeck,
     Word,
     format_time,
@@ -43,10 +55,23 @@ from .core import (
     parse_bulk,
     parse_subtitles,
     parse_time,
+    text_key,
 )
 from .occurrence_tracker import OccurrenceTracker, find_matches
 from .storage import Store
+from .study_mode import StudyModeWindow
+from .vocabulary_lab import VocabularyLabTab
+from .widgets import Card, button, label, row
 from .worker import CaptureWorker
+
+
+def format_word_family(word_family: dict) -> str:
+    parts = [
+        f"{role}: {word_family[role]['term']}"
+        for role in FAMILY_ROLES
+        if word_family.get(role)
+    ]
+    return "Kelime ailesi — " + ", ".join(parts) if parts else ""
 
 
 STYLE = """
@@ -147,30 +172,6 @@ QSplitter::handle:vertical { background: #46515f; height: 6px; }
 """
 
 
-def label(text="", name=None):
-    widget = QLabel(text)
-    widget.setTextFormat(Qt.TextFormat.PlainText)
-    widget.setWordWrap(True)
-    if name:
-        widget.setObjectName(name)
-    return widget
-
-
-def button(text, handler, primary=False):
-    widget = QPushButton(text)
-    widget.clicked.connect(handler)
-    if primary:
-        widget.setObjectName("primary")
-    return widget
-
-
-def row(*widgets):
-    layout = QHBoxLayout()
-    for widget in widgets:
-        layout.addWidget(widget)
-    return layout
-
-
 def shortened(text, limit):
     text = " ".join(text.split())
     return text if len(text) <= limit else text[:limit - 1].rstrip() + "…"
@@ -209,82 +210,6 @@ def subtitle_panel():
     area.setMaximumHeight(190)
     area.setWidget(text)
     return area, text
-
-
-class Card(QFrame):
-    reveal = Signal()
-    known = Signal()
-    again = Signal()
-
-    def __init__(self):
-        super().__init__()
-        self.setObjectName("card")
-
-        layout = QVBoxLayout(self)
-        layout.setContentsMargins(22, 22, 22, 22)
-        layout.setSpacing(12)
-
-        self.tag = label("HATIRLAMA KARTIN")
-        self.term = label("", "term")
-        self.meaning = label("", "meaning")
-        self.explanation = label()
-        self.example = label()
-        self.translation = label()
-        self.quote = label()
-
-        for widget in (
-            self.tag,
-            self.term,
-            self.meaning,
-            self.explanation,
-            self.example,
-            self.translation,
-            self.quote,
-        ):
-            widget.setTextInteractionFlags(
-                Qt.TextInteractionFlag.TextSelectableByMouse
-            )
-            layout.addWidget(widget)
-
-        self.reveal_button = button("Anlamı göster", self.reveal.emit)
-        self.again_button = button("Tekrar", self.again.emit)
-        self.known_button = button("Biliyorum ✓", self.known.emit)
-
-        layout.addLayout(
-            row(self.reveal_button, self.again_button, self.known_button)
-        )
-        self.update_word(None, False, "")
-
-    def update_word(self, word, revealed, quote):
-        for widget in (
-            self.reveal_button,
-            self.again_button,
-            self.known_button,
-        ):
-            widget.setEnabled(word is not None)
-
-        self.term.setText(word.term if word else "Bir kalıp, yeni bir cümle.")
-
-        if word is None:
-            meaning = "Hızlı tekrar ile başla veya film penceresini seç."
-        elif revealed:
-            meaning = word.meaning or "Türkçe anlam henüz eklenmedi."
-        else:
-            meaning = "Türkçesi aklına geliyor mu?"
-
-        self.meaning.setText(meaning)
-        self.explanation.setText(
-            (word.explanation or "Açıklamayı Kelimelerim'den ekleyebilirsin.")
-            if word and revealed else ""
-        )
-        self.example.setText(word.example if word and revealed else "")
-        self.translation.setText(word.translation if word and revealed else "")
-        self.quote.setText(
-            f'Filmde: “{quote[:500]}”' if word and quote else ""
-        )
-        self.reveal_button.setText(
-            "Anlamı gizle" if revealed else "Anlamı göster"
-        )
 
 
 class QueuePreview(QFrame):
@@ -418,11 +343,19 @@ class MainWindow(QMainWindow):
         self.words = store.words()
         self.matcher = OccurrenceTracker(store, dwell=12)
         self.deck = RecallDeck()
+        self.ai_analyzer = NullAiAnalyzer()
+        self.ai_service = AIAnalysisService()
+        self._ai_in_flight = False
+        self._ai_thread = None
+        self._ai_worker = None
+        self._ai_pending = None
+        self._last_context_request = None
 
         self.current = None
         self.revealed = True
         self.quote = ""
         self.live_text = ""
+        self._previous_live_text = ""
         self.source = "idle"
         self._preview_state = None
 
@@ -446,6 +379,15 @@ class MainWindow(QMainWindow):
         self.resize(1100, 840)
         self.build_ui()
         self.floating = FloatingCard()
+        self.study_window = StudyModeWindow(self)
+        self.study_window.next_requested.connect(self.study_mode_next)
+        self.study_window.known_requested.connect(self.study_mode_known)
+        self.study_window.provider_changed.connect(self.on_ai_provider_changed)
+        self.study_window.analyze_requested.connect(self.on_ai_analyze_requested)
+        self.study_window.refresh_provider_status(
+            self.ai_service.all_statuses(),
+            self.store.get_setting("ai_provider", "ollama"),
+        )
 
         for card in (self.card, self.floating.card):
             card.reveal.connect(self.toggle_answer)
@@ -502,6 +444,8 @@ class MainWindow(QMainWindow):
         self.tabs.addTab(self.build_practice(), "Hızlı tekrar")
         self.tabs.addTab(self.build_vocabulary(), "Kelimelerim")
         self.tabs.addTab(self.build_subtitles(), "Altyazı dosyası")
+        self.vocabulary_lab = VocabularyLabTab(self.store)
+        self.tabs.addTab(self.vocabulary_lab, "Kelime Laboratuvarı")
         self.tabs.currentChanged.connect(self.tab_changed)
         columns.addWidget(self.tabs, 3)
 
@@ -514,6 +458,10 @@ class MainWindow(QMainWindow):
         scroll.setWidgetResizable(True)
         scroll.setWidget(self.card)
         right.addWidget(scroll, 1)
+
+        self.family_label = label("", "subtitle")
+        self.family_label.setVisible(False)
+        right.addWidget(self.family_label)
 
         self.tip = label(
             "Bir cümle de sen kur: Despite feeling tired, I studied English.",
@@ -562,6 +510,8 @@ class MainWindow(QMainWindow):
         self.stop_button = button("Durdur", self.stop_capture)
         self.stop_button.setEnabled(False)
         layout.addLayout(row(self.start_button, self.stop_button))
+
+        layout.addWidget(button("Tam Sayfa Çalış", self.show_study_mode))
 
         self.crop_label = label("Altyazı alanı: pencerenin alt %35'i")
         layout.addWidget(self.crop_label)
@@ -742,6 +692,8 @@ class MainWindow(QMainWindow):
         self.srt_button.setEnabled(False)
         layout.addWidget(self.srt_button)
 
+        layout.addWidget(button("Tam Sayfa Çalış", self.show_study_mode))
+
         self.clock = label("00:00:00", "title")
         self.clock.setAlignment(Qt.AlignmentFlag.AlignCenter)
         layout.addLayout(
@@ -772,21 +724,61 @@ class MainWindow(QMainWindow):
         for card in (self.card, self.floating.card):
             card.update_word(self.current, self.revealed, self.quote)
 
+        hint = (
+            format_word_family(self.current.word_family)
+            if self.current and self.revealed else ""
+        )
+        self.family_label.setVisible(bool(hint))
+        self.family_label.setText(hint)
+
     def render_subtitle(self):
+        has_text = bool(self.live_text.strip())
         content = (
             highlighted_subtitle(self.live_text, self.words)
-            if self.live_text.strip()
+            if has_text
             else "İngilizce altyazı burada görünecek."
         )
         self.large_subtitle.setText(content)
         self.floating.subtitle.setText(content)
+
+        previous_text, next_text = self._subtitle_neighbors()
+        self.study_window.set_subtitle_context(
+            previous_text,
+            content if has_text else "",
+            next_text,
+            self._subtitle_status_text(),
+        )
+
+    def _subtitle_neighbors(self):
+        if self.source == "srt" and self.cues:
+            position = self.position()
+            index = next(
+                (i for i, cue in enumerate(self.cues) if cue.start <= position < cue.end),
+                None,
+            )
+            if index is None:
+                return None, None
+            previous = self.cues[index - 1].text if index > 0 else None
+            following = self.cues[index + 1].text if index + 1 < len(self.cues) else None
+            return previous, following
+        if self.source == "capture":
+            return (self._previous_live_text or None), None
+        return None, None
+
+    def _subtitle_status_text(self):
+        if self.source == "capture":
+            return "Canlı izleme açık"
+        if self.source == "srt":
+            state = "oynatılıyor" if self.srt_playing else "duraklatıldı"
+            return f"Altyazı dosyası {state} · {format_time(self.position())}"
+        return "İzleme kapalı"
 
     def refresh_queue_preview(self):
         active = {w.id: w for w in self.words if not w.known}
         upcoming = []
         count = 0
 
-        for queued_word, sentence, queued_at in self.matcher.pending:
+        for queued_word, *_rest in self.matcher.pending:
             word = active.get(queued_word.id)
             if word is None:
                 continue
@@ -963,6 +955,10 @@ class MainWindow(QMainWindow):
                 for column, text in enumerate(values):
                     item = QTableWidgetItem(text)
                     item.setData(Qt.ItemDataRole.UserRole, word.id)
+                    if column == 0:
+                        hint = format_word_family(word.word_family)
+                        if hint:
+                            item.setToolTip(hint)
                     self.table.setItem(index, column, item)
         finally:
             self.table.blockSignals(False)
@@ -1053,6 +1049,7 @@ class MainWindow(QMainWindow):
             fields = (
                 "term", "meaning", "explanation",
                 "example", "translation", "aliases", "known",
+                "category", "is_phrase", "word_family", "related_usages",
             )
             allowed = set(fields) | {"id"}
             seen = set()
@@ -1088,6 +1085,11 @@ class MainWindow(QMainWindow):
                 if "known" in item and not isinstance(item["known"], bool):
                     raise ValueError(
                         f"{term}: known alanı true veya false olmalı."
+                    )
+
+                if "is_phrase" in item and not isinstance(item["is_phrase"], bool):
+                    raise ValueError(
+                        f"{term}: is_phrase alanı true veya false olmalı."
                     )
 
                 old = existing.get(key)
@@ -1244,9 +1246,11 @@ class MainWindow(QMainWindow):
         self.token += 1
         self.source = "capture"
         self.matcher.reset()
+        self.study_window.controller.reset()
         self.last_readable = time.monotonic()
         self.last_capture = 0.0
         self.live_text = ""
+        self._previous_live_text = ""
         self.start_button.setEnabled(False)
         self.stop_button.setEnabled(True)
         self.capture_status.setText("Takip açık. İlk altyazı bekleniyor…")
@@ -1260,6 +1264,7 @@ class MainWindow(QMainWindow):
             self.matcher.reset()
             self.matcher.end_live_source()
             self.live_text = ""
+            self._previous_live_text = ""
             self.quote = ""
             self.capture_status.setText("Ekran takibi durduruldu.")
             self.preview.clear()
@@ -1331,6 +1336,8 @@ class MainWindow(QMainWindow):
                 )
 
             self.matcher.feed(text, self.words, now)
+            if self.live_text.strip() and text_key(text) != text_key(self.live_text):
+                self._previous_live_text = self.live_text
             self.live_text = text
             self.render_subtitle()
             self.refresh_queue_preview()
@@ -1396,6 +1403,7 @@ class MainWindow(QMainWindow):
             self.stop_capture()
             self.stop_auto()
             self.pause_srt()
+            self.study_window.controller.reset()
             self.cues = cues
             self.subtitle_source_id = source_id
             self._srt_processed.clear()
@@ -1510,12 +1518,154 @@ class MainWindow(QMainWindow):
                     {word.id for word in self.words if not word.known},
                 )
                 if match:
-                    self.display(match[0], match[1])
+                    word, quote, match_start, match_end = match
+                    self.display(word, quote)
+                    request = self._build_context_request(word, quote, match_start, match_end)
+                    self._last_context_request = request
+                    self.study_window.note_background_hit(word, request)
 
         except Exception as error:
             self.tracking_error(error)
 
         self.refresh_queue_preview()
+
+    def _build_context_request(self, word, quote, match_start=-1, match_end=-1):
+        """Freeze the previous/current/next subtitle (and the exact matched
+        span already known by the matcher) at this exact moment — reused by
+        AI context analysis later, even if the live subtitle has since moved
+        on. `match_start`/`match_end` come straight from OccurrenceTracker's
+        queue (ultimately core.find_matches's Match), never recomputed here."""
+        previous_text, next_text = self._subtitle_neighbors()
+        return ContextAnalysisRequest(
+            target=word.term,
+            previous_subtitle=previous_text or "",
+            current_subtitle=quote,
+            next_subtitle=next_text or "",
+            match_start=match_start,
+            match_end=match_end,
+        )
+
+    def show_study_mode(self):
+        self.study_window.ensure_started(self.current, self._last_context_request)
+        self.study_window.show()
+        self.study_window.raise_()
+        self.study_window.activateWindow()
+
+    def study_mode_next(self):
+        active_ids = {word.id for word in self.words if not word.known}
+        match = self.matcher.pop_immediate(time.monotonic(), active_ids)
+        if match is None:
+            self.study_window.status_label.setText(
+                "Kuyrukta başka eşleşme yok. Altyazı akışını izlemeye devam et."
+            )
+            return
+        word, quote, match_start, match_end = match
+        self.display(word, quote)
+        request = self._build_context_request(word, quote, match_start, match_end)
+        self._last_context_request = request
+        self.study_window.show_hit(word, request)
+
+    def study_mode_known(self):
+        current = self.study_window.controller.current()
+        if current is None:
+            return
+        word, _ = current
+        try:
+            self.store.set_known(word.id, True)
+            self.refresh_words()
+        except Exception as error:
+            self.warning(str(error))
+            return
+        self.study_window.advance()
+
+    def on_ai_provider_changed(self, provider_key):
+        self.store.set_setting("ai_provider", provider_key)
+        self.study_window.refresh_provider_status(self.ai_service.all_statuses(), provider_key)
+
+    def on_ai_analyze_requested(self):
+        if self._ai_in_flight:
+            return
+
+        current = self.study_window.controller.current()
+        if current is None:
+            return
+        _, request = current
+        provider_key = self.study_window.selected_provider()
+        if provider_key is None:
+            return
+
+        try:
+            status = self.ai_service.status_for(provider_key)
+        except ValueError as error:
+            self.study_window.show_ai_error(str(error), request)
+            return
+
+        if not status.configured:
+            self.study_window.show_ai_error(
+                f"{status.label} için API anahtarı yapılandırılmamış.", request
+            )
+            return
+
+        cache_key = compute_cache_key(request, provider_key, status.model, CONTEXT_PROMPT_VERSION)
+        cached = self.store.get_context_ai_analysis(cache_key)
+        if cached is not None:
+            self.study_window.render_ai_result(result_from_cache(cached), request)
+            return
+
+        self._ai_in_flight = True
+        self._ai_pending = (cache_key, request, provider_key, status.model)
+        self.study_window.set_ai_loading(True)
+
+        thread = QThread(self)
+        worker = AIAnalysisWorker(self.ai_service, provider_key, request)
+        worker.moveToThread(thread)
+        thread.started.connect(worker.run)
+        # Connecting to a bound method of `self` (a QObject living on the
+        # main thread) — not a plain lambda — is required for Qt to queue
+        # delivery onto the main thread's event loop; a lambda has no thread
+        # affinity of its own and would otherwise run on the worker thread,
+        # where touching self.store's sqlite3 connection is unsafe.
+        worker.finished.connect(self._on_ai_worker_finished, Qt.ConnectionType.QueuedConnection)
+        worker.finished.connect(thread.quit)
+        thread.finished.connect(worker.deleteLater)
+        thread.finished.connect(thread.deleteLater)
+        # Keep references alive for the duration of the request.
+        self._ai_thread = thread
+        self._ai_worker = worker
+        thread.start()
+
+    def _on_ai_worker_finished(self, result, error):
+        cache_key, request, provider_key, model = self._ai_pending
+        self._ai_pending = None
+        self._ai_analysis_finished(cache_key, request, provider_key, model, result, error)
+
+    def _ai_analysis_finished(self, cache_key, request, provider_key, model, result, error):
+        self._ai_in_flight = False
+        self._ai_thread = None
+        self._ai_worker = None
+        self.study_window.set_ai_loading(False)
+
+        if error:
+            self.study_window.show_ai_error(error, request)
+            return
+
+        self.store.save_context_ai_analysis(
+            cache_key,
+            request.target, request.previous_subtitle, request.current_subtitle, request.next_subtitle,
+            provider_key, model, CONTEXT_PROMPT_VERSION,
+            {
+                "contextual_meaning": result.contextual_meaning,
+                "grammar_role": result.grammar_role,
+                "pattern_or_type": result.pattern_or_type,
+                "explanation_tr": result.explanation_tr,
+                "confusion_note": result.confusion_note,
+                "examples": [
+                    {"english": example.english, "turkish": example.turkish}
+                    for example in result.examples
+                ],
+            },
+        )
+        self.study_window.render_ai_result(result, request)
 
     def closeEvent(self, event):
         context_window = getattr(self, "_contexts_window", None)
@@ -1529,6 +1679,7 @@ class MainWindow(QMainWindow):
             self.pause_srt()
             self.stop_capture()
             self.floating.hide()
+            self.study_window.hide()
             self.setEnabled(False)
             self.capture_status.setText(
                 "Ekran isteği tamamlanıyor; uygulama kapanacak…"
@@ -1544,6 +1695,7 @@ class MainWindow(QMainWindow):
             self.closed_store = True
 
         self.floating.close()
+        self.study_window.close()
         event.accept()
 
     @Slot()
@@ -1554,7 +1706,7 @@ class MainWindow(QMainWindow):
 
     def show_contexts(self, _checked=False):
         if getattr(self, "_contexts_window", None) is None:
-            self._contexts_window = ContextWindow(self.store, self)
+            self._contexts_window = ContextWindow(self.store, self, analyzer=self.ai_analyzer)
 
         card_id = self.current.id if self.current else None
         self._contexts_window.reload(card_id)
@@ -1564,6 +1716,11 @@ class MainWindow(QMainWindow):
 
 
 def run():
+    # Local file read only, never a network call — populates os.environ from
+    # .env if present (e.g. AI provider keys). A no-op if .env doesn't exist,
+    # so the app still starts and runs fully offline without it.
+    load_dotenv()
+
     application = QApplication(sys.argv)
     application.setApplicationName("Kalıp Pusulası")
     application.setOrganizationName("KalipPusulasi")

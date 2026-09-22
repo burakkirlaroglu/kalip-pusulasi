@@ -42,6 +42,7 @@ class Store:
             );
             CREATE TABLE IF NOT EXISTS metadata (key TEXT PRIMARY KEY, value TEXT);
         """)
+        self._migrate_words_schema()
         if not self.db.execute("SELECT 1 FROM metadata WHERE key='seeded'").fetchone():
             initial = json.loads(Path(__file__).with_name("starter_words.json").read_text(encoding="utf-8"))
             with self.db:
@@ -49,28 +50,70 @@ class Store:
                 self.db.execute("INSERT INTO metadata VALUES ('seeded', '1')")
 
         self._create_occurrence_schema()
+        self._create_ai_analysis_schema()
+        self._create_context_ai_cache_schema()
 
-    def words(self) -> list[Word]:
-        rows = self.db.execute("SELECT id,term,meaning,explanation,example,translation,aliases,known FROM words ORDER BY id")
+    def _migrate_words_schema(self) -> None:
+        # SQLite has no "ADD COLUMN IF NOT EXISTS"; guard manually so this
+        # runs safely (as a no-op) on every subsequent launch.
+        columns = {row[1] for row in self.db.execute("PRAGMA table_info(words)")}
+        with self.db:
+            if "category" not in columns:
+                self.db.execute("ALTER TABLE words ADD COLUMN category TEXT NOT NULL DEFAULT ''")
+            if "is_phrase" not in columns:
+                self.db.execute("ALTER TABLE words ADD COLUMN is_phrase INTEGER NOT NULL DEFAULT 0")
+            if "word_family" not in columns:
+                self.db.execute("ALTER TABLE words ADD COLUMN word_family TEXT NOT NULL DEFAULT '{}'")
+            if "related_usages" not in columns:
+                self.db.execute("ALTER TABLE words ADD COLUMN related_usages TEXT NOT NULL DEFAULT '[]'")
+
+    def words(self, category: str | None = None) -> list[Word]:
+        sql = (
+            "SELECT id,term,meaning,explanation,example,translation,aliases,"
+            "known,category,is_phrase,word_family,related_usages FROM words"
+        )
+        params: list = []
+        if category is not None:
+            sql += " WHERE category=?"
+            params.append(category)
+        sql += " ORDER BY id"
+        rows = self.db.execute(sql, params)
         return [Word(id=r[0], term=r[1], meaning=r[2], explanation=r[3], example=r[4],
-                     translation=r[5], aliases=json.loads(r[6]), known=bool(r[7])) for r in rows]
+                     translation=r[5], aliases=json.loads(r[6]), known=bool(r[7]),
+                     category=r[8], is_phrase=bool(r[9]), word_family=json.loads(r[10]),
+                     related_usages=json.loads(r[11])) for r in rows]
 
     def _upsert(self, words: list[Word], merge: bool) -> None:
         for word in words:
-            old = self.db.execute("SELECT meaning,explanation,example,translation,aliases,known FROM words WHERE normalized=?",
-                                  (normalize(word.term),)).fetchone()
-            fields = [word.meaning, word.explanation, word.example, word.translation, json.dumps(word.aliases, ensure_ascii=False)]
+            old = self.db.execute(
+                "SELECT meaning,explanation,example,translation,aliases,category,word_family,related_usages,known,is_phrase "
+                "FROM words WHERE normalized=?",
+                (normalize(word.term),),
+            ).fetchone()
+            fields = [
+                word.meaning, word.explanation, word.example, word.translation,
+                json.dumps(word.aliases, ensure_ascii=False), word.category,
+                json.dumps(word.word_family, ensure_ascii=False),
+                json.dumps(word.related_usages, ensure_ascii=False),
+            ]
             known = int(word.known)
+            is_phrase = int(word.is_phrase)
             if old and merge:
-                fields = [new if new and new != '[]' else prior for new, prior in zip(fields, old[:5])]
-                known = old[5]
+                fields = [
+                    new if new and new not in ('[]', '{}') else prior
+                    for new, prior in zip(fields, old[:8])
+                ]
+                known = old[8]
+                is_phrase = old[9]
             self.db.execute("""
-                INSERT INTO words(normalized,term,meaning,explanation,example,translation,aliases,known)
-                VALUES (?,?,?,?,?,?,?,?) ON CONFLICT(normalized) DO UPDATE SET
+                INSERT INTO words(normalized,term,meaning,explanation,example,translation,aliases,category,word_family,related_usages,known,is_phrase)
+                VALUES (?,?,?,?,?,?,?,?,?,?,?,?) ON CONFLICT(normalized) DO UPDATE SET
                 term=excluded.term, meaning=excluded.meaning, explanation=excluded.explanation,
                 example=excluded.example, translation=excluded.translation, aliases=excluded.aliases,
-                known=excluded.known
-            """, (normalize(word.term), word.term, *fields, known))
+                category=excluded.category, word_family=excluded.word_family,
+                related_usages=excluded.related_usages,
+                known=excluded.known, is_phrase=excluded.is_phrase
+            """, (normalize(word.term), word.term, *fields, known, is_phrase))
 
     def upsert(self, words: list[Word], merge: bool = True) -> None:
         # Validate the whole batch before writing anything.
@@ -92,6 +135,21 @@ class Store:
 
     def today_count(self) -> int:
         return self.db.execute("SELECT COUNT(*) FROM seen WHERE day=?", (date.today().isoformat(),)).fetchone()[0]
+
+    def get_setting(self, key: str, default: str | None = None) -> str | None:
+        """Generic small string preference (e.g. selected AI provider).
+        Never used for secrets — those are only ever read from the runtime
+        environment, never persisted here."""
+        row = self.db.execute("SELECT value FROM metadata WHERE key=?", (key,)).fetchone()
+        return row[0] if row else default
+
+    def set_setting(self, key: str, value: str) -> None:
+        with self.db:
+            self.db.execute(
+                "INSERT INTO metadata(key, value) VALUES (?, ?) "
+                "ON CONFLICT(key) DO UPDATE SET value=excluded.value",
+                (key, value),
+            )
 
     def export_json(self, path: Path) -> None:
         payload = {"version": 1, "words": [asdict(word) for word in self.words()]}
@@ -280,7 +338,7 @@ class Store:
             )
 
             if cursor.rowcount == 1:
-                inserted.append((match.word, current))
+                inserted.append((match.word, current, match.start, match.end))
 
         return inserted
 
@@ -378,6 +436,96 @@ class Store:
 
             return self._record_occurrences(
                 source_id, index, words
+            )
+
+    def _create_ai_analysis_schema(self):
+        self.db.executescript("""
+            CREATE TABLE IF NOT EXISTS ai_analysis_cache (
+                occurrence_id INTEGER PRIMARY KEY
+                    REFERENCES card_occurrence(id) ON DELETE CASCADE,
+                provider TEXT NOT NULL,
+                generated_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP,
+                payload TEXT NOT NULL
+            );
+        """)
+
+    def get_ai_analysis(self, occurrence_id: int) -> dict | None:
+        row = self.db.execute(
+            "SELECT provider, generated_at, payload FROM ai_analysis_cache WHERE occurrence_id=?",
+            (occurrence_id,),
+        ).fetchone()
+        if row is None:
+            return None
+        provider, generated_at, payload = row
+        data = json.loads(payload)
+        data.update(occurrence_id=occurrence_id, provider=provider, generated_at=generated_at)
+        return data
+
+    def save_ai_analysis(self, occurrence_id: int, provider: str, generated_at: str, payload: dict) -> None:
+        with self.db:
+            self.db.execute(
+                """
+                INSERT INTO ai_analysis_cache(occurrence_id, provider, generated_at, payload)
+                VALUES (?, ?, ?, ?)
+                ON CONFLICT(occurrence_id) DO UPDATE SET
+                    provider=excluded.provider,
+                    generated_at=excluded.generated_at,
+                    payload=excluded.payload
+                """,
+                (occurrence_id, provider, generated_at, json.dumps(payload, ensure_ascii=False)),
+            )
+
+    def _create_context_ai_cache_schema(self):
+        # Separate from ai_analysis_cache (which keys on occurrence_id and
+        # backs the older single-provider ContextWindow stub). Study Mode's
+        # hits are not always tied to a stored occurrence row, and its cache
+        # identity must vary by provider/model/prompt version, so this table
+        # keys on a content hash instead.
+        self.db.executescript("""
+            CREATE TABLE IF NOT EXISTS context_ai_cache (
+                cache_key TEXT PRIMARY KEY,
+                target TEXT NOT NULL,
+                previous_subtitle TEXT NOT NULL,
+                current_subtitle TEXT NOT NULL,
+                next_subtitle TEXT NOT NULL,
+                provider TEXT NOT NULL,
+                model TEXT NOT NULL,
+                prompt_version TEXT NOT NULL,
+                payload TEXT NOT NULL,
+                generated_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP
+            );
+        """)
+
+    def get_context_ai_analysis(self, cache_key: str) -> dict | None:
+        row = self.db.execute(
+            "SELECT payload, provider, model, generated_at FROM context_ai_cache WHERE cache_key=?",
+            (cache_key,),
+        ).fetchone()
+        if row is None:
+            return None
+        payload, provider, model, generated_at = row
+        data = json.loads(payload)
+        data.update(provider=provider, model=model, generated_at=generated_at)
+        return data
+
+    def save_context_ai_analysis(
+        self, cache_key: str, target: str, previous_subtitle: str, current_subtitle: str,
+        next_subtitle: str, provider: str, model: str, prompt_version: str, payload: dict,
+    ) -> None:
+        with self.db:
+            self.db.execute(
+                """
+                INSERT INTO context_ai_cache(
+                    cache_key, target, previous_subtitle, current_subtitle, next_subtitle,
+                    provider, model, prompt_version, payload
+                ) VALUES (?,?,?,?,?,?,?,?,?)
+                ON CONFLICT(cache_key) DO UPDATE SET
+                    payload=excluded.payload, generated_at=CURRENT_TIMESTAMP
+                """,
+                (
+                    cache_key, target, previous_subtitle, current_subtitle, next_subtitle,
+                    provider, model, prompt_version, json.dumps(payload, ensure_ascii=False),
+                ),
             )
 
     def list_occurrence_sources(self):

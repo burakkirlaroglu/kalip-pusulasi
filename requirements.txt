@@ -2,3 +2,10 @@ PySide6-Essentials==6.8.3
 pyobjc-framework-Vision>=10.3,<12; sys_platform == "darwin"
 pyobjc-framework-ScreenCaptureKit>=10.3,<12; sys_platform == "darwin"
 pyobjc-framework-Quartz>=10.3,<12; sys_platform == "darwin"
+
+# Subtitle Study Mode's optional pluggable AI context analysis.
+# The app works fully offline without any of these configured/used.
+python-dotenv>=1.0,<2
+openai>=1.40,<2
+anthropic>=0.34,<1
+httpx>=0.27,<1

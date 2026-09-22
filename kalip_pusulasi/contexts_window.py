@@ -22,13 +22,20 @@ from PySide6.QtWidgets import (
     QWidget,
 )
 
+from .ai_analysis import NullAiAnalyzer
+
+_AI_PLACEHOLDER = (
+    "Bu kullanım için AI açıklaması iste: \"AI ile açıkla\" düğmesine bas."
+)
+
 
 class ContextWindow(QDialog):
     PAGE_SIZE = 50
 
-    def __init__(self, store, parent=None):
+    def __init__(self, store, parent=None, analyzer=None):
         super().__init__(parent)
         self.store = store
+        self.analyzer = analyzer if analyzer is not None else NullAiAnalyzer()
         self.words = []
         self.offset = 0
         self.total = 0
@@ -125,6 +132,19 @@ class ContextWindow(QDialog):
         self.context = QTextBrowser()
         self.context.setMinimumHeight(250)
         right_layout.addWidget(self.context, 1)
+
+        ai_controls = QHBoxLayout()
+        self.ai_button = QPushButton("AI ile açıkla")
+        self.ai_button.setEnabled(False)
+        self.ai_button.clicked.connect(self.request_ai_analysis)
+        ai_controls.addWidget(self.ai_button)
+        ai_controls.addStretch(1)
+        right_layout.addLayout(ai_controls)
+
+        self.ai_panel = QTextBrowser()
+        self.ai_panel.setMinimumHeight(150)
+        self.ai_panel.setPlainText(_AI_PLACEHOLDER)
+        right_layout.addWidget(self.ai_panel, 1)
 
         split.addWidget(right)
         split.setStretchFactor(0, 1)
@@ -290,6 +310,8 @@ class ContextWindow(QDialog):
                 "Bu kalıp için seçili kaynakta kayıt yok.\n\n"
                 "Film izlenirken bulunan kullanımlar burada birikir."
             )
+            self.ai_button.setEnabled(False)
+            self.ai_panel.setPlainText(_AI_PLACEHOLDER)
 
     def show_context(self, *_args):
         index = self.table.currentRow()
@@ -313,6 +335,65 @@ class ContextWindow(QDialog):
             + "\n\nEŞLEŞEN PARÇA\n"
             + occurrence["matched_text"]
         )
+
+        self.ai_button.setEnabled(True)
+        self.ai_panel.setPlainText(_AI_PLACEHOLDER)
+
+    def request_ai_analysis(self):
+        index = self.table.currentRow()
+        if index < 0 or index >= len(self.rows):
+            return
+
+        occurrence = self.rows[index]
+        word = next(
+            (word for word in self.words if word.id == occurrence["card_id"]),
+            None,
+        )
+        if word is None:
+            return
+
+        try:
+            cached = self.store.get_ai_analysis(occurrence["id"])
+            if cached is None:
+                result = self.analyzer.analyze(occurrence, word)
+                self.store.save_ai_analysis(
+                    occurrence["id"],
+                    result.provider,
+                    result.generated_at,
+                    {
+                        "meaning_in_context": result.meaning_in_context,
+                        "grammar_note": result.grammar_note,
+                        "idiom_note": result.idiom_note,
+                        "similar_examples": result.similar_examples,
+                    },
+                )
+                cached = self.store.get_ai_analysis(occurrence["id"])
+        except Exception as error:
+            QMessageBox.warning(self, "AI analizi", str(error))
+            return
+
+        self._render_ai_analysis(cached)
+
+    def _render_ai_analysis(self, data):
+        lines = [
+            f"Sağlayıcı: {data['provider']}",
+            "",
+            "ANLAM (bu bağlamda)",
+            data.get("meaning_in_context") or "—",
+        ]
+
+        if data.get("grammar_note"):
+            lines += ["", "DİLBİLGİSİ", data["grammar_note"]]
+
+        if data.get("idiom_note"):
+            lines += ["", "DEYİM / KALIP NOTU", data["idiom_note"]]
+
+        examples = data.get("similar_examples") or []
+        if examples:
+            lines += ["", "BENZER ÖRNEKLER"]
+            lines += [f"• {example}" for example in examples]
+
+        self.ai_panel.setPlainText("\n".join(lines))
 
     def previous_page(self):
         self.offset = max(0, self.offset - self.PAGE_SIZE)

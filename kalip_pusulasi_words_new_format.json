@@ -1,0 +1,4465 @@
+[
+    {
+      "term": "despite",
+      "meaning": "…-e rağmen",
+      "explanation": "despite + isim / -ing: despite the rain; despite being tired. Despite what you say = söylediklerine rağmen. Tam cümle için although kullan.",
+      "example": "Despite being tired, I stayed.",
+      "translation": "Yorgun olmama rağmen kaldım.",
+      "aliases": [
+        "in spite of"
+      ],
+      "known": false,
+      "category": "",
+      "is_phrase": false,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Noun after despite",
+          "pattern": "despite + noun",
+          "meaning": "Bir isme rağmen anlamı verir.",
+          "example": "Despite the rain, we went out.",
+          "translation": "Yağmura rağmen dışarı çıktık."
+        },
+        {
+          "title": "Gerund after despite",
+          "pattern": "despite + V-ing",
+          "meaning": "Bir eyleme/duruma rağmen anlamı verir.",
+          "example": "Despite feeling tired, I kept working.",
+          "translation": "Yorgun hissetmeme rağmen çalışmaya devam ettim."
+        },
+        {
+          "title": "Full clause alternative",
+          "pattern": "although + clause",
+          "meaning": "Tam cümle bağlamak için although kullanılır.",
+          "example": "Although I was tired, I kept working.",
+          "translation": "Yorgun olmama rağmen çalışmaya devam ettim."
+        }
+      ],
+      "id": 1
+    },
+    {
+      "term": "as well",
+      "meaning": "de / da; ayrıca",
+      "explanation": "Genellikle cümle sonunda: I came as well = ben de geldim. as well as + isim ise ayrıca / yanı sıra anlamına gelebilir.",
+      "example": "She speaks French as well.",
+      "translation": "Fransızca da konuşuyor.",
+      "aliases": [],
+      "known": false,
+      "category": "adverb",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Sentence-end addition",
+          "pattern": "... as well",
+          "meaning": "Cümle sonunda 'de/da' anlamı verir.",
+          "example": "I use Python as well.",
+          "translation": "Python da kullanıyorum."
+        },
+        {
+          "title": "Different structure",
+          "pattern": "as well as + noun/V-ing",
+          "meaning": "'Yanı sıra' anlamında iki öğeyi bağlar.",
+          "example": "She writes tests as well as documentation.",
+          "translation": "Dokümantasyonun yanı sıra test de yazıyor."
+        }
+      ],
+      "id": 2
+    },
+    {
+      "term": "instead of",
+      "meaning": "… yerine",
+      "explanation": "Ardından isim veya -ing: instead of coffee / instead of waiting. Tek başına instead = onun yerine.",
+      "example": "We walked instead of taking a taxi.",
+      "translation": "Taksiye binmek yerine yürüdük.",
+      "aliases": [],
+      "known": false,
+      "category": "",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "With noun",
+          "pattern": "instead of + noun",
+          "meaning": "Bir şeyin yerine başka bir şeyi seçmek.",
+          "example": "I chose tea instead of coffee.",
+          "translation": "Kahve yerine çay seçtim."
+        },
+        {
+          "title": "With gerund",
+          "pattern": "instead of + V-ing",
+          "meaning": "Bir eylemi yapmak yerine başka bir eylem.",
+          "example": "We walked instead of taking a taxi.",
+          "translation": "Taksiye binmek yerine yürüdük."
+        }
+      ],
+      "id": 3
+    },
+    {
+      "term": "from scratch",
+      "meaning": "sıfırdan; en baştan",
+      "explanation": "Hazır bir sonuçtan devam etmeden başlamak: start / build / make something from scratch.",
+      "example": "We had to start from scratch.",
+      "translation": "Sıfırdan başlamak zorunda kaldık.",
+      "aliases": [],
+      "known": false,
+      "category": "adverb",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [],
+      "id": 4
+    },
+    {
+      "term": "take a look",
+      "meaning": "göz atmak; kısaca incelemek",
+      "explanation": "take a look at + şey: take a look at this. Birinden bir şeyi incelemesini istemenin doğal yolu.",
+      "example": "Could you take a look at this?",
+      "translation": "Şuna bir göz atabilir misin?",
+      "aliases": [
+        "takes a look",
+        "took a look",
+        "taken a look",
+        "taking a look"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [],
+      "id": 5
+    },
+    {
+      "term": "get his hands on",
+      "meaning": "ele geçirmek; bulup elde etmek",
+      "explanation": "get + kişinin + hands on + şey. Zamir değişir: get my hands on = elde etmek. Çoğu zaman zor bulunan veya çok istenen bir şey için.",
+      "example": "He finally got his hands on the book.",
+      "translation": "Sonunda kitabı ele geçirdi.",
+      "aliases": [
+        "get my hands on",
+        "get your hands on",
+        "get her hands on",
+        "get our hands on",
+        "get their hands on",
+        "got my hands on",
+        "got your hands on",
+        "got his hands on",
+        "got her hands on",
+        "got our hands on",
+        "got their hands on",
+        "getting my hands on",
+        "getting your hands on",
+        "getting his hands on",
+        "getting her hands on",
+        "getting our hands on",
+        "getting their hands on",
+        "gets my hands on",
+        "gets your hands on",
+        "gets his hands on",
+        "gets her hands on",
+        "gets our hands on",
+        "gets their hands on",
+        "gotten my hands on",
+        "gotten your hands on",
+        "gotten his hands on",
+        "gotten her hands on",
+        "gotten our hands on",
+        "gotten their hands on"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [],
+      "id": 6
+    },
+    {
+      "term": "would say",
+      "meaning": "bence; derdim / söylerdim",
+      "explanation": "I would say… bir görüşü yumuşatır: bence… Koşula bağlı cümlede derdim; geçmiş alışkanlıkta söylerdi anlamı da olabilir.",
+      "example": "I would say we need more time.",
+      "translation": "Bence daha fazla zamana ihtiyacımız var.",
+      "aliases": [
+        "I'd say",
+        "you'd say",
+        "he'd say",
+        "she'd say",
+        "we'd say",
+        "they'd say"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Soft opinion",
+          "pattern": "I would say + clause",
+          "meaning": "Görüşü daha yumuşak ve temkinli söyler.",
+          "example": "I would say this is the safest option.",
+          "translation": "Bence bu en güvenli seçenek."
+        },
+        {
+          "title": "Conditional speech",
+          "pattern": "I would say ... if ...",
+          "meaning": "Koşula bağlı olarak ne söyleyeceğini belirtir.",
+          "example": "I would say yes if they asked me.",
+          "translation": "Bana sorsalardı evet derdim."
+        }
+      ],
+      "id": 7
+    },
+    {
+      "term": "would like to",
+      "meaning": "… yapmak istemek",
+      "explanation": "Kibar istek: would like to + yalın fiil. I'd like to = I would like to. Olumsuz: wouldn't like to = yapmak istemem.",
+      "example": "I'd like to ask you something.",
+      "translation": "Sana bir şey sormak isterim.",
+      "aliases": [
+        "I'd like to",
+        "you'd like to",
+        "he'd like to",
+        "she'd like to",
+        "we'd like to",
+        "they'd like to"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Polite desire",
+          "pattern": "would like to + V1",
+          "meaning": "Kibar biçimde istek belirtir.",
+          "example": "I'd like to ask a question.",
+          "translation": "Bir soru sormak isterim."
+        },
+        {
+          "title": "Negative",
+          "pattern": "wouldn't like to + V1",
+          "meaning": "Bir şeyi yapmak istemediğini kibarca söyler.",
+          "example": "I wouldn't like to interrupt.",
+          "translation": "Sözünü kesmek istemem."
+        }
+      ],
+      "id": 8
+    },
+    {
+      "term": "although",
+      "meaning": "… olmasına rağmen",
+      "explanation": "Ardından özne + fiil gelir: although I was tired. Despite ise isim / -ing alır. Aynı bağlantıda ayrıca but gerekmez.",
+      "example": "Although I was tired, I stayed.",
+      "translation": "Yorgun olmama rağmen kaldım.",
+      "aliases": [],
+      "known": false,
+      "category": "",
+      "is_phrase": false,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Contrast clause",
+          "pattern": "although + subject + verb",
+          "meaning": "İki zıt durumu tek cümlede bağlar.",
+          "example": "Although it was late, we continued.",
+          "translation": "Geç olmasına rağmen devam ettik."
+        },
+        {
+          "title": "No extra but",
+          "pattern": "although ..., ...",
+          "meaning": "Aynı bağlantıda ayrıca but kullanılmaz.",
+          "example": "Although it was hard, I finished it.",
+          "translation": "Zor olmasına rağmen bitirdim."
+        }
+      ],
+      "id": 9
+    },
+    {
+      "term": "even though",
+      "meaning": "… olmasına rağmen; -dığı hâlde",
+      "explanation": "Gerçek bir duruma rağmen sonucu vurgular. Even if ise varsayım: olsa bile. He came even though he was ill = hastaydı ama geldi.",
+      "example": "Even though it was late, she called.",
+      "translation": "Geç olmasına rağmen aradı.",
+      "aliases": [],
+      "known": false,
+      "category": "",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Real contrast",
+          "pattern": "even though + clause",
+          "meaning": "Gerçek bir duruma rağmen beklenmedik sonucu vurgular.",
+          "example": "Even though he was tired, he kept working.",
+          "translation": "Yorgun olmasına rağmen çalışmaya devam etti."
+        },
+        {
+          "title": "Compare with even if",
+          "pattern": "even if + clause",
+          "meaning": "Even if varsayımsal koşul içindir.",
+          "example": "I'll go even if it rains.",
+          "translation": "Yağmur yağsa bile gideceğim."
+        }
+      ],
+      "id": 10
+    },
+    {
+      "term": "however",
+      "meaning": "ancak; ne kadar … olursa olsun",
+      "explanation": "Fikirler arasında: however = ancak. However + sıfat/zarf: however hard = ne kadar zor olursa olsun. However you want = nasıl istersen.",
+      "example": "It was expensive. However, I bought it.",
+      "translation": "Pahalıydı. Ancak satın aldım.",
+      "aliases": [],
+      "known": false,
+      "category": "adverb",
+      "is_phrase": false,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Sentence connector",
+          "pattern": "However, + clause",
+          "meaning": "Önceki fikre karşıt bir fikir getirir.",
+          "example": "It was expensive. However, I bought it.",
+          "translation": "Pahalıydı. Ancak aldım."
+        },
+        {
+          "title": "Degree",
+          "pattern": "however + adjective/adverb",
+          "meaning": "'Ne kadar ... olursa olsun' anlamı verir.",
+          "example": "However difficult it is, don't give up.",
+          "translation": "Ne kadar zor olursa olsun vazgeçme."
+        }
+      ],
+      "id": 11
+    },
+    {
+      "term": "nonetheless",
+      "meaning": "yine de; buna rağmen",
+      "explanation": "Önceki zorluğa rağmen sonucu söyler. Günlük still / even so ile benzer işlevde, daha resmî bir kelimedir.",
+      "example": "It was risky. Nonetheless, we tried.",
+      "translation": "Riskliydi. Yine de denedik.",
+      "aliases": [],
+      "known": false,
+      "category": "adverb",
+      "is_phrase": false,
+      "word_family": {},
+      "related_usages": [],
+      "id": 12
+    },
+    {
+      "term": "apparently",
+      "meaning": "görünüşe göre / anlaşılan / görünüşe bakılırsa",
+      "explanation": "Bir bilginin kesin olmadığını fakat eldeki bilgi veya görüntüye göre doğru göründüğünü anlatır. Konuşmada çok kullanılır.",
+      "example": "Apparently, they already knew about the problem.",
+      "translation": "Görünüşe göre sorunu zaten biliyorlardı.",
+      "aliases": [
+        "apparently"
+      ],
+      "known": false,
+      "category": "adverb",
+      "is_phrase": false,
+      "word_family": {
+        "adjective": {
+          "term": "apparent",
+          "meaning": "belli; görünür",
+          "example": "The reason became apparent later.",
+          "translation": "Sebep daha sonra belli oldu."
+        },
+        "adverb": {
+          "term": "apparently",
+          "meaning": "görünüşe göre",
+          "example": "Apparently, they already knew.",
+          "translation": "Görünüşe göre zaten biliyorlardı."
+        }
+      },
+      "related_usages": [],
+      "id": 13
+    },
+    {
+      "term": "remorse",
+      "meaning": "vicdan azabı; derin pişmanlık",
+      "explanation": "Özellikle yaptığın yanlış veya verdiğin zarar için: feel remorse = vicdan azabı duymak. Sıradan regret'ten daha ağırdır.",
+      "example": "He felt remorse for what he had done.",
+      "translation": "Yaptıklarından dolayı vicdan azabı duydu.",
+      "aliases": [],
+      "known": false,
+      "category": "noun",
+      "is_phrase": false,
+      "word_family": {
+        "noun": {
+          "term": "remorse",
+          "meaning": "vicdan azabı",
+          "example": "He showed genuine remorse.",
+          "translation": "Gerçek bir vicdan azabı gösterdi."
+        },
+        "adjective": {
+          "term": "remorseful",
+          "meaning": "pişman; vicdan azabı duyan",
+          "example": "She looked remorseful after the argument.",
+          "translation": "Tartışmadan sonra pişman görünüyordu."
+        },
+        "adverb": {
+          "term": "remorsefully",
+          "meaning": "pişmanlıkla",
+          "example": "He apologized remorsefully.",
+          "translation": "Pişmanlıkla özür diledi."
+        }
+      },
+      "related_usages": [],
+      "id": 14
+    },
+    {
+      "term": "emptiness",
+      "meaning": "boşluk; boşluk hissi",
+      "explanation": "Hem boş bir yer hem duygusal boşluk için. A sense of emptiness = içindeki boşluk hissi.",
+      "example": "She felt a strange emptiness.",
+      "translation": "Garip bir boşluk hissetti.",
+      "aliases": [],
+      "known": false,
+      "category": "noun",
+      "is_phrase": false,
+      "word_family": {
+        "verb": {
+          "term": "empty",
+          "meaning": "boşaltmak",
+          "example": "Please empty the box.",
+          "translation": "Lütfen kutuyu boşalt."
+        },
+        "noun": {
+          "term": "emptiness",
+          "meaning": "boşluk",
+          "example": "He felt a sense of emptiness.",
+          "translation": "Bir boşluk hissi yaşadı."
+        },
+        "adjective": {
+          "term": "empty",
+          "meaning": "boş",
+          "example": "The room was completely empty.",
+          "translation": "Oda tamamen boştu."
+        }
+      },
+      "related_usages": [],
+      "id": 15
+    },
+    {
+      "term": "circumstances",
+      "meaning": "koşullar / şartlar / içinde bulunulan durum",
+      "explanation": "Bir olayın gerçekleştiği koşulları anlatır. under these circumstances = bu şartlar altında. circumstances changed = şartlar değişti. Günlük ve resmi İngilizcede sık görülür.",
+      "example": "Under these circumstances, we have no other choice.",
+      "translation": "Bu şartlar altında başka seçeneğimiz yok.",
+      "aliases": [
+        "circumstance",
+        "circumstances",
+        "under the circumstances",
+        "under these circumstances",
+        "under certain circumstances"
+      ],
+      "known": false,
+      "category": "noun",
+      "is_phrase": false,
+      "word_family": {},
+      "related_usages": [],
+      "id": 16
+    },
+    {
+      "term": "at once",
+      "meaning": "hemen; aynı anda",
+      "explanation": "Emirde: leave at once = hemen git. Birkaç işle birlikte: all at once = hepsi aynı anda.",
+      "example": "They all started talking at once.",
+      "translation": "Hepsi aynı anda konuşmaya başladı.",
+      "aliases": [],
+      "known": false,
+      "category": "adverb",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Immediately",
+          "pattern": "at once",
+          "meaning": "'Hemen' anlamında kullanılır.",
+          "example": "Come here at once.",
+          "translation": "Hemen buraya gel."
+        },
+        {
+          "title": "Simultaneously",
+          "pattern": "all at once",
+          "meaning": "'Aynı anda' anlamı verir.",
+          "example": "Everyone started talking all at once.",
+          "translation": "Herkes aynı anda konuşmaya başladı."
+        }
+      ],
+      "id": 17
+    },
+    {
+      "term": "suited",
+      "meaning": "uygun; elverişli",
+      "explanation": "be suited to / for + iş veya durum. Well suited = çok uygun; not suited = uygun değil.",
+      "example": "She is well suited to this job.",
+      "translation": "Bu işe çok uygun.",
+      "aliases": [
+        "well suited"
+      ],
+      "known": false,
+      "category": "adjective",
+      "is_phrase": false,
+      "word_family": {
+        "verb": {
+          "term": "suit",
+          "meaning": "uygun olmak",
+          "example": "This schedule suits me.",
+          "translation": "Bu program bana uyuyor."
+        },
+        "noun": {
+          "term": "suitability",
+          "meaning": "uygunluk",
+          "example": "We assessed her suitability for the role.",
+          "translation": "Role uygunluğunu değerlendirdik."
+        },
+        "adjective": {
+          "term": "suitable",
+          "meaning": "uygun",
+          "example": "This tool is suitable for beginners.",
+          "translation": "Bu araç yeni başlayanlar için uygun."
+        },
+        "adverb": {
+          "term": "suitably",
+          "meaning": "uygun biçimde",
+          "example": "The room was suitably prepared.",
+          "translation": "Oda uygun biçimde hazırlandı."
+        }
+      },
+      "related_usages": [],
+      "id": 18
+    },
+    {
+      "term": "beset",
+      "meaning": "sorunlarla kuşatılmış / sıkıntıya uğramış",
+      "explanation": "Genellikle be beset by/with şeklinde kullanılır. Bir kişinin, grubun veya durumun birçok problem veya zorlukla çevrili olduğunu anlatır. Daha çok resmi veya edebi İngilizcede görülür.",
+      "example": "The project was beset by technical problems.",
+      "translation": "Proje teknik sorunlarla boğuşuyordu.",
+      "aliases": [
+        "beset",
+        "beset by",
+        "beset with"
+      ],
+      "known": false,
+      "category": "adjective",
+      "is_phrase": false,
+      "word_family": {},
+      "related_usages": [],
+      "id": 19
+    },
+    {
+      "term": "presume",
+      "meaning": "varsaymak / öyle olduğunu düşünmek",
+      "explanation": "Yeterli kesin kanıt olmadan bir şeyin doğru olduğunu kabul etmek. ASSUME'a yakındır; presume bazen mevcut bilgiye veya olasılığa dayanarak varsayma hissi verir. I presume... = sanırım/öyle olduğunu varsayıyorum.",
+      "example": "I presume you already know what happened.",
+      "translation": "Sanırım ne olduğunu zaten biliyorsun.",
+      "aliases": [
+        "presume",
+        "presumes",
+        "presumed",
+        "presuming",
+        "I presume"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": false,
+      "word_family": {
+        "verb": {
+          "term": "presume",
+          "meaning": "varsaymak",
+          "example": "I presume you already know.",
+          "translation": "Sanırım zaten biliyorsun."
+        },
+        "noun": {
+          "term": "presumption",
+          "meaning": "varsayım",
+          "example": "That presumption turned out to be wrong.",
+          "translation": "O varsayımın yanlış olduğu ortaya çıktı."
+        },
+        "adverb": {
+          "term": "presumably",
+          "meaning": "muhtemelen; tahminen",
+          "example": "Presumably, they will arrive tomorrow.",
+          "translation": "Muhtemelen yarın gelecekler."
+        }
+      },
+      "related_usages": [],
+      "id": 20
+    },
+    {
+      "term": "ancient",
+      "meaning": "antik; çok eski",
+      "explanation": "Ancient history = antik çağ tarihi. Günlük konuşmada bir şeyin aşırı eski olduğunu da vurgulayabilir.",
+      "example": "They found an ancient temple.",
+      "translation": "Antik bir tapınak buldular.",
+      "aliases": [],
+      "known": false,
+      "category": "adjective",
+      "is_phrase": false,
+      "word_family": {},
+      "related_usages": [],
+      "id": 21
+    },
+    {
+      "term": "come over",
+      "meaning": "uğramak; birinin yanına gelmek",
+      "explanation": "Come over tonight = bu akşam bize uğra. A feeling came over me = içimi bir his kapladı; anlam bağlama göre değişir.",
+      "example": "He came over for dinner.",
+      "translation": "Akşam yemeği için bize geldi.",
+      "aliases": [
+        "came over",
+        "comes over",
+        "coming over"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Visit",
+          "pattern": "come over",
+          "meaning": "Birinin evine/yanına uğramak.",
+          "example": "Do you want to come over tonight?",
+          "translation": "Bu akşam bize gelmek ister misin?"
+        },
+        {
+          "title": "Feeling takes hold",
+          "pattern": "come over + person",
+          "meaning": "Bir duygu birini kapladığında kullanılır.",
+          "example": "A strange feeling came over me.",
+          "translation": "İçimi garip bir his kapladı."
+        }
+      ],
+      "id": 22
+    },
+    {
+      "term": "accurately",
+      "meaning": "doğru bir şekilde / hatasız biçimde / isabetli şekilde",
+      "explanation": "Bir şeyin gerçeğe veya doğru sonuca ne kadar yakın yapıldığını anlatan zarftır. accurate = doğru/isabetli; accurately = doğru bir şekilde.",
+      "example": "The system can accurately detect the problem.",
+      "translation": "Sistem problemi doğru bir şekilde tespit edebilir.",
+      "aliases": [
+        "accurately"
+      ],
+      "known": false,
+      "category": "adverb",
+      "is_phrase": false,
+      "word_family": {
+        "noun": {
+          "term": "accuracy",
+          "meaning": "doğruluk; isabet",
+          "example": "Accuracy matters in this report.",
+          "translation": "Bu raporda doğruluk önemlidir."
+        },
+        "adjective": {
+          "term": "accurate",
+          "meaning": "doğru; isabetli",
+          "example": "The estimate was accurate.",
+          "translation": "Tahmin doğruydu."
+        },
+        "adverb": {
+          "term": "accurately",
+          "meaning": "doğru bir şekilde",
+          "example": "The system measured it accurately.",
+          "translation": "Sistem bunu doğru şekilde ölçtü."
+        }
+      },
+      "related_usages": [],
+      "id": 23
+    },
+    {
+      "term": "bow",
+      "meaning": "eğilerek selam vermek; yay; fiyonk",
+      "explanation": "Selam/eğilme ve geminin önü anlamında /baʊ/; ok yayı, fiyonk ve keman yayı için /boʊ/. Bağlam hangi anlam olduğunu belirler.",
+      "example": "He bowed to the audience.",
+      "translation": "Seyircilere eğilerek selam verdi.",
+      "aliases": [
+        "bows",
+        "bowed",
+        "bowing"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": false,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Verb pronunciation",
+          "pattern": "bow /baʊ/",
+          "meaning": "Eğilerek selam vermek fiili.",
+          "example": "The actors bowed to the audience.",
+          "translation": "Oyuncular seyirciyi eğilerek selamladı."
+        },
+        {
+          "title": "Noun pronunciation",
+          "pattern": "bow /boʊ/",
+          "meaning": "Yay veya fiyonk anlamındaki isim.",
+          "example": "She wore a red bow in her hair.",
+          "translation": "Saçında kırmızı bir fiyonk vardı."
+        }
+      ],
+      "id": 24
+    },
+    {
+      "term": "grateful",
+      "meaning": "minnettar; şükran duyan",
+      "explanation": "grateful to + kişi; grateful for + şey. Grateful to you for your help = yardımın için sana minnettar.",
+      "example": "I'm grateful for your support.",
+      "translation": "Desteğin için minnettarım.",
+      "aliases": [],
+      "known": false,
+      "category": "adjective",
+      "is_phrase": false,
+      "word_family": {
+        "noun": {
+          "term": "gratitude",
+          "meaning": "minnettarlık",
+          "example": "I want to express my gratitude.",
+          "translation": "Minnettarlığımı ifade etmek istiyorum."
+        },
+        "adjective": {
+          "term": "grateful",
+          "meaning": "minnettar",
+          "example": "I'm grateful for your help.",
+          "translation": "Yardımın için minnettarım."
+        },
+        "adverb": {
+          "term": "gratefully",
+          "meaning": "minnettarlıkla",
+          "example": "She gratefully accepted the offer.",
+          "translation": "Teklifi minnettarlıkla kabul etti."
+        }
+      },
+      "related_usages": [],
+      "id": 25
+    },
+    {
+      "term": "accomplish",
+      "meaning": "başarmak; başarıyla tamamlamak",
+      "explanation": "accomplish a task / goal = işi başarmak / hedefe ulaşmak. Accomplished sıfat olarak başarılı, usta da demektir.",
+      "example": "We accomplished our goal.",
+      "translation": "Hedefimize ulaştık.",
+      "aliases": [
+        "accomplished",
+        "accomplishing",
+        "accomplishes"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": false,
+      "word_family": {
+        "verb": {
+          "term": "accomplish",
+          "meaning": "başarmak; tamamlamak",
+          "example": "We accomplished our goal.",
+          "translation": "Hedefimize ulaştık."
+        },
+        "noun": {
+          "term": "accomplishment",
+          "meaning": "başarı; tamamlanan iş",
+          "example": "Finishing the project was a major accomplishment.",
+          "translation": "Projeyi bitirmek büyük bir başarıydı."
+        },
+        "adjective": {
+          "term": "accomplished",
+          "meaning": "başarılı; yetkin",
+          "example": "She is an accomplished engineer.",
+          "translation": "O, yetkin bir mühendis."
+        }
+      },
+      "related_usages": [],
+      "id": 26
+    },
+    {
+      "term": "dig into",
+      "meaning": "ayrıntılı incelemek; kazmak",
+      "explanation": "Veri/konu için derinlemesine araştırmak. Toprak için kazmak, yemek için iştahla yemeye başlamak anlamı da olabilir.",
+      "example": "Let's dig into the problem.",
+      "translation": "Sorunu ayrıntılı inceleyelim.",
+      "aliases": [
+        "dug into",
+        "digging into",
+        "digs into"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Investigate",
+          "pattern": "dig into + topic/problem",
+          "meaning": "Bir konuyu derinlemesine incelemek.",
+          "example": "Let's dig into the logs.",
+          "translation": "Logları ayrıntılı inceleyelim."
+        },
+        {
+          "title": "Physical digging",
+          "pattern": "dig into + ground",
+          "meaning": "Fiziksel olarak kazmak.",
+          "example": "The tool dug into the soil.",
+          "translation": "Alet toprağı kazdı."
+        },
+        {
+          "title": "Start eating",
+          "pattern": "dig into + food",
+          "meaning": "Yemeğe iştahla başlamak.",
+          "example": "They dug into the meal.",
+          "translation": "Yemeğe iştahla başladılar."
+        }
+      ],
+      "id": 27
+    },
+    {
+      "term": "figure out",
+      "meaning": "çözmek; düşünüp anlamak",
+      "explanation": "figure out + sorun / nasıl… Zamir araya girer: figure it out = onu çözmek. Figure out why = nedenini anlamak.",
+      "example": "I can't figure out why he left.",
+      "translation": "Neden gittiğini anlayamıyorum.",
+      "aliases": [
+        "figured out",
+        "figuring out",
+        "figures out",
+        "figure it out",
+        "figure this out",
+        "figure that out",
+        "figured it out",
+        "figuring it out"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Solve/understand",
+          "pattern": "figure out + noun/clause",
+          "meaning": "Bir şeyi düşünerek çözmek veya anlamak.",
+          "example": "I can't figure out why it failed.",
+          "translation": "Neden başarısız olduğunu çözemiyorum."
+        },
+        {
+          "title": "Pronoun placement",
+          "pattern": "figure + pronoun + out",
+          "meaning": "Zamir kullanıldığında zamir ortaya gelir.",
+          "example": "We'll figure it out.",
+          "translation": "Bunu çözeceğiz."
+        }
+      ],
+      "id": 28
+    },
+    {
+      "term": "give up",
+      "meaning": "vazgeçmek; bırakmak",
+      "explanation": "give up + isim / -ing: give up smoking. Don't give up = vazgeçme. Give it up = onu bırak / teslim et; bağlama bak.",
+      "example": "Don't give up trying.",
+      "translation": "Denemekten vazgeçme.",
+      "aliases": [
+        "gave up",
+        "given up",
+        "giving up",
+        "gives up",
+        "give it up"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Stop an activity",
+          "pattern": "give up + noun/V-ing",
+          "meaning": "Bir şeyi bırakmak veya vazgeçmek.",
+          "example": "He gave up smoking.",
+          "translation": "Sigarayı bıraktı."
+        },
+        {
+          "title": "Stop trying",
+          "pattern": "give up",
+          "meaning": "Denemekten vazgeçmek.",
+          "example": "Don't give up.",
+          "translation": "Vazgeçme."
+        }
+      ],
+      "id": 29
+    },
+    {
+      "term": "look forward to",
+      "meaning": "dört gözle beklemek",
+      "explanation": "Ardından isim veya -ing: look forward to meeting you. Buradaki to, mastar değildir; meet değil meeting gelir.",
+      "example": "I'm looking forward to seeing you.",
+      "translation": "Seni görmeyi dört gözle bekliyorum.",
+      "aliases": [
+        "looking forward to",
+        "looked forward to",
+        "looks forward to"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "With noun",
+          "pattern": "look forward to + noun",
+          "meaning": "Bir şeyi dört gözle beklemek.",
+          "example": "I'm looking forward to the weekend.",
+          "translation": "Hafta sonunu dört gözle bekliyorum."
+        },
+        {
+          "title": "With gerund",
+          "pattern": "look forward to + V-ing",
+          "meaning": "Buradaki to preposition olduğu için V-ing gelir.",
+          "example": "I'm looking forward to meeting you.",
+          "translation": "Seninle tanışmayı dört gözle bekliyorum."
+        }
+      ],
+      "id": 30
+    },
+    {
+      "term": "used to",
+      "meaning": "eskiden yapardı; alışkın; için kullanılır",
+      "explanation": "used to + fiil: eskiden yapardı. Be/get used to + isim/-ing: alışkın olmak/alışmak. Is used to cut: kesmek için kullanılır.",
+      "example": "I used to live here.",
+      "translation": "Eskiden burada yaşardım.",
+      "aliases": [
+        "use to"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Past habit",
+          "pattern": "used to + V1",
+          "meaning": "Geçmişte düzenli yapılan ama artık yapılmayan alışkanlık veya durum.",
+          "example": "I used to work at night.",
+          "translation": "Eskiden geceleri çalışırdım."
+        },
+        {
+          "title": "Be accustomed to",
+          "pattern": "be used to + noun / V-ing",
+          "meaning": "Bir şeye alışkın olmak.",
+          "example": "I'm used to working from home.",
+          "translation": "Evden çalışmaya alışkınım."
+        },
+        {
+          "title": "Become accustomed to",
+          "pattern": "get used to + noun / V-ing",
+          "meaning": "Bir şeye alışmak.",
+          "example": "You'll get used to speaking English every day.",
+          "translation": "Her gün İngilizce konuşmaya alışacaksın."
+        },
+        {
+          "title": "Passive purpose",
+          "pattern": "be used to + V1",
+          "meaning": "Bir şeyin belirli bir amaç için kullanılması.",
+          "example": "This tool is used to analyze logs.",
+          "translation": "Bu araç logları analiz etmek için kullanılır."
+        }
+      ],
+      "id": 31
+    },
+    {
+      "term": "in order to",
+      "meaning": "… yapmak için",
+      "explanation": "Amaç + yalın fiil: in order to learn. Çoğu kez yalnız to yeter. In order not to = yapmamak için.",
+      "example": "I left early in order to avoid traffic.",
+      "translation": "Trafikten kaçınmak için erken çıktım.",
+      "aliases": [],
+      "known": false,
+      "category": "",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Purpose",
+          "pattern": "in order to + V1",
+          "meaning": "Bir eylemin amacını açıkça belirtir.",
+          "example": "I left early in order to avoid traffic.",
+          "translation": "Trafikten kaçınmak için erken çıktım."
+        },
+        {
+          "title": "Negative purpose",
+          "pattern": "in order not to + V1",
+          "meaning": "Bir şeyi yapmamak için anlamı verir.",
+          "example": "I wrote it down in order not to forget.",
+          "translation": "Unutmamak için not aldım."
+        }
+      ],
+      "id": 32
+    },
+    {
+      "term": "because of",
+      "meaning": "… nedeniyle; … yüzünden",
+      "explanation": "because of + isim: because of the rain. Because + özne/fiil: because it rained. Olumlu bir neden de anlatabilir.",
+      "example": "The flight was delayed because of fog.",
+      "translation": "Uçuş sis nedeniyle gecikti.",
+      "aliases": [],
+      "known": false,
+      "category": "",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Noun reason",
+          "pattern": "because of + noun",
+          "meaning": "Sebebi bir isim/isim grubu ile verir.",
+          "example": "The flight was delayed because of fog.",
+          "translation": "Uçuş sis nedeniyle gecikti."
+        },
+        {
+          "title": "Compare with because",
+          "pattern": "because + clause",
+          "meaning": "Tam cümleyle sebep verir.",
+          "example": "The flight was delayed because it was foggy.",
+          "translation": "Sisli olduğu için uçuş gecikti."
+        }
+      ],
+      "id": 33
+    },
+    {
+      "term": "as soon as",
+      "meaning": "… olur olmaz",
+      "explanation": "Hemen ardından olacak şeyi bağlar. Gelecekten söz ederken: as soon as I arrive; bu bölümde genellikle will kullanılmaz.",
+      "example": "Call me as soon as you arrive.",
+      "translation": "Varır varmaz beni ara.",
+      "aliases": [],
+      "known": false,
+      "category": "",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Immediate sequence",
+          "pattern": "as soon as + present, future",
+          "meaning": "Bir olay olur olmaz diğerinin gerçekleşeceğini söyler.",
+          "example": "I'll call you as soon as I arrive.",
+          "translation": "Varır varmaz seni arayacağım."
+        }
+      ],
+      "id": 34
+    },
+    {
+      "term": "even if",
+      "meaning": "… olsa bile",
+      "explanation": "Koşul gerçekleşse de sonuç değişmez. Even though = olmuş/gerçek duruma rağmen; even if = varsayılan koşulda bile.",
+      "example": "I'll go even if it rains.",
+      "translation": "Yağmur yağsa bile gideceğim.",
+      "aliases": [],
+      "known": false,
+      "category": "",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Hypothetical condition",
+          "pattern": "even if + clause",
+          "meaning": "Koşul gerçekleşse bile sonucun değişmeyeceğini söyler.",
+          "example": "I'll go even if it rains.",
+          "translation": "Yağmur yağsa bile gideceğim."
+        },
+        {
+          "title": "Compare with even though",
+          "pattern": "even though + clause",
+          "meaning": "Gerçekleşmiş/gerçek bir duruma rağmen anlamı verir.",
+          "example": "He went out even though it was raining.",
+          "translation": "Yağmur yağıyor olmasına rağmen dışarı çıktı."
+        }
+      ],
+      "id": 35
+    },
+    {
+      "term": "as long as",
+      "meaning": "… sürece; … şartıyla",
+      "explanation": "Koşul: as long as you're careful = dikkatli olman şartıyla. Süre/karşılaştırma: as long as an hour = bir saat kadar uzun.",
+      "example": "You can borrow it as long as you're careful.",
+      "translation": "Dikkatli olman şartıyla ödünç alabilirsin.",
+      "aliases": [],
+      "known": false,
+      "category": "",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Condition",
+          "pattern": "as long as + clause",
+          "meaning": "'Şartıyla' anlamı verir.",
+          "example": "You can stay as long as you're quiet.",
+          "translation": "Sessiz olduğun sürece kalabilirsin."
+        },
+        {
+          "title": "Duration",
+          "pattern": "as long as + time",
+          "meaning": "Süreyi vurgular.",
+          "example": "The meeting can last as long as two hours.",
+          "translation": "Toplantı iki saat kadar sürebilir."
+        }
+      ],
+      "id": 36
+    },
+    {
+      "term": "end up",
+      "meaning": "sonunda … yapmak / hâle gelmek",
+      "explanation": "Çoğu kez planlanmayan sonuç: end up + -ing / sıfat / yer. End up waiting = sonunda beklemek zorunda kalmak.",
+      "example": "We ended up staying home.",
+      "translation": "Sonunda evde kaldık.",
+      "aliases": [
+        "ended up",
+        "ends up",
+        "ending up"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Unexpected result",
+          "pattern": "end up + V-ing",
+          "meaning": "Çoğunlukla planlanmayan bir sonucu anlatır.",
+          "example": "We ended up staying home.",
+          "translation": "Sonunda evde kaldık."
+        },
+        {
+          "title": "State/place result",
+          "pattern": "end up + adjective/place",
+          "meaning": "Son durumda nerede/ne halde olunduğunu söyler.",
+          "example": "He ended up alone.",
+          "translation": "Sonunda yalnız kaldı."
+        }
+      ],
+      "id": 37
+    },
+    {
+      "term": "deal with",
+      "meaning": "ilgilenmek; ele almak; başa çıkmak",
+      "explanation": "Sorunla baş etmek, işi ele almak veya biriyle muhatap olmak. Bir kitap/film için: konusunu işlemek.",
+      "example": "I'll deal with it tomorrow.",
+      "translation": "Onunla yarın ilgileneceğim.",
+      "aliases": [
+        "dealt with",
+        "dealing with",
+        "deals with"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Handle a problem",
+          "pattern": "deal with + problem",
+          "meaning": "Bir sorunla ilgilenmek veya başa çıkmak.",
+          "example": "I'll deal with the issue tomorrow.",
+          "translation": "Sorunla yarın ilgileneceğim."
+        },
+        {
+          "title": "Topic/content",
+          "pattern": "deal with + topic",
+          "meaning": "Bir kitap, film veya metnin bir konuyu işlemesi.",
+          "example": "The book deals with climate change.",
+          "translation": "Kitap iklim değişikliğini ele alıyor."
+        }
+      ],
+      "id": 38
+    },
+    {
+      "term": "rely on",
+      "meaning": "güvenmek; bel bağlamak",
+      "explanation": "rely on + kişi/şey. Rely on someone to do something = birinin bir şeyi yapacağına güvenmek.",
+      "example": "You can rely on me.",
+      "translation": "Bana güvenebilirsin.",
+      "aliases": [
+        "relies on",
+        "relied on",
+        "relying on"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Depend on",
+          "pattern": "rely on + person/thing",
+          "meaning": "Birine veya bir şeye güvenmek/bel bağlamak.",
+          "example": "You can rely on me.",
+          "translation": "Bana güvenebilirsin."
+        },
+        {
+          "title": "Expect action",
+          "pattern": "rely on + someone + to + V1",
+          "meaning": "Birinin bir eylemi yapacağına güvenmek.",
+          "example": "I rely on her to check the reports.",
+          "translation": "Raporları kontrol edeceğine güveniyorum."
+        }
+      ],
+      "id": 39
+    },
+    {
+      "term": "so far",
+      "meaning": "şimdiye kadar; bu kadar uzağa",
+      "explanation": "Sonuç/durum için şimdiye kadar. Hareket veya mesafe bağlamında bu kadar uzağa anlamı da vardır.",
+      "example": "So far, everything is going well.",
+      "translation": "Şimdiye kadar her şey iyi gidiyor.",
+      "aliases": [],
+      "known": false,
+      "category": "adverb",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Until now",
+          "pattern": "so far",
+          "meaning": "Şimdiye kadar olan durumu anlatır.",
+          "example": "So far, everything is going well.",
+          "translation": "Şimdiye kadar her şey iyi gidiyor."
+        },
+        {
+          "title": "Distance",
+          "pattern": "so far",
+          "meaning": "'Bu kadar uzağa' anlamında da kullanılabilir.",
+          "example": "We didn't expect to walk so far.",
+          "translation": "Bu kadar uzağa yürüyeceğimizi beklemiyorduk."
+        }
+      ],
+      "id": 40
+    },
+    {
+      "term": "thought I could",
+      "meaning": "yapabileceğimi düşündüm / sanmıştım",
+      "explanation": "thought + kişi + could + fiil: geçmişteki inanç veya beklenti. Yanılmış olmayı ima edebilir ama bunu tek başına kesin söylemez.",
+      "example": "I thought I could help.",
+      "translation": "Yardım edebileceğimi düşünmüştüm.",
+      "aliases": [
+        "thought we could",
+        "thought you could",
+        "thought he could",
+        "thought she could",
+        "thought they could"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [],
+      "id": 41
+    },
+    {
+      "term": "things didn't go the way I expected",
+      "meaning": "işler beklediğim gibi gitmedi",
+      "explanation": "go the way + kişi + expected = beklendiği gibi gitmek. Didn't go, sonucun beklenenden farklı olduğunu söyler.",
+      "example": "Things didn't go the way I expected.",
+      "translation": "İşler beklediğim gibi gitmedi.",
+      "aliases": [
+        "didn't go the way I expected",
+        "things did not go the way I expected"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [],
+      "id": 42
+    },
+    {
+      "term": "don't know what to do",
+      "meaning": "ne yapacağını bilmemek",
+      "explanation": "what to do = ne yapacağını. What I should do = ne yapmam gerektiğini. Dolaylı soruda what should I do sırası kullanılmaz.",
+      "example": "I don't know what to do next.",
+      "translation": "Bundan sonra ne yapacağımı bilmiyorum.",
+      "aliases": [
+        "don't know what I should do",
+        "do not know what to do",
+        "doesn't know what to do",
+        "does not know what to do",
+        "didn't know what to do",
+        "did not know what to do"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [],
+      "id": 43
+    },
+    {
+      "term": "go through",
+      "meaning": "yaşamak; gözden geçirmek; içinden geçmek",
+      "explanation": "go through a hard time = zor dönem yaşamak. Go through the files = dosyaları incelemek. Go through the door = kapıdan geçmek.",
+      "example": "She's going through a difficult time.",
+      "translation": "Zor bir dönemden geçiyor.",
+      "aliases": [
+        "goes through",
+        "went through",
+        "gone through",
+        "going through"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [],
+      "id": 44
+    },
+    {
+      "term": "wonder if",
+      "meaning": "acaba … mı; merak etmek",
+      "explanation": "wonder if + özne + fiil. I was wondering if… kibar bir rica başlatabilir. If burada çoğu kez eğer değil, olup olmadığı demektir.",
+      "example": "I wonder if he's at home.",
+      "translation": "Acaba evde mi?",
+      "aliases": [
+        "wonders if",
+        "wondered if",
+        "wondering if"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Uncertainty",
+          "pattern": "I wonder if + clause",
+          "meaning": "'Acaba' anlamıyla merak/olasılık ifade eder.",
+          "example": "I wonder if he's home.",
+          "translation": "Acaba evde mi?"
+        },
+        {
+          "title": "Polite request",
+          "pattern": "I was wondering if + clause",
+          "meaning": "Rica ve istekleri daha kibar yapar.",
+          "example": "I was wondering if you could help me.",
+          "translation": "Bana yardım edip edemeyeceğinizi merak ediyordum."
+        }
+      ],
+      "id": 46
+    },
+    {
+      "term": "maybe I should",
+      "meaning": "belki … yapmalıyım; … yapsam mı",
+      "explanation": "Kendi kendine öneri veya seçenek: maybe + kişi + should + yalın fiil. Kesin karar değil, değerlendirmedir.",
+      "example": "Maybe I should call her.",
+      "translation": "Belki onu aramalıyım.",
+      "aliases": [
+        "maybe we should",
+        "maybe you should",
+        "maybe he should",
+        "maybe she should",
+        "maybe they should",
+        "perhaps I should"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [],
+      "id": 48
+    },
+    {
+      "term": "might",
+      "meaning": "belki; … olabilir",
+      "explanation": "might + yalın fiil: olasılık. Might not = olmayabilir; might have + fiilin 3. hâli = olmuş olabilir. İsim olarak güç de demektir.",
+      "example": "He might be right.",
+      "translation": "Haklı olabilir.",
+      "aliases": [],
+      "known": false,
+      "category": "verb",
+      "is_phrase": false,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Present/future possibility",
+          "pattern": "might + V1",
+          "meaning": "Düşük/orta olasılık belirtir.",
+          "example": "He might be right.",
+          "translation": "Haklı olabilir."
+        },
+        {
+          "title": "Negative possibility",
+          "pattern": "might not + V1",
+          "meaning": "Bir şeyin olmayabileceğini söyler.",
+          "example": "They might not come.",
+          "translation": "Gelmeyebilirler."
+        },
+        {
+          "title": "Past possibility",
+          "pattern": "might have + V3",
+          "meaning": "Geçmişte olmuş olabilecek bir şeyi anlatır.",
+          "example": "She might have forgotten.",
+          "translation": "Unutmuş olabilir."
+        }
+      ],
+      "id": 49
+    },
+    {
+      "term": "I'll probably",
+      "meaning": "muhtemelen … yapacağım",
+      "explanation": "I'll = I will. Probably güçlü bir tahmindir, kesin söz değildir. We'll probably = muhtemelen biz…",
+      "example": "I'll probably stay home.",
+      "translation": "Muhtemelen evde kalacağım.",
+      "aliases": [
+        "I will probably",
+        "we'll probably",
+        "we will probably"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [],
+      "id": 50
+    },
+    {
+      "term": "plan to",
+      "meaning": "… yapmayı planlamak",
+      "explanation": "plan to + yalın fiil. Planning to = yapmayı planlıyor; planned to = planlamıştı. Kişiyi cümlenin öznesinden oku.",
+      "example": "I'm planning to leave early.",
+      "translation": "Erken çıkmayı planlıyorum.",
+      "aliases": [
+        "plans to",
+        "planned to",
+        "planning to"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [],
+      "id": 51
+    },
+    {
+      "term": "going to",
+      "meaning": "… yapacak; …-e gidiyor",
+      "explanation": "Ardından fiil: going to call = arayacak. Ardından yer: going to London = Londra'ya gidiyor. Going to tek başına gelecek zaman garantisi değildir.",
+      "example": "I'm going to call you tonight.",
+      "translation": "Bu akşam seni arayacağım.",
+      "aliases": [
+        "gonna"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Future intention",
+          "pattern": "be going to + V1",
+          "meaning": "Plan veya niyet bildirir.",
+          "example": "I'm going to call her.",
+          "translation": "Onu arayacağım."
+        },
+        {
+          "title": "Destination",
+          "pattern": "go/going to + place",
+          "meaning": "Bir yere gitmek anlamında kullanılır.",
+          "example": "I'm going to London.",
+          "translation": "Londra'ya gidiyorum."
+        }
+      ],
+      "id": 52
+    },
+    {
+      "term": "not sure if",
+      "meaning": "… olup olmadığından emin değil",
+      "explanation": "not sure if/whether + özne + fiil. If burada eğer değil: not sure if he knows = bilip bilmediğinden emin değil.",
+      "example": "I'm not sure if I'll have time.",
+      "translation": "Vaktim olup olmayacağından emin değilim.",
+      "aliases": [
+        "not sure whether"
+      ],
+      "known": false,
+      "category": "adjective",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Uncertainty",
+          "pattern": "not sure if/whether + clause",
+          "meaning": "Bir şeyin doğru olup olmadığından emin olmamak.",
+          "example": "I'm not sure if he knows.",
+          "translation": "Bilip bilmediğinden emin değilim."
+        }
+      ],
+      "id": 53
+    },
+    {
+      "term": "tired of",
+      "meaning": "…-den bıkmış; … yapmaktan bıkmış",
+      "explanation": "tired of + isim / -ing. Tired of being ignored = görmezden gelinmekten bıkmış. Tired from ise bir şeyden fiziksel olarak yorulmayı anlatabilir.",
+      "example": "I'm tired of waiting.",
+      "translation": "Beklemekten bıktım.",
+      "aliases": [],
+      "known": false,
+      "category": "adjective",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Fed up",
+          "pattern": "tired of + noun/V-ing",
+          "meaning": "Bir şeyden bıkmış olmak.",
+          "example": "I'm tired of waiting.",
+          "translation": "Beklemekten bıktım."
+        },
+        {
+          "title": "Compare tired from",
+          "pattern": "tired from + noun/V-ing",
+          "meaning": "Fiziksel yorgunluğun sebebini belirtir.",
+          "example": "I'm tired from walking all day.",
+          "translation": "Bütün gün yürümekten yoruldum."
+        }
+      ],
+      "id": 59
+    },
+    {
+      "term": "let someone down",
+      "meaning": "birini hayal kırıklığına uğratmak",
+      "explanation": "let + kişi + down: let me down. Be let down = hayal kırıklığına uğratılmak. Let fiilinin geçmişi de let'tir.",
+      "example": "Please don't let me down.",
+      "translation": "Lütfen beni hayal kırıklığına uğratma.",
+      "aliases": [
+        "let me down",
+        "let you down",
+        "let him down",
+        "let her down",
+        "let us down",
+        "let them down",
+        "let people down",
+        "lets me down",
+        "lets you down",
+        "lets him down",
+        "lets her down",
+        "lets us down",
+        "lets them down",
+        "lets people down",
+        "letting me down",
+        "letting you down",
+        "letting him down",
+        "letting her down",
+        "letting us down",
+        "letting them down",
+        "letting people down",
+        "let my family down",
+        "being let down",
+        "been let down"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Disappoint someone",
+          "pattern": "let + person + down",
+          "meaning": "Birini hayal kırıklığına uğratmak.",
+          "example": "I don't want to let you down.",
+          "translation": "Seni hayal kırıklığına uğratmak istemiyorum."
+        },
+        {
+          "title": "Passive",
+          "pattern": "be let down",
+          "meaning": "Hayal kırıklığına uğramak.",
+          "example": "I felt let down by the team.",
+          "translation": "Ekip tarafından hayal kırıklığına uğratılmış hissettim."
+        }
+      ],
+      "id": 62
+    },
+    {
+      "term": "keep + -ing",
+      "meaning": "yapmaya devam etmek; yapıp durmak",
+      "explanation": "keep + -ing: keep trying = denemeye devam et. Keep telling you = sana söyleyip durmak. Kept geçmiş biçimidir.",
+      "example": "I keep making the same mistake.",
+      "translation": "Sürekli aynı hatayı yapıyorum.",
+      "aliases": [
+        "keep trying",
+        "keep working",
+        "keep thinking",
+        "keep doing",
+        "keep going",
+        "keep telling you",
+        "keep making",
+        "keep asking",
+        "keeps trying",
+        "keeps working",
+        "keeps thinking",
+        "keeps doing",
+        "keeps going",
+        "keeps telling you",
+        "keeps making",
+        "keeps asking",
+        "kept trying",
+        "kept working",
+        "kept thinking",
+        "kept doing",
+        "kept going",
+        "kept telling you",
+        "kept making",
+        "kept asking"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Continue",
+          "pattern": "keep + V-ing",
+          "meaning": "Bir eyleme devam etmek.",
+          "example": "Keep practicing every day.",
+          "translation": "Her gün pratik yapmaya devam et."
+        },
+        {
+          "title": "Repeated annoying action",
+          "pattern": "keep + V-ing",
+          "meaning": "Tekrarlanan davranışı 'yapıp durmak' anlamıyla anlatabilir.",
+          "example": "He keeps interrupting me.",
+          "translation": "Sözümü kesip duruyor."
+        }
+      ],
+      "id": 63
+    },
+    {
+      "term": "tell someone to",
+      "meaning": "birine … yapmasını söylemek",
+      "explanation": "tell/told + kişi + to + fiil. Olumsuz: tell someone not to… = yapmamasını söylemek. Told him to wait = beklemesini söyledi.",
+      "example": "She told me to wait.",
+      "translation": "Bana beklememi söyledi.",
+      "aliases": [
+        "tell me to",
+        "tell you to",
+        "tell him to",
+        "tell her to",
+        "tell us to",
+        "tell them to",
+        "tells me to",
+        "tells you to",
+        "tells him to",
+        "tells her to",
+        "tells us to",
+        "tells them to",
+        "told me to",
+        "told you to",
+        "told him to",
+        "told her to",
+        "told us to",
+        "told them to",
+        "telling me to",
+        "telling you to",
+        "telling him to",
+        "telling her to",
+        "telling us to",
+        "telling them to",
+        "tell me not to",
+        "tell you not to",
+        "tell him not to",
+        "tell her not to",
+        "tell us not to",
+        "tell them not to",
+        "told me not to",
+        "told you not to",
+        "told him not to",
+        "told her not to",
+        "told us not to",
+        "told them not to"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Instruction",
+          "pattern": "tell + person + to + V1",
+          "meaning": "Birine bir şeyi yapmasını söylemek.",
+          "example": "She told me to wait.",
+          "translation": "Bana beklememi söyledi."
+        },
+        {
+          "title": "Negative instruction",
+          "pattern": "tell + person + not to + V1",
+          "meaning": "Birine bir şeyi yapmamasını söylemek.",
+          "example": "He told me not to worry.",
+          "translation": "Bana endişelenmememi söyledi."
+        }
+      ],
+      "id": 65
+    },
+    {
+      "term": "meant to",
+      "meaning": "amaçlanan; yapması beklenen; niyet etmiş",
+      "explanation": "be meant to + fiil: amaç/beklenti. I meant to call = aramaya niyet etmiştim. You're meant to wait = beklemen gerekiyor/bekleniyor.",
+      "example": "This tool is meant to save time.",
+      "translation": "Bu araç zaman kazandırmak için tasarlanmış.",
+      "aliases": [],
+      "known": false,
+      "category": "verb",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Expected/supposed",
+          "pattern": "be meant to + V1",
+          "meaning": "Bir şeyin beklenen/amaçlanan işlevini anlatır.",
+          "example": "This tool is meant to save time.",
+          "translation": "Bu araç zaman kazandırmak için tasarlanmış."
+        },
+        {
+          "title": "Intended but maybe didn't",
+          "pattern": "mean/meant to + V1",
+          "meaning": "Bir şeyi yapmaya niyet etmiş olmak.",
+          "example": "I meant to call you.",
+          "translation": "Seni aramaya niyet etmiştim."
+        }
+      ],
+      "id": 66
+    },
+    {
+      "term": "at its heart",
+      "meaning": "özünde; temelinde",
+      "explanation": "Bir şeyin esasını anlatır. At the heart of + şey = merkezinde / temelinde. Fiziksel veya mecazi olabilir.",
+      "example": "At its heart, this is a story about friendship.",
+      "translation": "Özünde bu, dostluk hakkında bir hikâye.",
+      "aliases": [
+        "at the heart of"
+      ],
+      "known": false,
+      "category": "adverb",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [],
+      "id": 67
+    },
+    {
+      "term": "at all",
+      "meaning": "hiç; herhangi bir şekilde",
+      "explanation": "Olumsuzda: not…at all = hiç. Soruda: any help at all? = hiç yardım var mı? Not at all, teşekkür yanıtında rica ederim olabilir.",
+      "example": "I don't understand it at all.",
+      "translation": "Bunu hiç anlamıyorum.",
+      "aliases": [
+        "not at all"
+      ],
+      "known": false,
+      "category": "adverb",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Negative emphasis",
+          "pattern": "not ... at all",
+          "meaning": "'Hiç' anlamıyla olumsuzluğu güçlendirir.",
+          "example": "I don't understand it at all.",
+          "translation": "Bunu hiç anlamıyorum."
+        },
+        {
+          "title": "Question emphasis",
+          "pattern": "... at all?",
+          "meaning": "Soruda 'hiç/herhangi bir şekilde' vurgusu yapar.",
+          "example": "Did it help at all?",
+          "translation": "Hiç yardımcı oldu mu?"
+        },
+        {
+          "title": "Polite reply",
+          "pattern": "Not at all.",
+          "meaning": "Teşekküre karşı 'rica ederim' anlamında kullanılabilir.",
+          "example": "Thanks for your help. — Not at all.",
+          "translation": "Yardımın için teşekkürler. — Rica ederim."
+        }
+      ],
+      "id": 69
+    },
+    {
+      "term": "for old times' sake",
+      "meaning": "eski günlerin hatırına",
+      "explanation": "Geçmişte paylaşılan anıları hatırlayıp bir şey yapmak için kullanılan sabit ifade.",
+      "example": "Let's meet for old times' sake.",
+      "translation": "Eski günlerin hatırına buluşalım.",
+      "aliases": [
+        "for old times sake",
+        "for old time's sake"
+      ],
+      "known": false,
+      "category": "adverb",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [],
+      "id": 70
+    },
+    {
+      "term": "grab dinner",
+      "meaning": "akşam yemeği yemek; bir şeyler atıştırmak",
+      "explanation": "Günlük ve rahat bir yemek önerisi. Grab lunch = öğle yemeği yemek; grab coffee = kahve almak/içmek. Bunlar aynı öğün değildir.",
+      "example": "Do you want to grab dinner tonight?",
+      "translation": "Bu akşam birlikte bir şeyler yemek ister misin?",
+      "aliases": [
+        "grabbing dinner",
+        "grabbed dinner",
+        "grabs dinner"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [],
+      "id": 71
+    },
+    {
+      "term": "seem to",
+      "meaning": "… gibi görünmek",
+      "explanation": "seem/seems/seemed to + yalın fiil. Kesin bilgi değil, izlenim: seems to work = işe yarıyor gibi. Seemed geçmişteki izlenimdir.",
+      "example": "This seems to work.",
+      "translation": "Bu işe yarıyor gibi görünüyor.",
+      "aliases": [
+        "seems to",
+        "seemed to"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Present impression",
+          "pattern": "seem to + V1",
+          "meaning": "Kesin olmayan bir izlenimi ifade eder.",
+          "example": "This seems to work.",
+          "translation": "Bu işe yarıyor gibi görünüyor."
+        },
+        {
+          "title": "Negative",
+          "pattern": "seem not to + V1",
+          "meaning": "Bir şeyin olmuyor gibi görünmesini ifade eder.",
+          "example": "He seems not to understand.",
+          "translation": "Anlamıyor gibi görünüyor."
+        }
+      ],
+      "id": 73
+    },
+    {
+      "term": "seem to have",
+      "meaning": "… yapmış gibi; … var gibi",
+      "explanation": "Ardından fiilin 3. hâli: seem to have left = gitmiş gibi. İsim gelirse: seem to have money = parası var gibi; geçmiş yapı değildir.",
+      "example": "They seem to have changed their minds.",
+      "translation": "Fikirlerini değiştirmiş gibi görünüyorlar.",
+      "aliases": [
+        "seems to have",
+        "seemed to have"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Past-looking inference",
+          "pattern": "seem to have + V3",
+          "meaning": "Geçmişte gerçekleşmiş gibi görünen eylem.",
+          "example": "They seem to have changed their minds.",
+          "translation": "Fikirlerini değiştirmiş gibi görünüyorlar."
+        },
+        {
+          "title": "Possession",
+          "pattern": "seem to have + noun",
+          "meaning": "Bir şeye sahipmiş gibi görünmek; bu kullanım perfect değildir.",
+          "example": "He seems to have enough time.",
+          "translation": "Yeterince zamanı var gibi görünüyor."
+        }
+      ],
+      "id": 74
+    },
+    {
+      "term": "become",
+      "meaning": "olmak; hâline gelmek",
+      "explanation": "become + sıfat/isim: become angry / a doctor. Çekim: become–became–become. Has become = hâline geldi; has became kullanılmaz.",
+      "example": "The problem has become serious.",
+      "translation": "Sorun ciddi hâle geldi.",
+      "aliases": [
+        "became",
+        "becomes",
+        "becoming"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": false,
+      "word_family": {},
+      "related_usages": [],
+      "id": 75
+    },
+    {
+      "term": "to",
+      "meaning": "-e/-a; yapmak için; yapmak",
+      "explanation": "YÖN: to London = Londra’ya. ALICI: to me = bana. AMAÇ: to learn = öğrenmek için.\nFİİL TAMAMLAMA: want to learn = öğrenmek istemek; her to + fiil amaç değildir.\nDİĞER: from 2 to 5 = 2’den 5’e; ten to six = altıya on kala; prefer tea to coffee = çayı kahveye tercih etmek.\nKALIP: look forward to meeting = buluşmayı beklemek; burada to + -ing. Go home ifadesinde to yok.",
+      "example": "I went to my room to study.",
+      "translation": "Çalışmak için odama gittim.",
+      "aliases": [],
+      "known": false,
+      "category": "",
+      "is_phrase": false,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Direction",
+          "pattern": "to + place",
+          "meaning": "Yön/hedef bildirir.",
+          "example": "I'm going to the office.",
+          "translation": "Ofise gidiyorum."
+        },
+        {
+          "title": "Receiver",
+          "pattern": "to + person",
+          "meaning": "Bir şeyin alıcısını gösterir.",
+          "example": "Send the file to me.",
+          "translation": "Dosyayı bana gönder."
+        },
+        {
+          "title": "Purpose",
+          "pattern": "to + V1",
+          "meaning": "Bir eylemin amacını gösterebilir.",
+          "example": "I opened Grafana to check the logs.",
+          "translation": "Logları kontrol etmek için Grafana'yı açtım."
+        },
+        {
+          "title": "Infinitive complement",
+          "pattern": "verb + to + V1",
+          "meaning": "Bazı fiillerden sonra to infinitive gelir.",
+          "example": "I want to learn English.",
+          "translation": "İngilizce öğrenmek istiyorum."
+        },
+        {
+          "title": "Preposition before gerund",
+          "pattern": "look forward to + V-ing",
+          "meaning": "Bazı kalıplarda to prepositiondır ve ardından V-ing gelir.",
+          "example": "I look forward to meeting you.",
+          "translation": "Seninle tanışmayı dört gözle bekliyorum."
+        }
+      ],
+      "id": 80
+    },
+    {
+      "term": "for",
+      "meaning": "için; boyunca; karşılığında",
+      "explanation": "KİŞİ: for you = senin için. SÜRE: for two hours = iki saat boyunca. NEDEN: thanks for helping = yardım ettiğin için sağ ol.\nKULLANIM: useful for cutting = kesmeye yarar. EYLEM AMACI: I came to help = yardım etmek için geldim; burada for helping değil.\nDİĞER: for $10 = 10 dolara; for Friday = cuma günü için; for London = Londra’ya doğru. Look for = aramak; be for = desteklemek.",
+      "example": "I bought this for you.",
+      "translation": "Bunu senin için aldım.",
+      "aliases": [],
+      "known": false,
+      "category": "",
+      "is_phrase": false,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Beneficiary",
+          "pattern": "for + person",
+          "meaning": "Birinin yararına/ona yönelik.",
+          "example": "I bought this for you.",
+          "translation": "Bunu senin için aldım."
+        },
+        {
+          "title": "Duration",
+          "pattern": "for + period",
+          "meaning": "Bir sürenin ne kadar devam ettiğini gösterir.",
+          "example": "I've been studying for two hours.",
+          "translation": "İki saattir çalışıyorum."
+        },
+        {
+          "title": "Reason",
+          "pattern": "for + noun/V-ing",
+          "meaning": "Bir şeyin nedenini belirtir.",
+          "example": "Thanks for helping me.",
+          "translation": "Bana yardım ettiğin için teşekkürler."
+        },
+        {
+          "title": "Function",
+          "pattern": "for + V-ing",
+          "meaning": "Bir şeyin ne işe yaradığını gösterebilir.",
+          "example": "This tool is useful for analyzing logs.",
+          "translation": "Bu araç log analiz etmek için kullanışlıdır."
+        }
+      ],
+      "id": 81
+    },
+    {
+      "term": "with",
+      "meaning": "ile; birlikte; … olan",
+      "explanation": "BİRLİKTELİK: with me = benimle. ARAÇ: with a knife = bıçakla. ÖZELLİK: with blue eyes = mavi gözlü.\nTAVIR: with care = dikkatle. DUYGU: angry with him = ona kızgın.\nDİĞER: with your help = yardımınla; agree with = aynı fikirde olmak. Araç için with, yöntemde by + -ing: cut with a knife / learn by reading.",
+      "example": "I opened the door with a key.",
+      "translation": "Kapıyı anahtarla açtım.",
+      "aliases": [],
+      "known": false,
+      "category": "",
+      "is_phrase": false,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Together",
+          "pattern": "with + person",
+          "meaning": "Birliktelik bildirir.",
+          "example": "I went with my friend.",
+          "translation": "Arkadaşımla gittim."
+        },
+        {
+          "title": "Instrument",
+          "pattern": "with + tool",
+          "meaning": "Kullanılan aracı belirtir.",
+          "example": "I opened it with a key.",
+          "translation": "Anahtarla açtım."
+        },
+        {
+          "title": "Characteristic",
+          "pattern": "noun + with + feature",
+          "meaning": "Bir özelliği olan kişi/şeyi tanımlar.",
+          "example": "A man with blue eyes entered.",
+          "translation": "Mavi gözlü bir adam içeri girdi."
+        }
+      ],
+      "id": 82
+    },
+    {
+      "term": "by",
+      "meaning": "tarafından; yaparak; en geç; yanında",
+      "explanation": "YAPAN: written by John = John tarafından yazılmış. YÖNTEM: by practicing = pratik yaparak. KONUM: by the window = pencerenin yanında.\nSON TARİH: by Friday = en geç cuma. Until Friday = cumaya kadar devam ederek.\nDİĞER: by bus = otobüsle; by hand = elle; by myself = tek başıma; by mistake = yanlışlıkla; rise by 10% = %10 artmak.\nPasifte cansız neden de olabilir: damaged by fire = yangından zarar görmüş.",
+      "example": "You can improve by practicing every day.",
+      "translation": "Her gün pratik yaparak gelişebilirsin.",
+      "aliases": [],
+      "known": false,
+      "category": "",
+      "is_phrase": false,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Agent",
+          "pattern": "by + person",
+          "meaning": "Pasif cümlede eylemi yapanı gösterir.",
+          "example": "The code was written by Sarah.",
+          "translation": "Kod Sarah tarafından yazıldı."
+        },
+        {
+          "title": "Method",
+          "pattern": "by + V-ing",
+          "meaning": "Bir şeyin nasıl yapıldığını gösterir.",
+          "example": "You improve by practicing.",
+          "translation": "Pratik yaparak gelişirsin."
+        },
+        {
+          "title": "Deadline",
+          "pattern": "by + time",
+          "meaning": "En geç o zamana kadar anlamı verir.",
+          "example": "Finish it by Friday.",
+          "translation": "En geç cumaya kadar bitir."
+        },
+        {
+          "title": "Transport",
+          "pattern": "by + transport",
+          "meaning": "Ulaşım yöntemini belirtir.",
+          "example": "I came by bus.",
+          "translation": "Otobüsle geldim."
+        }
+      ],
+      "id": 83
+    },
+    {
+      "term": "at",
+      "meaning": "belirli bir noktada / -de/-da",
+      "explanation": "Yer veya zamanı bir nokta gibi gösterir. Yer: at home, at work, at the door. Kesin zaman: at 8 o'clock, at noon, at night. Ayrıca hedef gösteren yapılarda görülür: look at me, laugh at him.",
+      "example": "I'll be at home at 8 o'clock.",
+      "translation": "Saat 8'de evde olacağım.",
+      "aliases": [
+        "at"
+      ],
+      "known": false,
+      "category": "",
+      "is_phrase": false,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Point in place",
+          "pattern": "at + specific place",
+          "meaning": "Konumu bir nokta gibi gösterir.",
+          "example": "I'll meet you at the door.",
+          "translation": "Kapıda buluşacağım."
+        },
+        {
+          "title": "Exact time",
+          "pattern": "at + clock time",
+          "meaning": "Kesin saat/zaman noktası.",
+          "example": "The meeting starts at 9.",
+          "translation": "Toplantı 9'da başlıyor."
+        },
+        {
+          "title": "Target",
+          "pattern": "verb + at + target",
+          "meaning": "Bakış/tepki gibi eylemlerin hedefini gösterir.",
+          "example": "Look at me.",
+          "translation": "Bana bak."
+        }
+      ],
+      "id": 84
+    },
+    {
+      "term": "at will",
+      "meaning": "istediği zaman; dilediği gibi",
+      "explanation": "Serbestçe, kendi seçimine göre. Fire at will = uygun gördüğünde ateş et; her atış için yeni emir bekleme.",
+      "example": "You can leave at will.",
+      "translation": "İstediğin zaman ayrılabilirsin.",
+      "aliases": [],
+      "known": false,
+      "category": "adverb",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [],
+      "id": 89
+    },
+    {
+      "term": "for example",
+      "meaning": "örneğin; mesela",
+      "explanation": "Bir düşünceyi somut örnekle açıklar. Cümlenin başında veya içinde kullanılabilir.",
+      "example": "Some animals, for example cats, sleep a lot.",
+      "translation": "Bazı hayvanlar, örneğin kediler, çok uyur.",
+      "aliases": [],
+      "known": false,
+      "category": "adverb",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [],
+      "id": 98
+    },
+    {
+      "term": "look for",
+      "meaning": "aramak; bulmaya çalışmak",
+      "explanation": "look for + kişi/şey. Look at = bakmak; look for = aramak. Looking for work = iş aramak.",
+      "example": "I'm looking for my keys.",
+      "translation": "Anahtarlarımı arıyorum.",
+      "aliases": [
+        "looking for",
+        "looked for",
+        "looks for"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [],
+      "id": 99
+    },
+    {
+      "term": "by the way",
+      "meaning": "bu arada; sırası gelmişken",
+      "explanation": "Sohbete ek bilgi veya yeni konu getirir. Buradaki by tek başına tarafından diye çevrilmez.",
+      "example": "By the way, how was your trip?",
+      "translation": "Bu arada, yolculuğun nasıldı?",
+      "aliases": [],
+      "known": false,
+      "category": "adverb",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [],
+      "id": 104
+    },
+    {
+      "term": "assume",
+      "meaning": "varsaymak / bir rol, pozisyon veya sorumluluk üstlenmek",
+      "explanation": "İki yaygın kullanımı vardır. 1) ASSUME + clause → bir şeyi doğru kabul etmek, varsaymak: I assume he's right. 2) ASSUME + role/position/control/responsibility → bir rolü, pozisyonu veya sorumluluğu almak/üstlenmek: assume control, assume responsibility, assume a position.",
+      "example": "Assume firing position.",
+      "translation": "Ateş pozisyonu alın.",
+      "aliases": [
+        "assume",
+        "assumes",
+        "assumed",
+        "assuming"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": false,
+      "word_family": {
+        "verb": {
+          "term": "assume",
+          "meaning": "varsaymak; üstlenmek",
+          "example": "I assumed the task would be easy.",
+          "translation": "Görevin kolay olacağını varsaydım."
+        },
+        "noun": {
+          "term": "assumption",
+          "meaning": "varsayım",
+          "example": "That assumption was incorrect.",
+          "translation": "Bu varsayım yanlıştı."
+        }
+      },
+      "related_usages": [
+        {
+          "title": "Make an assumption",
+          "pattern": "assume + clause",
+          "meaning": "Bir şeyi kanıt olmadan doğru kabul etmek.",
+          "example": "I assume he's already left.",
+          "translation": "Sanırım çoktan ayrıldı."
+        },
+        {
+          "title": "Take responsibility/role",
+          "pattern": "assume + role/control/responsibility",
+          "meaning": "Bir rolü veya sorumluluğu üstlenmek.",
+          "example": "She assumed responsibility for the project.",
+          "translation": "Projenin sorumluluğunu üstlendi."
+        }
+      ],
+      "id": 105
+    },
+    {
+      "term": "on behalf",
+      "meaning": "adına / temsilen / birinin yerine",
+      "explanation": "Bir kişi, grup veya kurum adına konuşurken ya da hareket ederken kullanılır. Yapı: on behalf of + kişi/kurum. Örn: on behalf of my team = ekibim adına, on behalf of the company = şirket adına. Özellikle resmi konuşmalarda, iş hayatında, teşekkürlerde ve temsil durumlarında yaygındır.",
+      "example": "I'm speaking on behalf of my team.",
+      "translation": "Ekibim adına konuşuyorum.",
+      "aliases": [
+        "on behalf of",
+        "on my behalf",
+        "on your behalf",
+        "on his behalf",
+        "on her behalf",
+        "on our behalf",
+        "on their behalf"
+      ],
+      "known": false,
+      "category": "adverb",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [],
+      "id": 107
+    },
+    {
+      "term": "should have + V3",
+      "meaning": "yapmalıydı / yapmış olmalıydı",
+      "explanation": "Geçmiş hakkında konuşur. En yaygın kullanım: yapılması doğru veya iyi olurdu ama yapılmadı → I should have studied = çalışmalıydım. Başkalarını eleştirirken de kullanılır: You should have told me = bana söylemeliydin. Ayrıca geçmiş hakkında güçlü tahmin için kullanılabilir: He should have arrived by now = şimdiye kadar varmış olmalı.",
+      "example": "I should have studied more before the interview.",
+      "translation": "Mülakattan önce daha fazla çalışmalıydım.",
+      "aliases": [
+        "should have",
+        "should've"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [],
+      "id": 108
+    },
+    {
+      "term": "have been",
+      "meaning": "oldum/bulundum / bir süredir ... durumundayım / ... yapıyorum",
+      "explanation": "Geçmişte başlayıp şimdiyle bağlantısı olan durumlarda kullanılır. 1) have been + durum/yer → I have been busy = bir süredir meşgulüm; I have been there = orada bulundum. 2) have been + V-ing → geçmişte başlayıp devam eden eylem: I have been studying = bir süredir çalışıyorum. 3) have been + V3 → passive: I have been invited = davet edildim. He/she/it ile 'has been' kullanılır.",
+      "example": "I have been studying English for two hours.",
+      "translation": "İki saattir İngilizce çalışıyorum.",
+      "aliases": [
+        "have been",
+        "has been",
+        "I've been",
+        "you've been",
+        "we've been",
+        "they've been",
+        "he's been",
+        "she's been",
+        "it's been"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Experience/location",
+          "pattern": "have been + place",
+          "meaning": "Bir yerde bulunmuş olmayı anlatır.",
+          "example": "I've been to Italy.",
+          "translation": "İtalya'da bulundum."
+        },
+        {
+          "title": "Continuing state",
+          "pattern": "have been + adjective",
+          "meaning": "Geçmişte başlayıp şimdiyle bağlantılı durumu anlatır.",
+          "example": "I've been busy lately.",
+          "translation": "Son zamanlarda meşgulüm."
+        },
+        {
+          "title": "Present perfect continuous",
+          "pattern": "have been + V-ing",
+          "meaning": "Geçmişte başlayıp devam eden eylem.",
+          "example": "I've been studying for two hours.",
+          "translation": "İki saattir çalışıyorum."
+        },
+        {
+          "title": "Present perfect passive",
+          "pattern": "have been + V3",
+          "meaning": "Present perfect passive yapı.",
+          "example": "I've been invited to the meeting.",
+          "translation": "Toplantıya davet edildim."
+        }
+      ],
+      "id": 109
+    },
+    {
+      "term": "get / got",
+      "meaning": "almak / elde etmek / ulaşmak / olmak / anlamak",
+      "explanation": "GET çok geniş kullanılan bir fiildir; anlamı yanındaki kelimeye göre değişir. get-got-got/gotten. 1) ALMAK/ELDE ETMEK: get a job = iş bulmak/almak. 2) ULAŞMAK: get home = eve varmak. 3) DURUM DEĞİŞİMİ, get + adjective: get tired = yorulmak, get better = iyileşmek. 4) ANLAMAK: I get it = anladım. 5) GET + V3: get dressed = giyinmek, get fired = kovulmak. GOT çoğunlukla bunların geçmiş halidir: I got tired = yoruldum, I got fired = kovuldum.",
+      "example": "I got tired, so I went home.",
+      "translation": "Yoruldum, bu yüzden eve gittim.",
+      "aliases": [
+        "get",
+        "gets",
+        "getting",
+        "got",
+        "gotten"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": false,
+      "word_family": {},
+      "related_usages": [],
+      "id": 110
+    },
+    {
+      "term": "who",
+      "meaning": "... olan kişi / ... yapan kişi",
+      "explanation": "Bir KİŞİ hakkında ek bilgi verir. person + who + clause. WHO'dan sonraki bölüm önceki kişiyi açıklar. Örn: the man who works here = burada çalışan adam.",
+      "example": "The man who called me was my old manager.",
+      "translation": "Beni arayan adam eski yöneticimdi.",
+      "aliases": [
+        "who"
+      ],
+      "known": false,
+      "category": "",
+      "is_phrase": false,
+      "word_family": {},
+      "related_usages": [],
+      "id": 111
+    },
+    {
+      "term": "which",
+      "meaning": "... olan şey / ... ki o",
+      "explanation": "Bir ŞEY veya nesne hakkında ek bilgi verir. thing + which + clause. Örn: the tool which I use = kullandığım araç. Konuşmada birçok durumda WHICH yerine THAT da kullanılabilir.",
+      "example": "This is the tool which I use every day.",
+      "translation": "Bu, her gün kullandığım araç.",
+      "aliases": [
+        "which"
+      ],
+      "known": false,
+      "category": "",
+      "is_phrase": false,
+      "word_family": {},
+      "related_usages": [],
+      "id": 112
+    },
+    {
+      "term": "that",
+      "meaning": "... olan / ... ki / ... olduğunu",
+      "explanation": "İki çok yaygın kullanımı vardır. 1) Relative clause: kişi veya şey hakkında bilgi verir → the movie that I watched = izlediğim film. 2) Content clause: think, know, say gibi fiillerden sonra bir düşünce/bilgiyi bağlar → I think that he is right = onun haklı olduğunu düşünüyorum. Konuşmada bu ikinci THAT sıkça düşürülebilir: I think he's right.",
+      "example": "The movie that I'm watching is easy to follow.",
+      "translation": "İzlediğim filmi takip etmek kolay.",
+      "aliases": [
+        "that"
+      ],
+      "known": false,
+      "category": "",
+      "is_phrase": false,
+      "word_family": {},
+      "related_usages": [],
+      "id": 113
+    },
+    {
+      "term": "where",
+      "meaning": "... olduğu yer / ... yerde",
+      "explanation": "Bir YER hakkında ek bilgi verir. place + where + clause. WHERE'i zihninde 'there' ile test edebilirsin: the company where I work → I work there.",
+      "example": "This is the company where I work.",
+      "translation": "Burası çalıştığım şirket.",
+      "aliases": [
+        "where"
+      ],
+      "known": false,
+      "category": "",
+      "is_phrase": false,
+      "word_family": {},
+      "related_usages": [],
+      "id": 114
+    },
+    {
+      "term": "when",
+      "meaning": "... olduğu zaman / ... zaman",
+      "explanation": "Bir ZAMAN hakkında ek bilgi verir. time/day/moment + when + clause. WHEN'i zihninde 'then/at that time' ile test edebilirsin: the day when I started → I started on that day.",
+      "example": "I remember the day when I started my first job.",
+      "translation": "İlk işime başladığım günü hatırlıyorum.",
+      "aliases": [
+        "when"
+      ],
+      "known": false,
+      "category": "",
+      "is_phrase": false,
+      "word_family": {},
+      "related_usages": [],
+      "id": 115
+    },
+    {
+      "term": "have been / has been",
+      "meaning": "bulundum / bir süredir ... durumundayım / ... yapıyorum",
+      "explanation": "Geçmişi şimdiye bağlar. 1) have been + yer/durum → I have been there = orada bulundum; I've been busy = bir süredir meşgulüm. 2) have been + V-ing → geçmişte başlayıp devam eden eylem: I've been studying = bir süredir çalışıyorum. 3) have been + V3 → passive: I've been invited = davet edildim. I/you/we/they → have been; he/she/it → has been.",
+      "example": "I've been studying English for two hours.",
+      "translation": "İki saattir İngilizce çalışıyorum.",
+      "aliases": [
+        "have been",
+        "has been",
+        "I've been",
+        "you've been",
+        "we've been",
+        "they've been",
+        "he's been",
+        "she's been",
+        "it's been"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Subject agreement",
+          "pattern": "I/you/we/they have been; he/she/it has been",
+          "meaning": "Özneye göre have/has seçilir.",
+          "example": "She has been busy all day.",
+          "translation": "Bütün gün meşguldü."
+        },
+        {
+          "title": "Continuous",
+          "pattern": "have/has been + V-ing",
+          "meaning": "Devam eden eylem.",
+          "example": "He has been working since morning.",
+          "translation": "Sabahtan beri çalışıyor."
+        },
+        {
+          "title": "Passive",
+          "pattern": "have/has been + V3",
+          "meaning": "Present perfect passive.",
+          "example": "The issue has been fixed.",
+          "translation": "Sorun giderildi."
+        }
+      ],
+      "id": 116
+    },
+    {
+      "term": "would",
+      "meaning": "-erdi/-ardı / isterdim / yapardım",
+      "explanation": "WOULD + V1 kullanılır. 1) Varsayımsal durum: I would go = giderdim. 2) Kibar istek/tercih: I would like = isterdim. 3) Geçmişten bakılan gelecek: I knew he would come = geleceğini biliyordum. 4) Geçmişte tekrarlanan davranışları da anlatabilir.",
+      "example": "I would take the job if I had the chance.",
+      "translation": "Fırsatım olsaydı işi kabul ederdim.",
+      "aliases": [
+        "would",
+        "wouldn't",
+        "I'd",
+        "you'd",
+        "he'd",
+        "she'd",
+        "we'd",
+        "they'd"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": false,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Hypothetical",
+          "pattern": "would + V1",
+          "meaning": "Varsayımsal sonucu ifade eder.",
+          "example": "I would go if I had time.",
+          "translation": "Vaktim olsa giderdim."
+        },
+        {
+          "title": "Polite preference",
+          "pattern": "would like + noun/to V1",
+          "meaning": "Kibar istek veya tercih.",
+          "example": "I'd like some coffee.",
+          "translation": "Biraz kahve isterim."
+        },
+        {
+          "title": "Past habit",
+          "pattern": "would + V1",
+          "meaning": "Geçmişte tekrarlanan eylemler için kullanılabilir.",
+          "example": "Every summer, we would visit my grandparents.",
+          "translation": "Her yaz büyükannemleri ziyaret ederdik."
+        }
+      ],
+      "id": 117
+    },
+    {
+      "term": "could",
+      "meaning": "yapabilirdi / yapabilirdim / olabilir",
+      "explanation": "COULD + V1 kullanılır. 1) Geçmiş yetenek: I could swim = yüzebiliyordum. 2) İhtimal: It could work = işe yarayabilir. 3) Kibar rica: Could you help me? = Bana yardım edebilir misin? CAN'e göre daha yumuşak olabilir.",
+      "example": "I thought I could solve the problem.",
+      "translation": "Sorunu çözebileceğimi düşündüm.",
+      "aliases": [
+        "could",
+        "couldn't"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": false,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Past ability",
+          "pattern": "could + V1",
+          "meaning": "Geçmişte genel yetenek.",
+          "example": "I could swim when I was five.",
+          "translation": "Beş yaşımdayken yüzebiliyordum."
+        },
+        {
+          "title": "Possibility",
+          "pattern": "could + V1",
+          "meaning": "Olasılık belirtir.",
+          "example": "It could work.",
+          "translation": "İşe yarayabilir."
+        },
+        {
+          "title": "Polite request",
+          "pattern": "Could you + V1?",
+          "meaning": "Kibar rica.",
+          "example": "Could you help me?",
+          "translation": "Bana yardım edebilir misin?"
+        }
+      ],
+      "id": 118
+    },
+    {
+      "term": "might / may",
+      "meaning": "olabilir / belki / yapabilir",
+      "explanation": "MIGHT/MAY + V1 ihtimal belirtir. I might go = belki giderim. It may work = işe yarayabilir. MIGHT genellikle daha belirsiz veya temkinli bir ihtimal hissi verir. MAY ayrıca izin anlamında da kullanılabilir: May I come in?",
+      "example": "I might apply for that job.",
+      "translation": "O işe başvurabilirim / belki başvururum.",
+      "aliases": [
+        "might",
+        "might not",
+        "may",
+        "may not"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": false,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Possibility",
+          "pattern": "may/might + V1",
+          "meaning": "Olasılık bildirir.",
+          "example": "It might rain later.",
+          "translation": "Daha sonra yağmur yağabilir."
+        },
+        {
+          "title": "Past possibility",
+          "pattern": "may/might have + V3",
+          "meaning": "Geçmişte olmuş olabilecek durum.",
+          "example": "He may have missed the train.",
+          "translation": "Treni kaçırmış olabilir."
+        }
+      ],
+      "id": 119
+    },
+    {
+      "term": "have to / had to",
+      "meaning": "zorunda olmak / zorunda kalmak",
+      "explanation": "HAVE TO + V1 zorunluluk anlatır: I have to leave = gitmek zorundayım. HAD TO geçmişidir: I had to leave = gitmek zorundaydım/kaldım. DON'T HAVE TO ise 'zorunda değilsin' demektir; 'yapmamalısın' anlamına gelmez.",
+      "example": "I had to leave the meeting early.",
+      "translation": "Toplantıdan erken ayrılmak zorunda kaldım.",
+      "aliases": [
+        "have to",
+        "has to",
+        "had to",
+        "having to",
+        "don't have to",
+        "doesn't have to",
+        "didn't have to"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Present necessity",
+          "pattern": "have/has to + V1",
+          "meaning": "Şimdiki/genel zorunluluk.",
+          "example": "I have to leave now.",
+          "translation": "Şimdi gitmek zorundayım."
+        },
+        {
+          "title": "Past necessity",
+          "pattern": "had to + V1",
+          "meaning": "Geçmişteki zorunluluk.",
+          "example": "I had to work yesterday.",
+          "translation": "Dün çalışmak zorundaydım."
+        }
+      ],
+      "id": 120
+    },
+    {
+      "term": "used to + V1",
+      "meaning": "eskiden ... yapardım / ... idi",
+      "explanation": "Geçmişte düzenli olan ama artık geçerli olmayan alışkanlık veya durumları anlatır. USED TO + V1: I used to work there = eskiden orada çalışırdım. I used to be shy = eskiden utangaçtım. 'Be used to + V-ing' farklı bir yapıdır ve 'alışkın olmak' demektir.",
+      "example": "I used to work from an office every day.",
+      "translation": "Eskiden her gün ofisten çalışırdım.",
+      "aliases": [
+        "used to",
+        "didn't use to",
+        "did you use to"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Past habit/state",
+          "pattern": "used to + V1",
+          "meaning": "Geçmişte olan ama artık olmayan alışkanlık/durum.",
+          "example": "I used to live here.",
+          "translation": "Eskiden burada yaşardım."
+        },
+        {
+          "title": "Negative/question form",
+          "pattern": "didn't use to / did ... use to?",
+          "meaning": "Did/didn't ile genellikle use to yazılır.",
+          "example": "Did you use to work here?",
+          "translation": "Eskiden burada çalışır mıydın?"
+        }
+      ],
+      "id": 121
+    },
+    {
+      "term": "be supposed to",
+      "meaning": "yapması beklenmek / yapması gerekmek",
+      "explanation": "BE SUPPOSED TO + V1; plan, kural veya beklenti anlatır. I'm supposed to be there at 9 = saat 9'da orada olmam gerekiyor/bekleniyor. Geçmişte yapılması beklenen bir şey için was/were supposed to kullanılır.",
+      "example": "I'm supposed to finish this today.",
+      "translation": "Bunu bugün bitirmem gerekiyor / bitirmem bekleniyor.",
+      "aliases": [
+        "supposed to",
+        "I'm supposed to",
+        "you're supposed to",
+        "he's supposed to",
+        "she's supposed to",
+        "we're supposed to",
+        "they're supposed to",
+        "was supposed to",
+        "were supposed to"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Expectation/rule",
+          "pattern": "be supposed to + V1",
+          "meaning": "Beklenti, kural veya görev.",
+          "example": "You're supposed to wear a badge.",
+          "translation": "Rozet takman gerekiyor."
+        },
+        {
+          "title": "Expected event",
+          "pattern": "be supposed to + V1",
+          "meaning": "Olması beklenen olay.",
+          "example": "The train is supposed to arrive at six.",
+          "translation": "Trenin altıda gelmesi bekleniyor."
+        }
+      ],
+      "id": 122
+    },
+    {
+      "term": "be able to",
+      "meaning": "yapabilmek",
+      "explanation": "BE ABLE TO + V1, CAN gibi yetenek veya imkan anlatır fakat farklı zamanlarda daha rahat kullanılabilir. I am able to do it = yapabiliyorum. I was able to do it = yapabildim. I'll be able to do it = yapabileceğim.",
+      "example": "I'll be able to finish it tomorrow.",
+      "translation": "Onu yarın bitirebileceğim.",
+      "aliases": [
+        "able to",
+        "am able to",
+        "is able to",
+        "are able to",
+        "was able to",
+        "were able to",
+        "be able to",
+        "been able to"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Ability",
+          "pattern": "be able to + V1",
+          "meaning": "Can/could yerine farklı zamanlarda yetenek/olanak.",
+          "example": "I'll be able to help tomorrow.",
+          "translation": "Yarın yardım edebileceğim."
+        },
+        {
+          "title": "Specific past achievement",
+          "pattern": "was/were able to + V1",
+          "meaning": "Belirli bir geçmiş durumda başarabilmek.",
+          "example": "We were able to fix the bug.",
+          "translation": "Hatanın düzeltilmesini başardık."
+        }
+      ],
+      "id": 123
+    },
+    {
+      "term": "could have + V3",
+      "meaning": "yapabilirdim / yapmış olabilir",
+      "explanation": "Geçmişte mümkün olan bir şeyi anlatır. 1) Fırsat vardı ama gerçekleşmedi: I could have called you = seni arayabilirdim. 2) Geçmiş hakkında ihtimal: He could have forgotten = unutmuş olabilir. Yapı her zaman COULD HAVE + V3'tür.",
+      "example": "I could have prepared better for the interview.",
+      "translation": "Mülakata daha iyi hazırlanabilirdim.",
+      "aliases": [
+        "could have",
+        "could've",
+        "couldn't have"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Unrealized possibility",
+          "pattern": "could have + V3",
+          "meaning": "Yapılabilirdi ama yapılmadı.",
+          "example": "I could have called you.",
+          "translation": "Seni arayabilirdim."
+        },
+        {
+          "title": "Past possibility",
+          "pattern": "could have + V3",
+          "meaning": "Geçmişte mümkün olmuş olabilecek durum.",
+          "example": "It could have been worse.",
+          "translation": "Daha kötü olabilirdi."
+        }
+      ],
+      "id": 124
+    },
+    {
+      "term": "would have + V3",
+      "meaning": "yapardım / yapmış olurdum",
+      "explanation": "Gerçekte gerçekleşmemiş geçmiş bir sonucu anlatır. Genellikle bir şart veya engel vardır: I would have gone, but I was sick = giderdim ama hastaydım. If yapılarında çok görülür: If I had known, I would have helped.",
+      "example": "I would have accepted the offer if it had been remote.",
+      "translation": "Uzaktan olsaydı teklifi kabul ederdim.",
+      "aliases": [
+        "would have",
+        "would've",
+        "wouldn't have"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Unreal past result",
+          "pattern": "would have + V3",
+          "meaning": "Geçmişte gerçekleşmeyen koşulun sonucu.",
+          "example": "I would have gone if I had known.",
+          "translation": "Bilseydim giderdim."
+        }
+      ],
+      "id": 125
+    },
+    {
+      "term": "being + V3",
+      "meaning": "edilmek / ediliyor olmak / edilme",
+      "explanation": "BEING + V3 passive yapıdır; özne eylemi yapan değil, eyleme maruz kalandır. He is being watched = izleniyor. I hate being ignored = görmezden gelinmekten nefret ediyorum. 'am/is/are being + V3' devam eden passive eylemi gösterir.",
+      "example": "People are being misled by false information.",
+      "translation": "İnsanlar yanlış bilgilerle yanıltılıyor.",
+      "aliases": [
+        "being"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Passive gerund/continuous passive",
+          "pattern": "being + V3",
+          "meaning": "Pasif durumda olmayı/eylemi isimleştirir veya devam eden pasifi kurar.",
+          "example": "I hate being ignored.",
+          "translation": "Görmezden gelinmekten nefret ederim."
+        }
+      ],
+      "id": 126
+    },
+    {
+      "term": "fall into place",
+      "meaning": "yerine oturmak / taşların yerine oturması",
+      "explanation": "Bir durumun parçalarının zamanla düzene girmesi, anlaşılır hale gelmesi veya işlerin doğru şekilde birleşmeye başlaması anlamında kullanılır. Everything fell into place = her şey sonunda yerine oturdu. Doğrudan 'her şey yolunda gidiyor' değil; daha çok karışık veya belirsiz şeylerin düzene girmesini anlatır.",
+      "example": "Everything is finally starting to fall into place.",
+      "translation": "Sonunda her şey yavaş yavaş yerine oturmaya başlıyor.",
+      "aliases": [
+        "fall into place",
+        "falls into place",
+        "fell into place",
+        "fallen into place",
+        "falling into place"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Things start working",
+          "pattern": "fall into place",
+          "meaning": "Parçaların/işlerin giderek yoluna girmesi.",
+          "example": "After weeks of planning, everything fell into place.",
+          "translation": "Haftalarca planlamadan sonra her şey yoluna girdi."
+        }
+      ],
+      "id": 127
+    },
+    {
+      "term": "confront",
+      "meaning": "yüzleşmek / karşı karşıya kalmak",
+      "explanation": "Bir sorun, kişi veya zor durumla doğrudan karşı karşıya gelmek. confront someone = biriyle yüzleşmek. be confronted with/by = bir şeyle karşı karşıya kalmak.",
+      "example": "We were confronted with a difficult situation.",
+      "translation": "Zor bir durumla karşı karşıya kaldık.",
+      "aliases": [
+        "confront",
+        "confronts",
+        "confronted",
+        "confronting",
+        "confronted with",
+        "confronted by"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": false,
+      "word_family": {
+        "verb": {
+          "term": "confront",
+          "meaning": "yüzleşmek; karşı karşıya gelmek",
+          "example": "We need to confront the problem.",
+          "translation": "Sorunla yüzleşmemiz gerekiyor."
+        },
+        "noun": {
+          "term": "confrontation",
+          "meaning": "yüzleşme; çatışma",
+          "example": "They wanted to avoid a confrontation.",
+          "translation": "Bir çatışmadan kaçınmak istediler."
+        },
+        "adjective": {
+          "term": "confrontational",
+          "meaning": "çatışmacı",
+          "example": "His tone became confrontational.",
+          "translation": "Üslubu çatışmacı hâle geldi."
+        }
+      },
+      "related_usages": [],
+      "id": 128
+    },
+    {
+      "term": "wish to + V1",
+      "meaning": "... yapmak istemek",
+      "explanation": "WISH TO + V1, 'want to' gibi istemek anlamına gelir fakat daha resmi ve kibar bir kullanımdır. He wishes to speak = konuşmak istiyor. Günlük konuşmada genellikle want to daha yaygındır.",
+      "example": "He wishes to speak with you privately.",
+      "translation": "Sizinle özel olarak konuşmak istiyor.",
+      "aliases": [
+        "wish to",
+        "wishes to",
+        "wished to"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Formal desire",
+          "pattern": "wish to + V1",
+          "meaning": "Want to'nun daha resmî biçimi.",
+          "example": "I wish to speak to the manager.",
+          "translation": "Müdürle konuşmak istiyorum."
+        }
+      ],
+      "id": 129
+    },
+    {
+      "term": "appear",
+      "meaning": "görünmek / ortaya çıkmak / belirmek",
+      "explanation": "İki önemli kullanımı vardır. 1) appear = ortaya çıkmak/belirmek: A man appeared at the door. 2) appear to + V1 = ... gibi görünmek: He appears to know the answer. 'It appears that...' da 'görünüşe göre...' anlamındadır.",
+      "example": "He appears to know what happened.",
+      "translation": "Ne olduğunu biliyor gibi görünüyor.",
+      "aliases": [
+        "appear",
+        "appears",
+        "appeared",
+        "appearing",
+        "appear to",
+        "appears to",
+        "appeared to",
+        "it appears that"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": false,
+      "word_family": {
+        "verb": {
+          "term": "appear",
+          "meaning": "görünmek; ortaya çıkmak",
+          "example": "The problem appears to be serious.",
+          "translation": "Sorun ciddi görünüyor."
+        },
+        "noun": {
+          "term": "appearance",
+          "meaning": "görünüş; ortaya çıkış",
+          "example": "Her appearance surprised everyone.",
+          "translation": "Ortaya çıkışı herkesi şaşırttı."
+        },
+        "adjective": {
+          "term": "apparent",
+          "meaning": "belli; görünür",
+          "example": "The difference became apparent.",
+          "translation": "Fark belirgin hâle geldi."
+        },
+        "adverb": {
+          "term": "apparently",
+          "meaning": "görünüşe göre",
+          "example": "Apparently, it worked.",
+          "translation": "Görünüşe göre işe yaradı."
+        }
+      },
+      "related_usages": [],
+      "id": 130
+    },
+    {
+      "term": "utmost intensity",
+      "meaning": "en yüksek yoğunluk / azami şiddet",
+      "explanation": "UTMOST = mümkün olan en yüksek/en büyük. INTENSITY = yoğunluk/şiddet. Birlikte bir şeyin mümkün olan en yüksek güç veya yoğunluk seviyesinde olduğunu anlatır. 'Utmost' başka isimlerle de kullanılır: utmost importance, utmost care.",
+      "example": "The operation continued with the utmost intensity.",
+      "translation": "Operasyon en yüksek yoğunlukla devam etti.",
+      "aliases": [
+        "utmost intensity",
+        "the utmost intensity",
+        "with utmost intensity",
+        "with the utmost intensity"
+      ],
+      "known": false,
+      "category": "noun",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [],
+      "id": 131
+    },
+    {
+      "term": "raid",
+      "meaning": "baskın / ani saldırı / baskın düzenlemek",
+      "explanation": "RAID isim olarak ani baskın veya saldırıdır. Fiil olarak bir yere baskın düzenlemek anlamına gelir. Police raid = polis baskını; air raid = hava saldırısı; raid a building = bir binaya baskın düzenlemek.",
+      "example": "They carried out several raids during the night.",
+      "translation": "Gece boyunca birkaç baskın düzenlediler.",
+      "aliases": [
+        "raid",
+        "raids",
+        "raided",
+        "raiding",
+        "air raid",
+        "air raids"
+      ],
+      "known": false,
+      "category": "noun",
+      "is_phrase": false,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Noun",
+          "pattern": "a raid on + place",
+          "meaning": "Ani baskın/saldırı.",
+          "example": "Police carried out a raid on the building.",
+          "translation": "Polis binaya baskın düzenledi."
+        },
+        {
+          "title": "Verb",
+          "pattern": "raid + place",
+          "meaning": "Bir yere baskın yapmak.",
+          "example": "Police raided the building.",
+          "translation": "Polis binaya baskın yaptı."
+        }
+      ],
+      "id": 132
+    },
+    {
+      "term": "assure",
+      "meaning": "güvence vermek / emin olmasını sağlamak",
+      "explanation": "Genellikle assure + someone + that... şeklinde kullanılır. Bir kişiye bir şeyin doğru olacağı konusunda güvence vermek. I assure you = seni temin ederim / sana garanti ederim. 'Ensure' ile karıştırma: assure genellikle bir kişiye güvence vermektir.",
+      "example": "I assure you that everything is under control.",
+      "translation": "Sizi temin ederim ki her şey kontrol altında.",
+      "aliases": [
+        "assure",
+        "assures",
+        "assured",
+        "assuring",
+        "I assure you",
+        "let me assure you"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": false,
+      "word_family": {
+        "verb": {
+          "term": "assure",
+          "meaning": "temin etmek; güvence vermek",
+          "example": "I assure you that everything is fine.",
+          "translation": "Sana her şeyin yolunda olduğuna dair güvence veriyorum."
+        },
+        "noun": {
+          "term": "assurance",
+          "meaning": "güvence",
+          "example": "We need assurance that the data is safe.",
+          "translation": "Verilerin güvende olduğuna dair güvenceye ihtiyacımız var."
+        },
+        "adjective": {
+          "term": "assured",
+          "meaning": "kendinden emin; güvence altına alınmış",
+          "example": "She gave an assured answer.",
+          "translation": "Kendinden emin bir cevap verdi."
+        }
+      },
+      "related_usages": [],
+      "id": 133
+    },
+    {
+      "term": "astonishing",
+      "meaning": "şaşırtıcı / hayret verici",
+      "explanation": "Çok güçlü bir şaşkınlık yaratan şeyler için kullanılır. surprising'den daha güçlüdür. astonishing result = şaşırtıcı sonuç. astonished ise kişinin hissettiği durumu anlatır: I was astonished.",
+      "example": "The results were astonishing.",
+      "translation": "Sonuçlar hayret vericiydi.",
+      "aliases": [
+        "astonishing"
+      ],
+      "known": false,
+      "category": "adjective",
+      "is_phrase": false,
+      "word_family": {
+        "verb": {
+          "term": "astonish",
+          "meaning": "şaşırtmak",
+          "example": "The result astonished everyone.",
+          "translation": "Sonuç herkesi şaşırttı."
+        },
+        "noun": {
+          "term": "astonishment",
+          "meaning": "şaşkınlık",
+          "example": "He stared in astonishment.",
+          "translation": "Şaşkınlıkla baktı."
+        },
+        "adjective": {
+          "term": "astonishing",
+          "meaning": "şaşırtıcı",
+          "example": "The improvement was astonishing.",
+          "translation": "Gelişim şaşırtıcıydı."
+        },
+        "adverb": {
+          "term": "astonishingly",
+          "meaning": "şaşırtıcı derecede",
+          "example": "The task was astonishingly easy.",
+          "translation": "Görev şaşırtıcı derecede kolaydı."
+        }
+      },
+      "related_usages": [],
+      "id": 134
+    },
+    {
+      "term": "intend to + V1",
+      "meaning": "yapmayı planlamak / niyetinde olmak",
+      "explanation": "INTEND TO + V1 bir şeyi yapma niyetini veya planını anlatır. 'I intend to apply' = başvurmayı planlıyorum. 'Be intended for' ise bir şeyin belirli bir kişi veya amaç için tasarlanmış olduğunu anlatır. 'Be intended to + V1' = bir şeyi yapmak üzere tasarlanmış/amaçlanmış.",
+      "example": "This feature is intended to improve security.",
+      "translation": "Bu özellik güvenliği artırmak amacıyla tasarlanmıştır.",
+      "aliases": [
+        "intend to",
+        "intends to",
+        "intended to",
+        "intending to",
+        "intended for",
+        "be intended for",
+        "is intended for",
+        "are intended for",
+        "was intended for",
+        "were intended for",
+        "be intended to",
+        "is intended to",
+        "are intended to",
+        "was intended to",
+        "were intended to"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Intention",
+          "pattern": "intend to + V1",
+          "meaning": "Bir şeyi yapma niyetini belirtir.",
+          "example": "I intend to finish this today.",
+          "translation": "Bunu bugün bitirmeyi düşünüyorum."
+        }
+      ],
+      "id": 135
+    },
+    {
+      "term": "count on",
+      "meaning": "güvenmek / bel bağlamak",
+      "explanation": "Bir kişinin bir şeyi yapacağına veya bir şeyin gerçekleşeceğine güvenmek. count on + someone/something kullanılır. 'I'm counting on you' = sana güveniyorum/sana bel bağlıyorum. count on someone to + V1 = birinin bir şeyi yapacağına güvenmek.",
+      "example": "I'm counting on you to help me.",
+      "translation": "Bana yardım edeceğine güveniyorum.",
+      "aliases": [
+        "count on",
+        "counts on",
+        "counted on",
+        "counting on"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Depend on",
+          "pattern": "count on + person/thing",
+          "meaning": "Birine/bir şeye güvenmek.",
+          "example": "You can count on me.",
+          "translation": "Bana güvenebilirsin."
+        },
+        {
+          "title": "Expect action",
+          "pattern": "count on + someone + to + V1",
+          "meaning": "Birinin bir eylemi yapmasını beklemek.",
+          "example": "I'm counting on you to finish it.",
+          "translation": "Bunu bitireceğine güveniyorum."
+        }
+      ],
+      "id": 136
+    },
+    {
+      "term": "bid someone good night / farewell",
+      "meaning": "iyi geceler dilemek / veda etmek",
+      "explanation": "Eski, edebi veya resmi bir kullanımdır. 'I bid you good night' = size iyi geceler diliyorum. 'I bid you farewell' = size veda ediyorum. Günlük modern İngilizcede genellikle sadece 'Good night' veya 'Goodbye' kullanılır.",
+      "example": "I bid you good night.",
+      "translation": "Size iyi geceler diliyorum.",
+      "aliases": [
+        "bid you good night",
+        "bid him good night",
+        "bid her good night",
+        "bid them good night",
+        "bid you farewell",
+        "bid farewell"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [],
+      "id": 137
+    },
+    {
+      "term": "occupation",
+      "meaning": "meslek / işgal",
+      "explanation": "Bağlama göre iki önemli anlamı vardır. 1) occupation = meslek: What's your occupation? 2) occupation = işgal veya bir bölgenin kontrol altında tutulması: military occupation, during the occupation.",
+      "example": "The city remained under military occupation.",
+      "translation": "Şehir askeri işgal altında kalmaya devam etti.",
+      "aliases": [
+        "occupation",
+        "occupations",
+        "military occupation",
+        "under occupation",
+        "during the occupation"
+      ],
+      "known": false,
+      "category": "noun",
+      "is_phrase": false,
+      "word_family": {
+        "verb": {
+          "term": "occupy",
+          "meaning": "işgal etmek; meşgul etmek",
+          "example": "The meeting occupied most of the morning.",
+          "translation": "Toplantı sabahın büyük kısmını aldı."
+        },
+        "noun": {
+          "term": "occupation",
+          "meaning": "meslek; işgal",
+          "example": "Please state your occupation.",
+          "translation": "Lütfen mesleğinizi belirtin."
+        },
+        "adjective": {
+          "term": "occupied",
+          "meaning": "meşgul; dolu",
+          "example": "I'm occupied right now.",
+          "translation": "Şu anda meşgulüm."
+        }
+      },
+      "related_usages": [],
+      "id": 138
+    },
+    {
+      "term": "I beg your pardon",
+      "meaning": "affedersiniz / özür dilerim / ne dediniz?",
+      "explanation": "Yerleşik bir ifadedir. Birinden özür dilemek, söyleneni tekrar ettirmek veya şaşkınlık/rahatsızlık göstermek için kullanılabilir. Tonuna göre anlamı değişebilir. Doğru yapı 'I beg your pardon'dır.",
+      "example": "I beg your pardon. Could you say that again?",
+      "translation": "Affedersiniz. Bunu tekrar söyleyebilir misiniz?",
+      "aliases": [
+        "I beg your pardon",
+        "beg your pardon",
+        "I beg pardon"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Polite request to repeat",
+          "pattern": "I beg your pardon?",
+          "meaning": "Duymadığında kibarca tekrar istemek.",
+          "example": "I beg your pardon? I didn't hear that.",
+          "translation": "Affedersiniz? Onu duymadım."
+        },
+        {
+          "title": "Formal apology",
+          "pattern": "I beg your pardon.",
+          "meaning": "Resmî biçimde özür dilemek.",
+          "example": "I beg your pardon for interrupting.",
+          "translation": "Sözünüzü kestiğim için özür dilerim."
+        }
+      ],
+      "id": 139
+    },
+    {
+      "term": "lay / laid",
+      "meaning": "koymak / sermek / yatırmak",
+      "explanation": "LAY bir şeyi bir yere koymak, sermek veya yatırmak anlamına gelir. Fiil halleri: lay → laid → laid. Bir nesneyle kullanılır: lay the book on the table. 'Lie' ile karıştırma: lie = kişinin kendisinin yatması; lay = bir şeyi yatırmak/koymak.",
+      "example": "He laid the book on the table.",
+      "translation": "Kitabı masanın üzerine koydu.",
+      "aliases": [
+        "lay",
+        "lays",
+        "laid",
+        "laying",
+        "lay down",
+        "laid down",
+        "lay out",
+        "laid out"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": false,
+      "word_family": {},
+      "related_usages": [],
+      "id": 140
+    },
+    {
+      "term": "accompany",
+      "meaning": "eşlik etmek / beraber gitmek",
+      "explanation": "Bir kişiyle birlikte bir yere gitmek veya ona eşlik etmek. accompany + someone şeklinde kullanılır; araya 'with' gelmez. 'I'll accompany you' = sana eşlik edeceğim. Ayrıca 'be accompanied by' = bir şeyin başka bir şeyle birlikte gerçekleşmesi.",
+      "example": "I'll accompany you to the station.",
+      "translation": "İstasyona kadar sana eşlik edeceğim.",
+      "aliases": [
+        "accompany",
+        "accompanies",
+        "accompanied",
+        "accompanying",
+        "accompanied by"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": false,
+      "word_family": {
+        "verb": {
+          "term": "accompany",
+          "meaning": "eşlik etmek",
+          "example": "She accompanied me to the station.",
+          "translation": "İstasyona kadar bana eşlik etti."
+        },
+        "noun": {
+          "term": "accompaniment",
+          "meaning": "eşlik; eşlik eden unsur",
+          "example": "The piano provided the accompaniment.",
+          "translation": "Piyano eşliği sağladı."
+        },
+        "adjective": {
+          "term": "accompanying",
+          "meaning": "eşlik eden",
+          "example": "Read the accompanying notes.",
+          "translation": "Eşlik eden notları okuyun."
+        }
+      },
+      "related_usages": [],
+      "id": 141
+    },
+    {
+      "term": "in",
+      "meaning": "içinde / -de/-da",
+      "explanation": "Genellikle bir şeyin içinde veya geniş bir alan/zaman diliminde olmayı anlatır. Yer: in the room, in Turkey, in London. Zaman: in 2026, in September, in the morning. Ayrıca durumlarda görülür: in trouble, in danger, in love.",
+      "example": "I started working in London in 2026.",
+      "translation": "2026 yılında Londra'da çalışmaya başladım.",
+      "aliases": [
+        "in"
+      ],
+      "known": false,
+      "category": "",
+      "is_phrase": false,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Inside/place",
+          "pattern": "in + enclosed area",
+          "meaning": "Bir yerin içinde.",
+          "example": "She is in the room.",
+          "translation": "Odada."
+        },
+        {
+          "title": "Longer time period",
+          "pattern": "in + month/year/season",
+          "meaning": "Ay, yıl, mevsim gibi daha geniş zaman.",
+          "example": "I started in 2024.",
+          "translation": "2024'te başladım."
+        },
+        {
+          "title": "After a duration",
+          "pattern": "in + duration",
+          "meaning": "Gelecekte ne kadar süre sonra.",
+          "example": "I'll call you in ten minutes.",
+          "translation": "Seni on dakika içinde/sonra arayacağım."
+        }
+      ],
+      "id": 142
+    },
+    {
+      "term": "on",
+      "meaning": "üzerinde / -de/-da",
+      "explanation": "Genellikle bir yüzey üzerinde olmayı veya belirli gün/tarihleri anlatır. Yer: on the table, on the wall. Zaman: on Monday, on my birthday. Teknoloji ve iletişimde de sık görülür: on TV, on the internet, on the phone.",
+      "example": "The meeting is on Monday.",
+      "translation": "Toplantı Pazartesi günü.",
+      "aliases": [
+        "on"
+      ],
+      "known": false,
+      "category": "",
+      "is_phrase": false,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Surface",
+          "pattern": "on + surface",
+          "meaning": "Bir yüzeyin üzerinde.",
+          "example": "The phone is on the table.",
+          "translation": "Telefon masanın üzerinde."
+        },
+        {
+          "title": "Day/date",
+          "pattern": "on + day/date",
+          "meaning": "Gün ve tarihler.",
+          "example": "The meeting is on Monday.",
+          "translation": "Toplantı pazartesi günü."
+        },
+        {
+          "title": "Topic",
+          "pattern": "on + topic",
+          "meaning": "Bir konu hakkında.",
+          "example": "I watched a video on system design.",
+          "translation": "Sistem tasarımı hakkında bir video izledim."
+        }
+      ],
+      "id": 143
+    },
+    {
+      "term": "genuine",
+      "meaning": "gerçek / hakiki / samimi",
+      "explanation": "Sahte olmayan bir şey için 'gerçek/hakiki', kişi veya duygu için 'samimi' anlamına gelir. genuine leather = hakiki deri. genuine interest = gerçek/samimi ilgi. genuinely ise 'gerçekten/samimi olarak' anlamındadır.",
+      "example": "He showed genuine interest in the project.",
+      "translation": "Projeye gerçekten samimi bir ilgi gösterdi.",
+      "aliases": [
+        "genuine",
+        "genuinely"
+      ],
+      "known": false,
+      "category": "adjective",
+      "is_phrase": false,
+      "word_family": {
+        "noun": {
+          "term": "genuineness",
+          "meaning": "samimiyet; gerçeklik",
+          "example": "Her genuineness was obvious.",
+          "translation": "Samimiyeti açıktı."
+        },
+        "adjective": {
+          "term": "genuine",
+          "meaning": "gerçek; samimi",
+          "example": "She showed genuine interest.",
+          "translation": "Gerçek bir ilgi gösterdi."
+        },
+        "adverb": {
+          "term": "genuinely",
+          "meaning": "gerçekten; samimiyetle",
+          "example": "I'm genuinely happy for you.",
+          "translation": "Senin adına gerçekten mutluyum."
+        }
+      },
+      "related_usages": [],
+      "id": 144
+    },
+    {
+      "term": "once",
+      "meaning": "bir kez / bir zamanlar / ...ınca",
+      "explanation": "Üç önemli kullanımı vardır. 1) Bir kez: I've been there once. 2) Bir zamanlar/eskiden: I once worked there. 3) Bağlaç olarak '...ınca/...dıktan sonra': Once you understand the basics, everything becomes easier. 'Once again' = bir kez daha.",
+      "example": "Once you understand the pattern, everything falls into place.",
+      "translation": "Kalıbı anladığında her şey yerine oturur.",
+      "aliases": [
+        "once",
+        "once again",
+        "once you",
+        "once I",
+        "once we",
+        "once they"
+      ],
+      "known": false,
+      "category": "adverb",
+      "is_phrase": false,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "One time",
+          "pattern": "once",
+          "meaning": "Bir kez.",
+          "example": "I've been there once.",
+          "translation": "Oraya bir kez gittim."
+        },
+        {
+          "title": "As soon as/when",
+          "pattern": "once + clause",
+          "meaning": "Bir şey gerçekleştiğinde/olur olmaz.",
+          "example": "Once you understand it, it becomes easier.",
+          "translation": "Bir kez anlayınca daha kolay olur."
+        },
+        {
+          "title": "Formerly",
+          "pattern": "once",
+          "meaning": "Eskiden/bir zamanlar.",
+          "example": "This was once a factory.",
+          "translation": "Burası bir zamanlar fabrikaydı."
+        }
+      ],
+      "id": 145
+    },
+    {
+      "term": "only",
+      "meaning": "sadece / tek / ancak",
+      "explanation": "ONLY vurguladığı şeyin önüne gelerek anlamı değiştirir. only you = sadece sen. I only asked = sadece sordum. only one = yalnızca bir tane. Zaman/sınır anlamında da kullanılır: only then = ancak o zaman, only after = ancak ...dan sonra, only if = ancak ... ise.",
+      "example": "I only wanted to help.",
+      "translation": "Sadece yardım etmek istedim.",
+      "aliases": [
+        "only",
+        "only if",
+        "only when",
+        "only after",
+        "only then",
+        "the only"
+      ],
+      "known": false,
+      "category": "adverb",
+      "is_phrase": false,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Limitation",
+          "pattern": "only + noun/verb/etc.",
+          "meaning": "Sadece anlamıyla sınırlar.",
+          "example": "I only need five minutes.",
+          "translation": "Sadece beş dakikaya ihtiyacım var."
+        },
+        {
+          "title": "Position changes focus",
+          "pattern": "only + focused element",
+          "meaning": "Only'nin yeri hangi öğeyi sınırladığını değiştirir.",
+          "example": "Only I knew the answer.",
+          "translation": "Cevabı yalnızca ben biliyordum."
+        }
+      ],
+      "id": 146
+    },
+    {
+      "term": "crucial factor",
+      "meaning": "kritik faktör / çok önemli etken",
+      "explanation": "CRUCIAL = bir sonucun oluşması açısından son derece önemli/kritik. FACTOR = etken/faktör. 'A crucial factor in...' bir şeyin sonucunu ciddi biçimde etkileyen önemli unsur anlamına gelir.",
+      "example": "Communication is a crucial factor in successful teamwork.",
+      "translation": "İletişim, başarılı ekip çalışmasında kritik bir faktördür.",
+      "aliases": [
+        "crucial factor",
+        "a crucial factor",
+        "the crucial factor",
+        "crucial factors"
+      ],
+      "known": false,
+      "category": "noun",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [],
+      "id": 147
+    },
+    {
+      "term": "devote",
+      "meaning": "adamak / ayırmak",
+      "explanation": "Zaman, enerji veya çabayı belirli bir amaç için ayırmak. devote + something + to + noun/V-ing kullanılır. devote time to learning = öğrenmeye zaman ayırmak. 'Be devoted to' ayrıca bir şeye kendini adamış olmak anlamına gelir.",
+      "example": "I devote an hour every day to studying English.",
+      "translation": "Her gün bir saatimi İngilizce çalışmaya ayırıyorum.",
+      "aliases": [
+        "devote",
+        "devotes",
+        "devoted",
+        "devoting",
+        "devote to",
+        "devoted to"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": false,
+      "word_family": {
+        "verb": {
+          "term": "devote",
+          "meaning": "adamak; ayırmak",
+          "example": "I devote an hour a day to English.",
+          "translation": "Her gün bir saatimi İngilizceye ayırıyorum."
+        },
+        "noun": {
+          "term": "devotion",
+          "meaning": "adanmışlık; bağlılık",
+          "example": "Her devotion to the project was impressive.",
+          "translation": "Projeye bağlılığı etkileyiciydi."
+        },
+        "adjective": {
+          "term": "devoted",
+          "meaning": "adanmış; bağlı",
+          "example": "He is devoted to his family.",
+          "translation": "Ailesine çok bağlı."
+        }
+      },
+      "related_usages": [],
+      "id": 148
+    },
+    {
+      "term": "mark / marks",
+      "meaning": "işaretlemek / göstermek / dönüm noktası olmak / işaret",
+      "explanation": "MARK bağlama göre değişir. İsim olarak işaret/iz/not olabilir. Fiil olarak işaretlemek veya önemli bir olayın başlangıcını/sonunu göstermek anlamına gelir. 'This marks the beginning of...' = bu ...nın başlangıcını gösterir. 'Marks' ayrıca mark fiilinin he/she/it halidir.",
+      "example": "This marks the beginning of a new chapter.",
+      "translation": "Bu, yeni bir dönemin başlangıcını işaret ediyor.",
+      "aliases": [
+        "mark",
+        "marks",
+        "marked",
+        "marking",
+        "marks the beginning",
+        "marks the end"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": false,
+      "word_family": {},
+      "related_usages": [],
+      "id": 149
+    },
+    {
+      "term": "indeed",
+      "meaning": "gerçekten / doğrusu / gerçekten de",
+      "explanation": "Bir ifadeyi doğrulamak veya güçlendirmek için kullanılır. 'It is indeed difficult' = gerçekten zor. Tek başına 'Indeed.' daha resmi bir 'gerçekten/aynen öyle' cevabı olabilir. Konuşmada 'really' kadar gündelik değildir.",
+      "example": "It was indeed a difficult decision.",
+      "translation": "Gerçekten zor bir karardı.",
+      "aliases": [
+        "indeed"
+      ],
+      "known": false,
+      "category": "adverb",
+      "is_phrase": false,
+      "word_family": {},
+      "related_usages": [],
+      "id": 150
+    },
+    {
+      "term": "though",
+      "meaning": "gerçi / rağmen / ama yine de",
+      "explanation": "İki çok önemli kullanım vardır. 1) though + cümle = although gibi '...olmasına rağmen': Though I was tired, I continued. 2) Cümle sonunda = 'ama/yine de/gerçi': It was difficult. I enjoyed it, though. Bu ikinci kullanım günlük konuşmada çok yaygındır.",
+      "example": "The job was difficult. I learned a lot, though.",
+      "translation": "İş zordu. Ama yine de çok şey öğrendim.",
+      "aliases": [
+        "though",
+        "even though"
+      ],
+      "known": false,
+      "category": "",
+      "is_phrase": false,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Conjunction",
+          "pattern": "though + clause",
+          "meaning": "Although gibi karşıtlık bağlar.",
+          "example": "Though it was late, we continued.",
+          "translation": "Geç olmasına rağmen devam ettik."
+        },
+        {
+          "title": "Sentence-end adverb",
+          "pattern": "... though",
+          "meaning": "Konuşmada cümle sonunda 'ama/yine de' anlamı verir.",
+          "example": "It was expensive. I liked it, though.",
+          "translation": "Pahalıydı. Yine de hoşuma gitti."
+        }
+      ],
+      "id": 151
+    },
+    {
+      "term": "cease",
+      "meaning": "durmak / sona ermek / son vermek",
+      "explanation": "STOP'a yakın fakat daha resmi bir kelimedir. cease + noun veya cease to + V1 kullanılabilir. cease operations = faaliyetleri durdurmak. cease to exist = varlığı sona ermek. 'Cease fire!' = Ateşi kesin!",
+      "example": "The company ceased operations last year.",
+      "translation": "Şirket geçen yıl faaliyetlerini durdurdu.",
+      "aliases": [
+        "cease",
+        "ceases",
+        "ceased",
+        "ceasing",
+        "cease to",
+        "cease fire"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": false,
+      "word_family": {},
+      "related_usages": [],
+      "id": 152
+    },
+    {
+      "term": "astonish",
+      "meaning": "çok şaşırtmak / hayrete düşürmek",
+      "explanation": "Birini güçlü şekilde şaşırtmak. astonish = şaşırtmak; astonishing = şaşırtıcı olan şey; astonished = şaşırmış kişi. 'The result astonished me' = sonuç beni hayrete düşürdü.",
+      "example": "His answer astonished everyone in the room.",
+      "translation": "Cevabı odadaki herkesi hayrete düşürdü.",
+      "aliases": [
+        "astonish",
+        "astonishes",
+        "astonished",
+        "astonishing"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": false,
+      "word_family": {
+        "verb": {
+          "term": "astonish",
+          "meaning": "şaşırtmak",
+          "example": "The result astonished everyone.",
+          "translation": "Sonuç herkesi şaşırttı."
+        },
+        "noun": {
+          "term": "astonishment",
+          "meaning": "şaşkınlık",
+          "example": "He stared in astonishment.",
+          "translation": "Şaşkınlıkla baktı."
+        },
+        "adjective": {
+          "term": "astonishing",
+          "meaning": "şaşırtıcı",
+          "example": "The improvement was astonishing.",
+          "translation": "Gelişim şaşırtıcıydı."
+        },
+        "adverb": {
+          "term": "astonishingly",
+          "meaning": "şaşırtıcı derecede",
+          "example": "The task was astonishingly easy.",
+          "translation": "Görev şaşırtıcı derecede kolaydı."
+        }
+      },
+      "related_usages": [],
+      "id": 153
+    },
+    {
+      "term": "be pleased / pleased to",
+      "meaning": "memnun olmak / ... yapmaktan memnun olmak",
+      "explanation": "BE PLEASED = memnun olmak. pleased with + noun = bir şeyden memnun olmak. pleased to + V1 = bir şeyi yapmaktan memnun olmak. 'I'm pleased to meet you' veya 'I'm pleased to hear that' gibi yapılarda sık görülür. 'I'm glad' günlük konuşmada genellikle daha doğaldır.",
+      "example": "I'm pleased to hear that everything went well.",
+      "translation": "Her şeyin yolunda gittiğini duyduğuma memnun oldum.",
+      "aliases": [
+        "pleased",
+        "pleased to",
+        "pleased with",
+        "I'm pleased",
+        "I am pleased",
+        "we are pleased",
+        "we're pleased"
+      ],
+      "known": false,
+      "category": "adjective",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Happy about something",
+          "pattern": "be pleased with/about + noun",
+          "meaning": "Bir şeyden memnun olmak.",
+          "example": "I'm pleased with the result.",
+          "translation": "Sonuçtan memnunum."
+        },
+        {
+          "title": "Formal happy to do",
+          "pattern": "be pleased to + V1",
+          "meaning": "Bir şeyi yapmaktan memnuniyet duymak; resmî ton.",
+          "example": "I'm pleased to meet you.",
+          "translation": "Tanıştığımıza memnun oldum."
+        }
+      ],
+      "id": 154
+    },
+    {
+      "term": "particularly",
+      "meaning": "özellikle / bilhassa",
+      "explanation": "Bir kişi, şey veya durumu diğerlerinden özellikle ayırıp vurgulamak için kullanılır. 'particularly important' = özellikle önemli. 'I particularly like...' = özellikle ... hoşuma gidiyor.",
+      "example": "This part is particularly important for beginners.",
+      "translation": "Bu kısım özellikle yeni başlayanlar için önemlidir.",
+      "aliases": [
+        "particularly"
+      ],
+      "known": false,
+      "category": "adverb",
+      "is_phrase": false,
+      "word_family": {},
+      "related_usages": [],
+      "id": 155
+    },
+    {
+      "term": "as well as",
+      "meaning": "yanı sıra / hem ... hem de / ayrıca",
+      "explanation": "Bir şeye başka bir şey daha ekler. 'A as well as B' = B'nin yanı sıra A da. 'He knows Python as well as Java' = Java'nın yanı sıra Python da biliyor. 'As well as + V-ing' yapısı da sık görülür.",
+      "example": "The role requires communication skills as well as technical knowledge.",
+      "translation": "Rol, teknik bilginin yanı sıra iletişim becerileri de gerektiriyor.",
+      "aliases": [
+        "as well as"
+      ],
+      "known": false,
+      "category": "",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Addition",
+          "pattern": "A as well as B",
+          "meaning": "B'nin yanı sıra A'yı da ekler.",
+          "example": "She writes tests as well as documentation.",
+          "translation": "Dokümantasyonun yanı sıra test de yazıyor."
+        },
+        {
+          "title": "With gerund",
+          "pattern": "as well as + V-ing",
+          "meaning": "İkinci bir eylemi ekler.",
+          "example": "He teaches as well as working as a consultant.",
+          "translation": "Danışman olarak çalışmanın yanı sıra ders veriyor."
+        }
+      ],
+      "id": 156
+    },
+    {
+      "term": "naturally",
+      "meaning": "doğal olarak / elbette / doğal bir şekilde",
+      "explanation": "İki yaygın kullanımı vardır. 1) Beklenen bir sonucu anlatır: Naturally, I was nervous = doğal olarak gergindim. 2) Bir şeyin doğal biçimde yapılmasını anlatır: speak naturally = doğal konuşmak.",
+      "example": "Naturally, I was nervous during the interview.",
+      "translation": "Doğal olarak mülakat sırasında gergindim.",
+      "aliases": [
+        "naturally"
+      ],
+      "known": false,
+      "category": "adverb",
+      "is_phrase": false,
+      "word_family": {},
+      "related_usages": [],
+      "id": 157
+    },
+    {
+      "term": "demonstrate",
+      "meaning": "göstermek / ortaya koymak / uygulamalı göstermek",
+      "explanation": "Bir şeyin doğru olduğunu kanıtlarla göstermek veya nasıl yapıldığını göstermek anlamına gelir. demonstrate a skill = bir beceriyi göstermek. demonstrate how = nasıl yapıldığını göstermek.",
+      "example": "You need to demonstrate your technical skills.",
+      "translation": "Teknik becerilerini göstermen gerekiyor.",
+      "aliases": [
+        "demonstrate",
+        "demonstrates",
+        "demonstrated",
+        "demonstrating"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": false,
+      "word_family": {
+        "verb": {
+          "term": "demonstrate",
+          "meaning": "göstermek; kanıtlamak",
+          "example": "The test demonstrates the difference.",
+          "translation": "Test farkı gösteriyor."
+        },
+        "noun": {
+          "term": "demonstration",
+          "meaning": "gösterim; kanıtlama",
+          "example": "The demo was a clear demonstration of the feature.",
+          "translation": "Demo, özelliğin açık bir gösterimiydi."
+        },
+        "adjective": {
+          "term": "demonstrative",
+          "meaning": "gösterici; dışavurumcu",
+          "example": "He is not very demonstrative.",
+          "translation": "Duygularını çok dışa vuran biri değil."
+        }
+      },
+      "related_usages": [],
+      "id": 158
+    },
+    {
+      "term": "component",
+      "meaning": "bileşen / parça",
+      "explanation": "Daha büyük bir sistemin veya yapının parçalarından biri. Teknik İngilizcede çok yaygındır: software component, system component, UI component.",
+      "example": "Redis is an important component of the system.",
+      "translation": "Redis sistemin önemli bir bileşenidir.",
+      "aliases": [
+        "component",
+        "components"
+      ],
+      "known": false,
+      "category": "noun",
+      "is_phrase": false,
+      "word_family": {},
+      "related_usages": [],
+      "id": 159
+    },
+    {
+      "term": "get into",
+      "meaning": "girmek / dahil olmak / bir konuya dalmak / ilgilenmeye başlamak",
+      "explanation": "Bağlama göre değişir. get into a car = arabaya binmek/girmek. get into trouble = başını belaya sokmak. get into AI = AI ile ilgilenmeye başlamak. get into details = detaylara girmek.",
+      "example": "I started getting into AI a few months ago.",
+      "translation": "Birkaç ay önce AI ile ilgilenmeye başladım.",
+      "aliases": [
+        "get into",
+        "gets into",
+        "got into",
+        "getting into"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Enter",
+          "pattern": "get into + place/vehicle",
+          "meaning": "Bir yere/araca girmek.",
+          "example": "We got into the car.",
+          "translation": "Arabaya bindik."
+        },
+        {
+          "title": "Become interested in",
+          "pattern": "get into + topic/activity",
+          "meaning": "Bir konuya ilgi duymaya başlamak.",
+          "example": "I got into system design last year.",
+          "translation": "Geçen yıl sistem tasarımına merak sardım."
+        },
+        {
+          "title": "Become involved in trouble/situation",
+          "pattern": "get into + trouble/debt/etc.",
+          "meaning": "Bir duruma/soruna girmek.",
+          "example": "He got into trouble.",
+          "translation": "Başı derde girdi."
+        }
+      ],
+      "id": 160
+    },
+    {
+      "term": "assumption",
+      "meaning": "varsayım / doğru kabul edilen düşünce",
+      "explanation": "Kanıtlanmadan veya kesin olarak bilinmeden doğru kabul edilen fikir. make an assumption = varsayımda bulunmak. based on the assumption that... = ... varsayımına dayanarak.",
+      "example": "We made the wrong assumption about the user's behavior.",
+      "translation": "Kullanıcının davranışı hakkında yanlış bir varsayımda bulunduk.",
+      "aliases": [
+        "assumption",
+        "assumptions",
+        "make an assumption",
+        "based on the assumption"
+      ],
+      "known": false,
+      "category": "noun",
+      "is_phrase": false,
+      "word_family": {},
+      "related_usages": [],
+      "id": 161
+    },
+    {
+      "term": "resonate",
+      "meaning": "karşılık bulmak / insana dokunmak / güçlü şekilde bağ kurdurmak",
+      "explanation": "Bir fikir, hikaye veya mesajın bir kişide güçlü bir duygu veya düşünce uyandırmasını anlatır. 'resonate with someone' çok yaygındır: This idea resonates with me = bu fikir bende karşılık buluyor/bana çok hitap ediyor.",
+      "example": "That idea really resonates with me.",
+      "translation": "Bu fikir bende gerçekten karşılık buluyor.",
+      "aliases": [
+        "resonate",
+        "resonates",
+        "resonated",
+        "resonating",
+        "resonate with",
+        "resonates with"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": false,
+      "word_family": {},
+      "related_usages": [],
+      "id": 162
+    },
+    {
+      "term": "obviously",
+      "meaning": "açıkça / belli ki / tabii ki",
+      "explanation": "Bir şeyin açık veya kolayca anlaşılabilir olduğunu belirtir. Tonuna dikkat edilmelidir; bir kişiye cevap verirken bazen 'bu zaten çok açık' gibi küçümseyici duyulabilir.",
+      "example": "Obviously, we need more information before making a decision.",
+      "translation": "Açıkçası karar vermeden önce daha fazla bilgiye ihtiyacımız var.",
+      "aliases": [
+        "obviously"
+      ],
+      "known": false,
+      "category": "adverb",
+      "is_phrase": false,
+      "word_family": {},
+      "related_usages": [],
+      "id": 163
+    },
+    {
+      "term": "across the line",
+      "meaning": "çizginin ötesine / çizgiyi geçerek",
+      "explanation": "Gerçek bir sınır veya çizgiyi geçmeyi anlatabilir. Mecazi sınır aşımı için daha sık 'cross the line' kullanılır: You've crossed the line = sınırı aştın. 'Get something across the line' ise bir işi son aşamadan geçirip tamamlamak anlamına gelebilir.",
+      "example": "We need to get this project across the line.",
+      "translation": "Bu projeyi son aşamadan geçirip tamamlamamız gerekiyor.",
+      "aliases": [
+        "across the line",
+        "get across the line",
+        "get it across the line",
+        "get this across the line"
+      ],
+      "known": false,
+      "category": "adverb",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Literal crossing",
+          "pattern": "across the line",
+          "meaning": "Bir çizginin ötesine geçmek.",
+          "example": "The ball went across the line.",
+          "translation": "Top çizgiyi geçti."
+        },
+        {
+          "title": "Figurative boundary",
+          "pattern": "cross the line",
+          "meaning": "Mecazen kabul edilebilir sınırı aşmak.",
+          "example": "That joke crossed the line.",
+          "translation": "O şaka sınırı aştı."
+        }
+      ],
+      "id": 164
+    },
+    {
+      "term": "in terms of",
+      "meaning": "açısından / bakımından / konusunda",
+      "explanation": "Bir konuyu hangi açıdan değerlendirdiğini belirtir. 'In terms of performance' = performans açısından. Özellikle teknik ve profesyonel konuşmada çok kullanışlıdır.",
+      "example": "The new version is better in terms of performance.",
+      "translation": "Yeni sürüm performans açısından daha iyi.",
+      "aliases": [
+        "in terms of"
+      ],
+      "known": false,
+      "category": "adverb",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Regarding/aspect",
+          "pattern": "in terms of + noun",
+          "meaning": "Bir konuyu belirli bir açıdan ele almak.",
+          "example": "The system is better in terms of performance.",
+          "translation": "Sistem performans açısından daha iyi."
+        }
+      ],
+      "id": 165
+    },
+    {
+      "term": "evaluate",
+      "meaning": "değerlendirmek",
+      "explanation": "Bir şeyin kalitesini, değerini, başarısını veya uygunluğunu belirlemek için incelemek. evaluate performance, evaluate results, evaluate options gibi kullanılır.",
+      "example": "We need to evaluate the results before making a decision.",
+      "translation": "Karar vermeden önce sonuçları değerlendirmemiz gerekiyor.",
+      "aliases": [
+        "evaluate",
+        "evaluates",
+        "evaluated",
+        "evaluating",
+        "evaluation"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": false,
+      "word_family": {
+        "verb": {
+          "term": "evaluate",
+          "meaning": "değerlendirmek",
+          "example": "We need to evaluate the results.",
+          "translation": "Sonuçları değerlendirmemiz gerekiyor."
+        },
+        "noun": {
+          "term": "evaluation",
+          "meaning": "değerlendirme",
+          "example": "The evaluation took two days.",
+          "translation": "Değerlendirme iki gün sürdü."
+        },
+        "adjective": {
+          "term": "evaluative",
+          "meaning": "değerlendirmeye dayalı",
+          "example": "This is an evaluative report.",
+          "translation": "Bu, değerlendirmeye dayalı bir rapor."
+        }
+      },
+      "related_usages": [],
+      "id": 166
+    },
+    {
+      "term": "flustered",
+      "meaning": "şaşırmış / telaşlanmış / kafası karışmış",
+      "explanation": "Baskı, stres veya beklenmedik bir durum nedeniyle kişinin düşünmekte veya davranmakta zorlanmasını anlatır. Özellikle mülakat veya topluluk önünde konuşma gibi durumlarda kullanılabilir.",
+      "example": "I got flustered when they asked an unexpected question.",
+      "translation": "Beklemediğim bir soru sorduklarında afalladım.",
+      "aliases": [
+        "flustered",
+        "get flustered",
+        "got flustered"
+      ],
+      "known": false,
+      "category": "adjective",
+      "is_phrase": false,
+      "word_family": {
+        "verb": {
+          "term": "fluster",
+          "meaning": "telaşlandırmak",
+          "example": "The sudden question flustered me.",
+          "translation": "Ani soru beni telaşlandırdı."
+        },
+        "noun": {
+          "term": "fluster",
+          "meaning": "telaş; şaşkınlık",
+          "example": "She left in a fluster.",
+          "translation": "Telaş içinde ayrıldı."
+        },
+        "adjective": {
+          "term": "flustered",
+          "meaning": "telaşlı; afallamış",
+          "example": "I felt flustered during the interview.",
+          "translation": "Mülakat sırasında afallamış hissettim."
+        }
+      },
+      "related_usages": [],
+      "id": 167
+    },
+    {
+      "term": "measure",
+      "meaning": "ölçmek / ölçü / önlem",
+      "explanation": "Fiil olarak bir şeyin miktarını, boyutunu veya başarısını ölçmek: measure performance. İsim olarak 'ölçü' olabilir. Çoğul 'measures' özellikle 'önlemler' anlamında kullanılır: security measures = güvenlik önlemleri.",
+      "example": "We need a way to measure the system's performance.",
+      "translation": "Sistemin performansını ölçmenin bir yoluna ihtiyacımız var.",
+      "aliases": [
+        "measure",
+        "measures",
+        "measured",
+        "measuring",
+        "security measures"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": false,
+      "word_family": {
+        "verb": {
+          "term": "measure",
+          "meaning": "ölçmek",
+          "example": "We need to measure the response time.",
+          "translation": "Yanıt süresini ölçmemiz gerekiyor."
+        },
+        "noun": {
+          "term": "measurement",
+          "meaning": "ölçüm",
+          "example": "The measurement was accurate.",
+          "translation": "Ölçüm doğruydu."
+        },
+        "adjective": {
+          "term": "measurable",
+          "meaning": "ölçülebilir",
+          "example": "We need measurable goals.",
+          "translation": "Ölçülebilir hedeflere ihtiyacımız var."
+        }
+      },
+      "related_usages": [
+        {
+          "title": "Verb",
+          "pattern": "measure + object",
+          "meaning": "Bir şeyin boyutunu, miktarını veya seviyesini ölçmek.",
+          "example": "We measured the response time.",
+          "translation": "Yanıt süresini ölçtük."
+        },
+        {
+          "title": "Noun",
+          "pattern": "a measure of + noun",
+          "meaning": "Bir şeyin göstergesi/ölçüsü.",
+          "example": "Latency is one measure of performance.",
+          "translation": "Gecikme performansın ölçülerinden biridir."
+        }
+      ],
+      "id": 168
+    },
+    {
+      "term": "keep up",
+      "meaning": "ayak uydurmak / devam ettirmek / geride kalmamak",
+      "explanation": "Bir hız veya gelişmeyle aynı seviyede kalmak anlamına gelir. keep up with + someone/something = birine/bir şeye ayak uydurmak. 'Keep it up!' ise 'böyle devam et' demektir.",
+      "example": "It's difficult to keep up with changes in AI.",
+      "translation": "AI'daki değişimlere ayak uydurmak zor.",
+      "aliases": [
+        "keep up",
+        "keeps up",
+        "kept up",
+        "keeping up",
+        "keep up with",
+        "keeping up with",
+        "keep it up"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Maintain pace",
+          "pattern": "keep up",
+          "meaning": "Hızı/seviyeyi korumak.",
+          "example": "You're doing well. Keep it up.",
+          "translation": "İyi gidiyorsun. Böyle devam et."
+        },
+        {
+          "title": "Stay current",
+          "pattern": "keep up with + topic/person",
+          "meaning": "Gelişmeleri takip etmek veya aynı hızda kalmak.",
+          "example": "I try to keep up with AI.",
+          "translation": "Yapay zekâdaki gelişmeleri takip etmeye çalışıyorum."
+        }
+      ],
+      "id": 169
+    },
+    {
+      "term": "whether",
+      "meaning": "olup olmadığı / ... mı ... mı",
+      "explanation": "İki ihtimal veya belirsizlik arasında kullanılır. 'I don't know whether it will work' = işe yarayıp yaramayacağını bilmiyorum. 'whether or not' = olsun veya olmasın. IF ile bazı durumlarda benzerdir ama WHETHER özellikle seçenek/belirsizlik vurgular.",
+      "example": "I don't know whether I should accept the offer.",
+      "translation": "Teklifi kabul edip etmemem gerektiğini bilmiyorum.",
+      "aliases": [
+        "whether",
+        "whether or not",
+        "whether to"
+      ],
+      "known": false,
+      "category": "",
+      "is_phrase": false,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Two possibilities",
+          "pattern": "whether ... or ...",
+          "meaning": "İki olasılığı ifade eder.",
+          "example": "I don't know whether he'll come or stay home.",
+          "translation": "Gelip gelmeyeceğini bilmiyorum."
+        },
+        {
+          "title": "Embedded yes/no question",
+          "pattern": "whether + clause",
+          "meaning": "'Olup olmadığı' anlamında dolaylı soru.",
+          "example": "We need to know whether it works.",
+          "translation": "Çalışıp çalışmadığını bilmemiz gerekiyor."
+        }
+      ],
+      "id": 170
+    },
+    {
+      "term": "excite",
+      "meaning": "heyecanlandırmak",
+      "explanation": "EXCITE = birini heyecanlandırmak. Something excites me = bir şey beni heyecanlandırıyor. EXCITED kişinin duygusudur: I'm excited. EXCITING ise heyecan verici şeyi anlatır: It's exciting.",
+      "example": "The idea of building AI agents excites me.",
+      "translation": "AI agentları geliştirme fikri beni heyecanlandırıyor.",
+      "aliases": [
+        "excite",
+        "excites",
+        "excited",
+        "exciting"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": false,
+      "word_family": {
+        "verb": {
+          "term": "excite",
+          "meaning": "heyecanlandırmak",
+          "example": "New technology excites me.",
+          "translation": "Yeni teknoloji beni heyecanlandırıyor."
+        },
+        "noun": {
+          "term": "excitement",
+          "meaning": "heyecan",
+          "example": "I could feel the excitement.",
+          "translation": "Heyecanı hissedebiliyordum."
+        },
+        "adjective": {
+          "term": "excited",
+          "meaning": "heyecanlı",
+          "example": "I'm excited about the project.",
+          "translation": "Proje için heyecanlıyım."
+        },
+        "adverb": {
+          "term": "excitedly",
+          "meaning": "heyecanla",
+          "example": "She spoke excitedly about the news.",
+          "translation": "Haber hakkında heyecanla konuştu."
+        }
+      },
+      "related_usages": [],
+      "id": 171
+    },
+    {
+      "term": "involve",
+      "meaning": "içermek / kapsamak / dahil etmek",
+      "explanation": "Bir işin veya durumun belirli bir şeyi gerektirmesi veya içermesi. involve + noun veya involve + V-ing kullanılabilir. 'The job involves working with customers' = iş müşterilerle çalışmayı içeriyor.",
+      "example": "This role involves working with different teams.",
+      "translation": "Bu rol farklı ekiplerle çalışmayı içeriyor.",
+      "aliases": [
+        "involve",
+        "involves",
+        "involved",
+        "involving"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": false,
+      "word_family": {
+        "verb": {
+          "term": "involve",
+          "meaning": "içermek; dahil etmek",
+          "example": "The job involves working with customers.",
+          "translation": "İş, müşterilerle çalışmayı içeriyor."
+        },
+        "noun": {
+          "term": "involvement",
+          "meaning": "katılım; dahil olma",
+          "example": "His involvement was important.",
+          "translation": "Onun katılımı önemliydi."
+        },
+        "adjective": {
+          "term": "involved",
+          "meaning": "dahil; karmaşık",
+          "example": "Several teams were involved.",
+          "translation": "Birden fazla ekip sürece dahildi."
+        }
+      },
+      "related_usages": [],
+      "id": 172
+    },
+    {
+      "term": "pre-prescribed",
+      "meaning": "önceden belirlenmiş / önceden tanımlanmış",
+      "explanation": "Bir kuralın, yöntemin veya sürecin önceden belirlenmiş olduğunu anlatır. Daha resmi veya teknik bir ifadedir. Bağlama göre 'predefined' veya 'predetermined' daha yaygın olabilir.",
+      "example": "The system follows a pre-prescribed set of rules.",
+      "translation": "Sistem önceden belirlenmiş bir kurallar dizisini takip ediyor.",
+      "aliases": [
+        "pre-prescribed",
+        "preprescribed"
+      ],
+      "known": false,
+      "category": "adjective",
+      "is_phrase": false,
+      "word_family": {},
+      "related_usages": [],
+      "id": 173
+    },
+    {
+      "term": "whip up",
+      "meaning": "hızlıca hazırlamak / ortaya çıkarmak",
+      "explanation": "Bir şeyi kısa sürede hazırlamak anlamında kullanılan phrasal verb. Yemek için çok yaygındır: whip up dinner = hızlıca yemek hazırlamak. Fikir, çözüm veya prototip için de kullanılabilir.",
+      "example": "I can whip up a quick prototype this afternoon.",
+      "translation": "Bu öğleden sonra hızlıca bir prototip hazırlayabilirim.",
+      "aliases": [
+        "whip up",
+        "whips up",
+        "whipped up",
+        "whipping up"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Prepare quickly",
+          "pattern": "whip up + food/thing",
+          "meaning": "Bir şeyi hızlıca hazırlamak.",
+          "example": "I can whip up some dinner.",
+          "translation": "Hızlıca bir akşam yemeği hazırlayabilirim."
+        },
+        {
+          "title": "Create emotion/support",
+          "pattern": "whip up + emotion/support",
+          "meaning": "Bir duygu/tepkiyi hızlıca körüklemek.",
+          "example": "The story whipped up public anger.",
+          "translation": "Hikâye kamuoyunda öfke yarattı."
+        }
+      ],
+      "id": 174
+    },
+    {
+      "term": "forth",
+      "meaning": "ileri / dışarı / devam ederek",
+      "explanation": "Tek başına modern günlük konuşmada çok sık değildir; çoğunlukla kalıplarda görülür. back and forth = ileri geri. and so forth = ve benzeri/devamı. bring forth = ortaya çıkarmak. set forth = açıklamak veya yola çıkmak.",
+      "example": "We went back and forth on the decision.",
+      "translation": "Karar konusunda ileri geri gidip geldik.",
+      "aliases": [
+        "forth",
+        "back and forth",
+        "and so forth",
+        "bring forth",
+        "brought forth",
+        "set forth"
+      ],
+      "known": false,
+      "category": "adverb",
+      "is_phrase": false,
+      "word_family": {},
+      "related_usages": [],
+      "id": 175
+    },
+    {
+      "term": "curated",
+      "meaning": "özenle seçilmiş / derlenmiş",
+      "explanation": "İçerik, bilgi veya ürünlerin rastgele değil, belirli bir amaç veya kalite kriterine göre seçilip düzenlendiğini anlatır. curated content = özenle seçilmiş içerik.",
+      "example": "The course includes a curated list of learning resources.",
+      "translation": "Kurs, özenle seçilmiş bir öğrenme kaynakları listesi içeriyor.",
+      "aliases": [
+        "curate",
+        "curates",
+        "curated",
+        "curating",
+        "curated content"
+      ],
+      "known": false,
+      "category": "adjective",
+      "is_phrase": false,
+      "word_family": {
+        "verb": {
+          "term": "curate",
+          "meaning": "seçip düzenlemek",
+          "example": "We curate examples for learners.",
+          "translation": "Öğrenciler için örnekleri seçip düzenliyoruz."
+        },
+        "noun": {
+          "term": "curation",
+          "meaning": "seçme ve düzenleme süreci",
+          "example": "Good curation improves the dataset.",
+          "translation": "İyi bir kürasyon veri setini geliştirir."
+        },
+        "adjective": {
+          "term": "curated",
+          "meaning": "özenle seçilmiş",
+          "example": "This is a curated list of examples.",
+          "translation": "Bu, özenle seçilmiş bir örnek listesidir."
+        }
+      },
+      "related_usages": [],
+      "id": 176
+    },
+    {
+      "term": "tie into",
+      "meaning": "bağlantılı olmak / bağlamak / ilişkili olmak",
+      "explanation": "Bir şeyi başka bir konu, sistem veya fikirle ilişkilendirmek. 'This ties into what we discussed earlier' = bu, daha önce konuştuğumuz konuyla bağlantılı. Teknik bağlamda sistemlerin birbirine bağlanması anlamında da kullanılabilir.",
+      "example": "This ties into what we discussed earlier.",
+      "translation": "Bu, daha önce konuştuğumuz konuyla bağlantılı.",
+      "aliases": [
+        "tie into",
+        "ties into",
+        "tied into",
+        "tying into"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": true,
+      "word_family": {},
+      "related_usages": [
+        {
+          "title": "Be connected to",
+          "pattern": "tie into + noun",
+          "meaning": "Bir şeyle bağlantılı olmak.",
+          "example": "Speaking English ties into my software career.",
+          "translation": "İngilizce konuşmak yazılım kariyerimle bağlantılı."
+        },
+        {
+          "title": "Connect/integrate",
+          "pattern": "tie A into B",
+          "meaning": "Bir şeyi başka bir sisteme/fikre bağlamak.",
+          "example": "We tied the service into the existing workflow.",
+          "translation": "Servisi mevcut iş akışına bağladık."
+        }
+      ],
+      "id": 177
+    },
+    {
+      "term": "succeed",
+      "meaning": "başarmak; başarılı olmak",
+      "explanation": "Bir hedefe ulaşmak veya istediğin sonucu elde etmek. Succeed in + isim/-ing sık kullanılır.",
+      "example": "I believe I will succeed.",
+      "translation": "Başaracağıma inanıyorum.",
+      "aliases": [
+        "succeeds",
+        "succeeded",
+        "succeeding"
+      ],
+      "known": false,
+      "category": "verb",
+      "is_phrase": false,
+      "word_family": {
+        "verb": {
+          "term": "succeed",
+          "meaning": "başarmak",
+          "example": "I want to succeed in my career.",
+          "translation": "Kariyerimde başarılı olmak istiyorum."
+        },
+        "noun": {
+          "term": "success",
+          "meaning": "başarı",
+          "example": "Her success came after years of hard work.",
+          "translation": "Başarısı yıllarca süren çalışmanın ardından geldi."
+        },
+        "adjective": {
+          "term": "successful",
+          "meaning": "başarılı",
+          "example": "She became a successful engineer.",
+          "translation": "Başarılı bir mühendis oldu."
+        },
+        "adverb": {
+          "term": "successfully",
+          "meaning": "başarıyla",
+          "example": "The system completed the task successfully.",
+          "translation": "Sistem görevi başarıyla tamamladı."
+        }
+      },
+      "related_usages": [],
+      "id": 178
+    }
+  ]

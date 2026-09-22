@@ -15,6 +15,86 @@ def normalize(text: str) -> str:
     return re.sub(r"\s+", " ", re.sub(r"[^a-z0-9']", " ", text)).strip()
 
 
+CATEGORIES = {"", "verb", "noun", "adjective", "adverb"}
+FAMILY_ROLES = ("verb", "noun", "adjective", "adverb")
+_FAMILY_MEMBER_FIELDS = ("meaning", "example", "translation")
+
+
+def _validate_family_member(term: str, role: str, data) -> dict:
+    if not isinstance(data, dict):
+        raise ValueError(f"{term}: word_family.{role} bir JSON nesnesi olmalı.")
+    allowed = {"term", *_FAMILY_MEMBER_FIELDS}
+    unknown = set(data) - allowed
+    if unknown:
+        raise ValueError(
+            f"{term}: word_family.{role} içinde tanınmayan alanlar: {', '.join(sorted(unknown))}."
+        )
+    member_term = data.get("term", "")
+    if not isinstance(member_term, str) or not normalize(member_term) or len(member_term) > 200:
+        raise ValueError(f"{term}: word_family.{role}.term 1–200 karakterlik bir metin olmalı.")
+    member = {"term": member_term.strip()}
+    for key in _FAMILY_MEMBER_FIELDS:
+        value = data.get(key, "")
+        if not isinstance(value, str) or len(value) > 4000:
+            raise ValueError(
+                f"{term}: word_family.{role}.{key} metin olmalı (en fazla 4000 karakter)."
+            )
+        member[key] = value.strip()
+    return member
+
+
+def _validate_word_family(term: str, data) -> dict:
+    if not isinstance(data, dict):
+        raise ValueError(f"{term}: word_family bir JSON nesnesi olmalı.")
+    unknown_roles = set(data) - set(FAMILY_ROLES)
+    if unknown_roles:
+        raise ValueError(
+            f"{term}: word_family içinde geçersiz roller: {', '.join(sorted(unknown_roles))}."
+        )
+    return {
+        role: _validate_family_member(term, role, member)
+        for role, member in data.items()
+    }
+
+
+_RELATED_USAGE_TEXT_FIELDS = ("meaning", "example", "translation")
+
+
+def _validate_related_usage(term: str, index: int, data) -> dict:
+    if not isinstance(data, dict):
+        raise ValueError(f"{term}: related_usages[{index}] bir JSON nesnesi olmalı.")
+    allowed = {"title", "pattern", *_RELATED_USAGE_TEXT_FIELDS}
+    unknown = set(data) - allowed
+    if unknown:
+        raise ValueError(
+            f"{term}: related_usages[{index}] içinde tanınmayan alanlar: {', '.join(sorted(unknown))}."
+        )
+    usage = {}
+    for key in ("title", "pattern"):
+        value = data.get(key, "")
+        if not isinstance(value, str) or not value.strip() or len(value) > 200:
+            raise ValueError(
+                f"{term}: related_usages[{index}].{key} 1–200 karakterlik bir metin olmalı."
+            )
+        usage[key] = value.strip()
+    for key in _RELATED_USAGE_TEXT_FIELDS:
+        value = data.get(key, "")
+        if not isinstance(value, str) or len(value) > 4000:
+            raise ValueError(
+                f"{term}: related_usages[{index}].{key} metin olmalı (en fazla 4000 karakter)."
+            )
+        usage[key] = value.strip()
+    return usage
+
+
+def _validate_related_usages(term: str, data) -> list:
+    if not isinstance(data, list):
+        raise ValueError(f"{term}: related_usages bir JSON listesi olmalı.")
+    if len(data) > 40:
+        raise ValueError(f"{term}: related_usages en fazla 40 öğe içerebilir.")
+    return [_validate_related_usage(term, index, item) for index, item in enumerate(data)]
+
+
 @dataclass
 class Word:
     term: str
@@ -24,6 +104,10 @@ class Word:
     translation: str = ""
     aliases: list[str] = field(default_factory=list)
     known: bool = False
+    category: str = ""
+    is_phrase: bool = False
+    word_family: dict = field(default_factory=dict)
+    related_usages: list = field(default_factory=list)
     id: int = 0
 
     @classmethod
@@ -44,7 +128,23 @@ class Word:
             not isinstance(a, str) or not normalize(a) or len(a) > 200 for a in aliases
         ):
             raise ValueError(f"{term}: alternatif yazımlar geçersiz.")
-        return cls(term=term.strip(), aliases=aliases, known=bool(data.get("known", False)), **fields)
+        category = data.get("category", "")
+        if not isinstance(category, str) or category not in CATEGORIES:
+            raise ValueError(
+                f"{term}: category alanı verb, noun, adjective, adverb değerlerinden biri olmalı veya boş bırakılmalı."
+            )
+        word_family = _validate_word_family(term, data.get("word_family", {}))
+        related_usages = _validate_related_usages(term, data.get("related_usages", []))
+        return cls(
+            term=term.strip(),
+            aliases=aliases,
+            known=bool(data.get("known", False)),
+            category=category,
+            is_phrase=bool(data.get("is_phrase", False)),
+            word_family=word_family,
+            related_usages=related_usages,
+            **fields,
+        )
 
 
 def match_words(text: str, words: list[Word]) -> list[Word]:

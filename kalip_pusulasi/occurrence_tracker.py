@@ -39,8 +39,8 @@ class OccurrenceTracker:
     def reconcile(self, words):
         active = {word.id: word for word in words if not word.known}
         retained = [
-            (active[word.id], text, queued_at)
-            for word, text, queued_at in self.pending
+            (active[word.id], text, start, end, queued_at)
+            for word, text, start, end, queued_at in self.pending
             if word.id in active
         ]
         self.pending.clear()
@@ -49,16 +49,16 @@ class OccurrenceTracker:
     def _enqueue(self, inserted, words, now):
         self.reconcile(words)
 
-        for word, sentence in inserted:
+        for word, sentence, start, end in inserted:
             if word.known:
                 continue
 
             first_ten = {
                 queued_word.id
-                for queued_word, _, _ in islice(self.pending, 10)
+                for queued_word, *_ in islice(self.pending, 10)
             }
             if word.id not in first_ten:
-                self.pending.append((word, sentence, now))
+                self.pending.append((word, sentence, start, end, now))
 
     def process_subtitle(self, source_id, index, words, now):
         words = list(words)
@@ -92,19 +92,38 @@ class OccurrenceTracker:
         self._enqueue(inserted, words, now)
         return len(inserted)
 
-    def pop(self, now, active_ids):
+    def _evict_stale(self, active_ids):
         while (
             self.pending
             and self.pending[0][0].id not in active_ids
         ):
             self.pending.popleft()
 
+    def pop(self, now, active_ids):
+        self._evict_stale(active_ids)
+
         if not self.pending or now - self.last_shown < self.dwell:
             return None
 
-        word, sentence, _ = self.pending.popleft()
+        word, sentence, start, end, _ = self.pending.popleft()
         self.last_shown = now
-        return word, sentence
+        return word, sentence, start, end
+
+    def pop_immediate(self, now, active_ids):
+        """Pop the next pending item on demand, bypassing the dwell wait.
+
+        Used only by explicit user navigation (Study Mode's "Next Hit");
+        the automatic tick-driven reveal path is unaffected and still goes
+        through pop(), so its dwell timing is unchanged.
+        """
+        self._evict_stale(active_ids)
+
+        if not self.pending:
+            return None
+
+        word, sentence, start, end, _ = self.pending.popleft()
+        self.last_shown = now
+        return word, sentence, start, end
 
     def reset(self):
         self.pending.clear()
