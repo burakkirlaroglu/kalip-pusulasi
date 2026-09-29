@@ -17,9 +17,9 @@ from .core import Word, normalize
 
 
 def data_directory() -> Path:
-    if sys.platform == "darwin":
-        return Path.home() / "Library" / "Application Support" / "KalipPusulasi"
-    return Path(os.environ.get("XDG_DATA_HOME", Path.home() / ".local" / "share")) / "KalipPusulasi"
+    data_dir = Path(__file__).resolve().parent / "data"
+    data_dir.mkdir(parents=True, exist_ok=True)
+    return data_dir
 
 
 class Store:
