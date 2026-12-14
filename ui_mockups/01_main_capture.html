@@ -1,0 +1,121 @@
+<!-- Mockup for: new MainWindow shell, "Film İzle" page (replaces app.py build_watch()) -->
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>Kalıp Pusulası — Film İzle (mockup)</title>
+<link rel="stylesheet" href="shared.css">
+</head>
+<body>
+<div class="mock-frame">
+  <div class="mock-banner">MOCKUP — <b>Ana pencere · Film İzle</b> · gerçek işlevsellik yok, yalnızca tasarım önizlemesi</div>
+
+  <div class="topbar">
+    <div class="title">Kalıp Pusulası</div>
+    <div class="status-line">
+      <span><span class="dot">●</span> Offline</span>
+      <span>128 aktif kalıp</span>
+      <span>Bugün 6 farklı kalıpla karşılaştın</span>
+    </div>
+  </div>
+
+  <div class="shell">
+    <div class="sidebar">
+      <div>
+        <div class="group-label">YAKALA</div>
+        <a class="nav-item active" href="01_main_capture.html">Film İzle</a>
+        <a class="nav-item" href="02_capture_subtitle_file.html">Altyazı Dosyası</a>
+      </div>
+      <div>
+        <div class="group-label">ANLA</div>
+        <a class="nav-item" href="07_contexts_window.html">Film Bağlamları</a>
+      </div>
+      <div>
+        <div class="group-label">ALIŞTIR</div>
+        <a class="nav-item" href="03_practice_quick_recall.html">Hızlı Tekrar</a>
+        <a class="nav-item" href="04_practice_vocab_lab.html">Kelime Laboratuvarı</a>
+        <a class="nav-item" href="05_vocabulary_manager.html">Kelimelerim</a>
+      </div>
+    </div>
+
+    <div class="content">
+      <div class="content-main">
+        <h1>Film İzle</h1>
+        <p class="hint">Apple TV'de İngilizce altyazıyı aç. İlk denemede pencere modunu kullan.</p>
+
+        <div class="subtitle-area">
+          Despite feeling tired, she decided to <span class="highlight">give it a try</span>.
+        </div>
+
+        <div class="panel">
+          <div class="btn-row" style="margin-bottom:12px;">
+            <span class="btn primary">1. Pencereleri bul / yenile</span>
+          </div>
+          <div class="field" style="max-width:360px;">
+            <label>Pencere</label>
+            <select><option>Apple TV — Living Room (4K)</option></select>
+          </div>
+          <div class="btn-row">
+            <span class="btn primary">2. Takibi başlat</span>
+            <span class="btn disabled">Durdur</span>
+            <span class="btn">Tam Sayfa Çalış</span>
+            <span class="btn">Üstte küçük pencereyi aç</span>
+          </div>
+        </div>
+
+        <div class="panel">
+          <h2>Altyazı Alanı</h2>
+          <p class="hint" style="margin-bottom:6px;">Altyazı alanı: pencerenin alt %35'i</p>
+          <input type="range" style="width:100%;" value="65">
+          <p class="status">Önizlemede iki altyazı satırı da görünmeli. Gerekirse sürgüyü sola çek.</p>
+        </div>
+
+        <div class="panel">
+          <h2>Önizleme</h2>
+          <div style="background:#0d1014; border-radius:8px; min-height:110px; display:flex; align-items:center; justify-content:center; color:var(--text-faint);">
+            (ekran görüntüsü önizlemesi)
+          </div>
+          <p class="status" style="margin-top:8px;">Takip açık · Kullanımlar kaydediliyor.</p>
+        </div>
+      </div>
+
+      <div class="content-side">
+        <div class="flashcard">
+          <div class="tag">HATIRLAMA KARTIN</div>
+          <div class="term">give it a try</div>
+          <div class="meaning">bir denemek / şans vermek</div>
+          <div class="explanation">Sonuçtan emin olmasan da denemeyi önerir.</div>
+          <div class="example">I'm not sure, but I'll give it a try.</div>
+          <div class="translation">Emin değilim ama bir deneyeceğim.</div>
+          <div class="quote">Filmde: "Despite feeling tired, she decided to give it a try."</div>
+          <div class="btn-row" style="margin-top:8px;">
+            <span class="btn">Anlamı gizle</span>
+            <span class="btn">Tekrar</span>
+            <span class="btn primary">Biliyorum ✓</span>
+          </div>
+        </div>
+
+        <div class="panel">
+          <h2>Sıradaki 3 Kart</h2>
+          <div style="display:flex; flex-direction:column; gap:8px;">
+            <div class="queue-item">
+              <div class="q-term">1. figure out</div>
+              <div class="q-meaning">çözmek, anlamak</div>
+              <div class="q-explanation">Bilgiyi birleştirerek sonuca ulaşmak.</div>
+            </div>
+            <div class="queue-item">
+              <div class="q-term">2. come across</div>
+              <div class="q-meaning">rastlamak, tesadüfen bulmak</div>
+            </div>
+            <div class="queue-item">
+              <div class="q-term">3. used to</div>
+              <div class="q-meaning">eskiden ...-irdi</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

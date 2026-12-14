@@ -1,0 +1,54 @@
+<!-- Index for the Kalıp Pusulası UI redesign mockups. Open this file in a browser to navigate all screens. -->
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>Kalıp Pusulası — UI Mockup Dizini</title>
+<link rel="stylesheet" href="shared.css">
+<style>
+  .wrap { max-width: 760px; margin: 50px auto; padding: 0 24px; }
+  ul { list-style: none; padding: 0; }
+  li { margin-bottom: 10px; }
+  li a {
+    display: block;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 14px 18px;
+    text-decoration: none;
+    color: var(--text);
+  }
+  li a:hover { border-color: var(--gold); }
+  li .path { color: var(--text-faint); font-size: 12px; }
+  .group { color: var(--gold); font-size: 12px; font-weight: 700; letter-spacing: 1.5px; margin: 22px 0 8px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1 style="font-size:26px;">Kalıp Pusulası — Yeni UI Tasarımı (Mockuplar)</h1>
+  <p class="hint">
+    Bu sayfalar statik HTML önizlemeleridir — gerçek uygulama koduna
+    dokunulmamıştır. Renk paleti <code>app.py</code>'deki mevcut
+    stylesheet'ten birebir alınmıştır. Her sayfa, yeni ana pencere kabuğunu
+    (üst durum çubuğu + YAKALA / ANLA / ALIŞTIR kenar çubuğu) veya ayrı bir
+    pencereyi (Study Mode, Film Bağlamları, Mini Mod) temsil eder.
+  </p>
+
+  <div class="group">ANA PENCERE — YENİ KABUK</div>
+  <ul>
+    <li><a href="01_main_capture.html">Film İzle <span class="path">— canlı yakalama + bağlamsal kart paneli</span></a></li>
+    <li><a href="02_capture_subtitle_file.html">Altyazı Dosyası <span class="path">— SRT/VTT oynatma + bağlamsal kart paneli</span></a></li>
+    <li><a href="03_practice_quick_recall.html">Hızlı Tekrar <span class="path">— kart artık ana içerik, yan panel yok</span></a></li>
+    <li><a href="04_practice_vocab_lab.html">Kelime Laboratuvarı <span class="path">— kategori filtresi, kart, aile/kullanım bölümleri</span></a></li>
+    <li><a href="05_vocabulary_manager.html">Kelimelerim <span class="path">— yeniden tasarlandı: liste + form, JSON gelişmiş seçenek olarak kaldı</span></a></li>
+  </ul>
+
+  <div class="group">AYRI PENCERELER</div>
+  <ul>
+    <li><a href="06_study_mode.html">Tam Sayfa Çalışma (Study Mode) <span class="path">— okuma öncelikli kart + AI panel</span></a></li>
+    <li><a href="07_contexts_window.html">Film Bağlamları <span class="path">— kayıtlı kullanımlar + AI açıklama</span></a></li>
+    <li><a href="08_floating_mini_card.html">Mini Mod <span class="path">— küçük sürüklenebilir pencere</span></a></li>
+  </ul>
+</div>
+</body>
+</html>

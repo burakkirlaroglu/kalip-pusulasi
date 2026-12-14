@@ -1,0 +1,71 @@
+<!-- Mockup for: ContextWindow (contexts_window.py) — separate dialog/window, restyled only, structure/behavior unchanged -->
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>Kalıp Pusulası — Film Bağlamları (mockup)</title>
+<link rel="stylesheet" href="shared.css">
+</head>
+<body>
+<div class="mock-banner">MOCKUP — <b>Film Bağlamları (ayrı pencere)</b> · gerçek işlevsellik yok, yalnızca tasarım önizlemesi</div>
+
+<div class="window-chrome">
+  <div class="window-titlebar">Kalıp Pusulası · Film bağlamları</div>
+  <div class="window-body">
+    <p class="hint">Bir kalıp seç; kaydedilen gerçek kullanımını önceki ve sonraki altyazıyla birlikte oku.</p>
+
+    <div style="display:flex; gap:10px; align-items:center; margin-bottom:14px;">
+      <span>Film / oturum:</span>
+      <select style="flex:1; max-width:340px;"><option>Inception (2010) · 2026-10-09 · #3</option></select>
+      <span class="btn">Yenile</span>
+    </div>
+
+    <div class="two-col">
+      <div class="col" style="flex:1; max-width:220px;">
+        <input type="text" placeholder="Kalıp veya Türkçe anlam ara…" style="width:100%; background:var(--panel); border:1px solid var(--border-strong); border-radius:7px; padding:8px; color:var(--text); margin-bottom:10px;">
+        <div class="panel" style="padding:6px;">
+          <div style="padding:8px 10px; background:#2a2712; border-radius:6px; color:var(--gold);">figure out</div>
+          <div style="padding:8px 10px;">come across</div>
+          <div style="padding:8px 10px;">used to ✓</div>
+          <div style="padding:8px 10px;">get his hands on</div>
+        </div>
+      </div>
+
+      <div class="col" style="flex:3;">
+        <p style="margin:0 0 10px;">figure out — çözmek, anlamak<br><span style="color:var(--text-faint); font-size:13px;">Seçili filmde 7 kullanım kaydı.</span></p>
+
+        <table class="list" style="margin-bottom:10px;">
+          <thead><tr><th>Film / oturum</th><th>Satır</th><th>Eşleşme</th><th>Altyazı</th></tr></thead>
+          <tbody>
+            <tr class="selected"><td>Inception</td><td>142</td><td>figured out</td><td>He finally figured out what went wrong.</td></tr>
+            <tr><td>Inception</td><td>189</td><td>figure it out</td><td>We'll figure it out together.</td></tr>
+          </tbody>
+        </table>
+
+        <div class="btn-row" style="margin-bottom:10px;">
+          <span class="btn">← Önceki</span>
+          <span class="status" style="align-self:center;">1–2 / 7</span>
+          <span class="btn">Sonraki →</span>
+        </div>
+
+        <div class="panel" style="margin-bottom:10px;">
+          <div style="color:var(--text-caption); font-size:11px; font-weight:700; letter-spacing:1px;">ÖNCEKİ</div>
+          <p style="margin:2px 0 8px; color:var(--text-faint);">It took him almost an hour.</p>
+          <div style="color:var(--text-caption); font-size:11px; font-weight:700; letter-spacing:1px;">MEVCUT</div>
+          <p style="margin:2px 0 8px;">He finally <span class="highlight">figured out</span> what went wrong.</p>
+          <div style="color:var(--text-caption); font-size:11px; font-weight:700; letter-spacing:1px;">SONRAKİ</div>
+          <p style="margin:2px 0 0; color:var(--text-faint);">Sonraki satır yok veya henüz okunmadı.</p>
+        </div>
+
+        <div class="btn-row" style="margin-bottom:8px;">
+          <span class="btn primary">AI ile açıkla</span>
+        </div>
+        <div class="panel">
+          <p style="margin:0;">Bu kullanım için AI açıklaması iste: "AI ile açıkla" düğmesine bas.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

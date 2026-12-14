@@ -1,4 +1,5 @@
 """Real Qt widgets, no real Mac capture. QT_QPA_PLATFORM=offscreen is useful in CI."""
+import json
 import tempfile
 import unittest
 from pathlib import Path
@@ -67,15 +68,28 @@ class UITests(unittest.TestCase):
         self.assertTrue(w.auto.isActive())
         w.tabs.setCurrentIndex(2)
         self.assertFalse(w.auto.isActive())
-        w.bulk.setPlainText('check in | kayıt yaptırmak | Yeni örnek. | We check in today. | Bugün kayıt yaptırıyoruz.')
+        w.bulk.setPlainText(json.dumps([{
+            'term': 'check in',
+            'meaning': 'kayıt yaptırmak',
+            'explanation': 'Yeni örnek.',
+            'example': 'We check in today.',
+            'translation': 'Bugün kayıt yaptırıyoruz.',
+        }]))
         w.add_words()
         self.assertEqual(len(w.words), 41)
         w.search.setText('check in')
         self.assertEqual(w.table.rowCount(), 1)
         w.table.selectRow(0)
         self.assertEqual(w.current.term, 'check in')
-        w.edit_selected()
-        self.assertIn('We check in today.', w.bulk.toPlainText())
+        # Selecting a row auto-loads it into the structured edit form.
+        self.assertEqual(w.form_term.text(), 'check in')
+        self.assertEqual(w.form_example.text(), 'We check in today.')
+        w.form_meaning.setText('yeni anlam')
+        w.save_form_card()
+        self.assertEqual(
+            next(x for x in w.store.words() if x.term == 'check in').meaning,
+            'yeni anlam',
+        )
         w.show_floating()
         self.assertTrue(w.floating.isVisible())
         self.assertEqual(w.floating.card.term.text(), 'check in')

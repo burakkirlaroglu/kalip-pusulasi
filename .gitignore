@@ -10,3 +10,290 @@ __pycache__/
 .env
 .env.*
 !.env.example
+
+
+# ==========================================
+# Python Bytecode & Cache
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pytype/
+.pyre/
+.hypothesis/
+.cache/
+.ipynb_checkpoints/
+
+# ==========================================
+# Virtual Environments
+# ==========================================
+.venv/
+venv/
+env/
+ENV/
+.virtualenv/
+.conda/
+.python_history
+.direnv/
+.envrc
+
+# ==========================================
+# Environment Variables
+# ==========================================
+.env
+.env.*
+!.env.example
+!.env.template
+!.env.sample
+
+# ==========================================
+# Secrets & Credentials
+# ==========================================
+secrets/
+credentials/
+.secrets/
+.credentials/
+
+secrets.json
+secrets.yaml
+secrets.yml
+secrets.toml
+secrets.ini
+credentials.json
+credentials.yaml
+credentials.yml
+credentials.toml
+auth.json
+token.json
+tokens.json
+api_keys.json
+service-account*.json
+service_account*.json
+client_secret*.json
+*.secret
+*.secrets
+
+# ==========================================
+# Private Keys & Certificates
+# ==========================================
+.ssh/
+.gnupg/
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa
+id_ed25519
+id_ecdsa
+.netrc
+.git-credentials
+.htpasswd
+
+# ==========================================
+# Claude Code
+# ==========================================
+.claude/
+.claude.json
+.claude.json.*
+CLAUDE.md
+CLAUDE.local.md
+
+# ==========================================
+# OpenAI Codex
+# ==========================================
+.codex/
+.codex-home/
+.codex.json
+AGENTS.md
+AGENTS.override.md
+
+# ==========================================
+# Other AI Coding Tools & MCP
+# ==========================================
+.cursor/
+.cursorrules
+.windsurf/
+.windsurfrules
+.aider*
+.continue/
+.augment/
+.gemini/
+.agents/
+.mcp/
+.mcp.json
+mcp.json
+mcp_config.json
+claude_desktop_config.json
+.agent_state/
+.agent_workspaces/
+.llm_cache/
+.prompt_cache/
+
+# ==========================================
+# Cloud & Deployment Credentials
+# ==========================================
+.aws/
+.azure/
+.gcloud/
+.kube/
+.docker/
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+.npmrc
+.pypirc
+
+# ==========================================
+# Local Configuration
+# ==========================================
+config.local.*
+settings.local.*
+settings_local.py
+local_settings.py
+docker-compose.override.yml
+docker-compose.override.yaml
+compose.override.yml
+compose.override.yaml
+
+# ==========================================
+# Databases & Backups
+# ==========================================
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.dump
+*.bak
+*.backup
+*.old
+*.orig
+backups/
+
+# ==========================================
+# Logs & Runtime Data
+# ==========================================
+logs/
+*.log
+*.log.*
+*.pid
+*.sock
+sessions/
+audit_logs/
+traces/
+checkpoints/
+crash_reports/
+tmp/
+temp/
+*.tmp
+*.swp
+*.swo
+
+# ==========================================
+# Private Data & Generated Outputs
+# ==========================================
+/private/
+/personal/
+/workspace/
+/uploads/
+/exports/
+/outputs/
+/media/
+/screenshots/
+/transcripts/
+/local_data/
+cookies.json
+cookies.txt
+storage_state.json
+playwright/.auth/
+
+# ==========================================
+# Build & Distribution
+# ==========================================
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+wheels/
+pip-wheel-metadata/
+MANIFEST
+
+# ==========================================
+# Testing & Coverage
+# ==========================================
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.tox/
+.nox/
+test-results/
+playwright-report/
+.hypothesis/
+
+# ==========================================
+# IDE & Editor Settings
+# ==========================================
+.idea/
+.vscode/
+.history/
+*.iml
+*.sublime-workspace
+
+# ==========================================
+# Node.js & Frontend
+# ==========================================
+node_modules/
+.next/
+.nuxt/
+.parcel-cache/
+.vite/
+.turbo/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ==========================================
+# Operating System Files
+# ==========================================
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100/
+.Trashes/
+Thumbs.db
+Desktop.ini
+
+# ==========================================
+# Archives & Local Packages
+# ==========================================
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.rar
+*.7z
+
+# ==========================================
+# Private Development Notes
+# ==========================================
+PRIVATE_NOTES.md
+PERSONAL_NOTES.md
+LOCAL_NOTES.md
+WORK_START_PROMPT.md
+/private_notes/
+/chat_history/
+/conversation_history/

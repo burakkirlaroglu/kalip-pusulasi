@@ -14,12 +14,12 @@ from PySide6.QtGui import QFont, QPixmap
 from PySide6.QtWidgets import (
     QAbstractItemView,
     QApplication,
+    QCheckBox,
     QComboBox,
     QFileDialog,
     QFrame,
     QHBoxLayout,
     QHeaderView,
-    QLabel,
     QLineEdit,
     QMainWindow,
     QMessageBox,
@@ -153,6 +153,34 @@ QScrollArea#subtitleArea {
     background: #171c22;
     border: 1px solid #566577;
     border-radius: 8px;
+}
+
+QWidget#sidebar { background: #1b2027; border-right: 1px solid #46515f; }
+QLabel#sidebarGroup {
+    color: #6b7684;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    padding: 6px 2px 2px;
+}
+QPushButton#navItem {
+    text-align: left;
+    background: transparent;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    padding: 9px 10px;
+}
+QPushButton#navItem:hover { border-color: #566577; }
+QPushButton#navItem:checked {
+    background: #f6c85f;
+    color: #171c22;
+    font-weight: 600;
+}
+QPushButton#advancedToggle {
+    text-align: left;
+    background: transparent;
+    border: 1px dashed #46515f;
+    color: #f6c85f;
 }
 
 QFrame#queuePreview {
@@ -376,7 +404,7 @@ class MainWindow(QMainWindow):
         self.closed_store = False
 
         self.setWindowTitle("Kalıp Pusulası · Offline")
-        self.resize(1100, 840)
+        self.resize(1260, 860)
         self.build_ui()
         self.floating = FloatingCard()
         self.study_window = StudyModeWindow(self)
@@ -428,18 +456,37 @@ class MainWindow(QMainWindow):
     def build_ui(self):
         root = QWidget()
         outer = QVBoxLayout(root)
-        outer.setContentsMargins(25, 22, 25, 22)
-        outer.setSpacing(15)
+        outer.setContentsMargins(0, 0, 0, 0)
+        outer.setSpacing(0)
 
-        outer.addWidget(label("Kalıp Pusulası", "title"))
+        top_bar = QHBoxLayout()
+        top_bar.setContentsMargins(25, 18, 25, 14)
+        top_bar.addWidget(label("Kalıp Pusulası", "title"))
+        top_bar.addStretch(1)
         self.summary = label("", "subtitle")
-        outer.addWidget(self.summary)
+        top_bar.addWidget(self.summary)
+        outer.addLayout(top_bar)
+
+        shell = QHBoxLayout()
+        shell.setContentsMargins(0, 0, 0, 0)
+        shell.setSpacing(0)
+        shell.addWidget(self.build_sidebar())
+
+        content = QWidget()
+        content_layout = QVBoxLayout(content)
+        content_layout.setContentsMargins(20, 10, 25, 18)
+        content_layout.setSpacing(12)
 
         area, self.large_subtitle = subtitle_panel()
-        outer.addWidget(area)
+        self.subtitle_area_widget = area
+        content_layout.addWidget(area)
 
         columns = QHBoxLayout()
         self.tabs = QTabWidget()
+        # The sidebar replaces the visible tab strip, but QTabWidget itself
+        # stays the real page-switching mechanism (setCurrentIndex/tabText/
+        # currentChanged), so existing index-based navigation keeps working.
+        self.tabs.tabBar().setVisible(False)
         self.tabs.addTab(self.build_watch(), "Filmle tekrar")
         self.tabs.addTab(self.build_practice(), "Hızlı tekrar")
         self.tabs.addTab(self.build_vocabulary(), "Kelimelerim")
@@ -449,28 +496,42 @@ class MainWindow(QMainWindow):
         self.tabs.currentChanged.connect(self.tab_changed)
         columns.addWidget(self.tabs, 3)
 
-        right = QVBoxLayout()
-        right.addWidget(
+        self.side_panel = QWidget()
+        self.side_panel.setObjectName("sidePanel")
+        side_layout = QVBoxLayout(self.side_panel)
+        side_layout.setContentsMargins(0, 0, 0, 0)
+        side_layout.addWidget(
             button("Üstte küçük pencereyi aç", self.show_floating)
         )
+
         self.card = Card()
-        scroll = QScrollArea()
-        scroll.setWidgetResizable(True)
-        scroll.setWidget(self.card)
-        right.addWidget(scroll, 1)
+        self.card_scroll = QScrollArea()
+        self.card_scroll.setWidgetResizable(True)
+        self.card_scroll.setWidget(self.card)
+        self.card_scroll.setMaximumWidth(640)
+
+        # The single shared Card widget is reparented between this slot and
+        # Hızlı Tekrar's own slot on tab change (see _sync_contextual_panels)
+        # rather than duplicated, so render_card() keeps updating one object.
+        self.side_card_slot = QVBoxLayout()
+        side_layout.addLayout(self.side_card_slot, 1)
 
         self.family_label = label("", "subtitle")
         self.family_label.setVisible(False)
-        right.addWidget(self.family_label)
+        self.side_family_slot = QVBoxLayout()
+        side_layout.addLayout(self.side_family_slot)
 
         self.tip = label(
             "Bir cümle de sen kur: Despite feeling tired, I studied English.",
             "subtitle",
         )
-        right.addWidget(self.tip)
-        columns.addLayout(right, 2)
+        side_layout.addWidget(self.tip)
+        columns.addWidget(self.side_panel, 2)
 
-        outer.addLayout(columns, 1)
+        content_layout.addLayout(columns, 1)
+        shell.addWidget(content, 1)
+        outer.addLayout(shell, 1)
+
         outer.addWidget(
             label(
                 "Offline • Ses/görüntü kaydı yok • "
@@ -483,6 +544,68 @@ class MainWindow(QMainWindow):
         context_menu = self.menuBar().addMenu("Bağlamlar")
         context_action = context_menu.addAction("Film bağlamlarını aç")
         context_action.triggered.connect(self.show_contexts)
+
+        self._sync_contextual_panels(self.tabs.currentIndex())
+
+    def build_sidebar(self):
+        sidebar = QWidget()
+        sidebar.setObjectName("sidebar")
+        sidebar.setFixedWidth(210)
+        layout = QVBoxLayout(sidebar)
+        layout.setContentsMargins(10, 18, 10, 18)
+        layout.setSpacing(16)
+
+        self._nav_buttons = {}
+
+        def add_group(title, entries):
+            layout.addWidget(label(title, "sidebarGroup"))
+            for text, index, handler in entries:
+                nav_button = QPushButton(text)
+                nav_button.setObjectName("navItem")
+                if index is not None:
+                    nav_button.setCheckable(True)
+                    nav_button.clicked.connect(
+                        lambda _checked=False, i=index: self.tabs.setCurrentIndex(i)
+                    )
+                    self._nav_buttons[index] = nav_button
+                else:
+                    nav_button.clicked.connect(handler)
+                layout.addWidget(nav_button)
+
+        add_group("YAKALA", [
+            ("Film İzle", 0, None),
+            ("Altyazı Dosyası", 3, None),
+        ])
+        add_group("ANLA", [
+            ("Film Bağlamları", None, self.show_contexts),
+        ])
+        add_group("ALIŞTIR", [
+            ("Hızlı Tekrar", 1, None),
+            ("Kelime Laboratuvarı", 4, None),
+            ("Kelimelerim", 2, None),
+        ])
+
+        layout.addStretch(1)
+        return sidebar
+
+    def _sync_contextual_panels(self, index):
+        """Capture pages (Film İzle / Altyazı Dosyası) keep the shared
+        flashcard + family hint in the side panel; Hızlı Tekrar hosts the
+        same Card widget as its own primary content; Kelimelerim hosts the
+        family hint inline. Reparenting the existing widgets (rather than
+        duplicating them) keeps a single source of truth in sync with
+        render_card()."""
+        self.subtitle_area_widget.setVisible(index in (0, 3))
+        self.side_panel.setVisible(index in (0, 3))
+
+        card_target = self.practice_card_slot if index == 1 else self.side_card_slot
+        card_target.addWidget(self.card_scroll)
+
+        family_target = self.vocab_family_slot if index == 2 else self.side_family_slot
+        family_target.addWidget(self.family_label)
+
+        for position, nav_button in self._nav_buttons.items():
+            nav_button.setChecked(position == index)
 
     def build_watch(self):
         page = QWidget()
@@ -561,6 +684,17 @@ class MainWindow(QMainWindow):
                 "subtitle",
             )
         )
+
+        card_row = QHBoxLayout()
+        card_row.addStretch(1)
+        # Populated with the shared Card widget on tab change, see
+        # _sync_contextual_panels — this page is the card's primary display
+        # while active, unlike the capture pages' side-panel placement.
+        self.practice_card_slot = QVBoxLayout()
+        card_row.addLayout(self.practice_card_slot, 0)
+        card_row.addStretch(1)
+        layout.addLayout(card_row)
+
         layout.addWidget(button("Bir kart getir", self.next_card, True))
 
         self.auto_button = button("Otomatik tekrar", self.toggle_auto)
@@ -584,32 +718,24 @@ class MainWindow(QMainWindow):
 
     def build_vocabulary(self):
         page = QWidget()
-        layout = QVBoxLayout(page)
-        layout.addWidget(
+        outer = QHBoxLayout(page)
+
+        # -- left: search + list + batch actions --------------------------
+        left = QVBoxLayout()
+        left.addWidget(
             label(
-                "Her satıra: kalıp | Türkçesi | açıklama | "
-                "örnek | örneğin Türkçesi",
+                "Film izlerken bulduğun kalıpları burada yönet.",
                 "subtitle",
             )
-        )
-
-        self.bulk = QPlainTextEdit()
-        self.bulk.setPlaceholderText(
-            "in spite of | …-e rağmen | İsim veya -ing alır. | "
-            "In spite of the rain, I went out. | Yağmura rağmen çıktım."
-        )
-        self.bulk.setMaximumHeight(120)
-        layout.addWidget(self.bulk)
-        layout.addWidget(
-            button("Ekle / dolu alanları güncelle", self.add_words, True)
         )
 
         self.search = QLineEdit()
         self.search.setPlaceholderText("Kalıp veya Türkçe anlam ara…")
         self.search.textChanged.connect(self.render_table)
-        layout.addWidget(self.search)
+        left.addWidget(self.search)
 
         self.table = QTableWidget(0, 3)
+        self.table.setMinimumWidth(300)
         self.table.setHorizontalHeaderLabels(["Kalıp", "Türkçesi", "Durum"])
         header = self.table.horizontalHeader()
         header.setSectionResizeMode(0, QHeaderView.ResizeMode.ResizeToContents)
@@ -625,46 +751,141 @@ class MainWindow(QMainWindow):
             QAbstractItemView.EditTrigger.NoEditTriggers
         )
         self.table.itemSelectionChanged.connect(self.preview_selected)
-        layout.addWidget(self.table, 1)
+        left.addWidget(self.table, 1)
 
-        layout.addLayout(
+        left.addLayout(
             row(
-                button("Düzenle", self.edit_selected),
                 button("Biliyorum / geri al", self.toggle_selected),
                 button("Sil", self.delete_selected),
             )
         )
-        layout.addLayout(
+        left.addLayout(
             row(
                 button("Kartları dışa aktar", self.export_words),
                 button("Kartları içe aktar", self.import_words),
             )
         )
         self.word_status = label(
-            "JSON dışa aktarma kartları içerir; film bağlamlarını içermez.",
+            "Soldan bir kalıp seç (form dolar) veya sağdaki formla yeni kart ekle.",
             "status",
         )
-        layout.addWidget(self.word_status)
-        self.bulk.setPlaceholderText('[\n  {\n    "term": "give it a try",\n    "meaning": "bir denemek / şans vermek",\n    "explanation": "Sonuçtan emin olmasan da denemeyi önerir.",\n    "example": "I\'m not sure, but I\'ll give it a try.",\n    "translation": "Emin değilim ama bir deneyeceğim.",\n    "aliases": [\n      "gave it a try",\n      "giving it a try"\n    ]\n  }\n]')
-        self.bulk.setMinimumHeight(190)
-        self.bulk.setMaximumHeight(320)
+        left.addWidget(self.word_status)
 
-        for widget in page.findChildren(QLabel):
-            if widget.text().startswith("Her satıra:"):
-                widget.setText(
-                    "JSON yapıştır: tek kart için {...}, "
-                    "çoklu kart için [{...}, {...}]."
-                )
+        # -- right: structured add/edit form -------------------------------
+        right = QVBoxLayout()
+        right.addWidget(label("KART DÜZENLE", "sectionTitle"))
 
-        for widget in page.findChildren(QPushButton):
-            if widget.text() == "Ekle / dolu alanları güncelle":
-                widget.setText("JSON kartlarını kaydet")
+        self.form_term = QLineEdit()
+        self.form_term.setPlaceholderText("örn. give it a try")
+        right.addLayout(self._form_field("Kalıp (term)", self.form_term))
 
-        self.word_status.setText(
-            "1–5000 kart ekleyebilirsin. Aynı term güncellenir. "
-            "Gönderilmeyen alanlar ve Biliyorum durumu korunur."
+        category_row = QHBoxLayout()
+        self.form_category = QComboBox()
+        for text, value in (
+            ("Yok", ""),
+            ("Fiil (Verb)", "verb"),
+            ("İsim (Noun)", "noun"),
+            ("Sıfat (Adjective)", "adjective"),
+            ("Zarf (Adverb)", "adverb"),
+        ):
+            self.form_category.addItem(text, value)
+        category_row.addLayout(self._form_field("Kategori", self.form_category), 1)
+
+        self.form_is_phrase = QCheckBox("Kalıp / Öbek (Phrase)")
+        phrase_column = QVBoxLayout()
+        phrase_column.addWidget(label(" ", "subtitle"))
+        phrase_column.addWidget(self.form_is_phrase)
+        category_row.addLayout(phrase_column, 1)
+        right.addLayout(category_row)
+
+        self.form_meaning = QLineEdit()
+        right.addLayout(self._form_field("Türkçe anlam", self.form_meaning))
+
+        self.form_explanation = QPlainTextEdit()
+        self.form_explanation.setMaximumHeight(70)
+        right.addLayout(self._form_field("Açıklama", self.form_explanation))
+
+        self.form_example = QLineEdit()
+        right.addLayout(self._form_field("Örnek cümle", self.form_example))
+
+        self.form_translation = QLineEdit()
+        right.addLayout(self._form_field("Örneğin Türkçesi", self.form_translation))
+
+        self.form_aliases = QLineEdit()
+        self.form_aliases.setPlaceholderText("gave it a try, giving it a try")
+        right.addLayout(
+            self._form_field(
+                "Eşanlamlı / çekim biçimleri (virgülle ayır)", self.form_aliases
+            )
         )
+
+        right.addLayout(
+            row(
+                button("Kaydet", self.save_form_card, True),
+                button("Yeni kart", self.new_card_form),
+            )
+        )
+
+        # Reparented to this slot only while Kelimelerim is the active tab,
+        # see _sync_contextual_panels — reuses the same family_label/
+        # format_word_family() the capture side panel shows.
+        self.vocab_family_container = QWidget()
+        self.vocab_family_slot = QVBoxLayout(self.vocab_family_container)
+        self.vocab_family_slot.setContentsMargins(0, 6, 0, 0)
+        right.addWidget(self.vocab_family_container)
+
+        self.advanced_toggle = button(
+            "▸ Gelişmiş: JSON ile toplu ekle / aktar", self.toggle_advanced_json
+        )
+        self.advanced_toggle.setObjectName("advancedToggle")
+        right.addWidget(self.advanced_toggle)
+
+        self.advanced_container = QWidget()
+        advanced_layout = QVBoxLayout(self.advanced_container)
+        advanced_layout.setContentsMargins(0, 8, 0, 0)
+        advanced_layout.addWidget(
+            label(
+                "JSON yapıştır: tek kart için {...}, çoklu kart için "
+                "[{...}, {...}]. 1–5000 kart ekleyebilirsin; aynı term "
+                "güncellenir, gönderilmeyen alanlar korunur.",
+                "subtitle",
+            )
+        )
+        self.bulk = QPlainTextEdit()
+        self.bulk.setPlaceholderText(
+            '[\n  {\n    "term": "give it a try",\n'
+            '    "meaning": "bir denemek / şans vermek",\n'
+            '    "explanation": "Sonuçtan emin olmasan da denemeyi önerir.",\n'
+            '    "example": "I\'m not sure, but I\'ll give it a try.",\n'
+            '    "translation": "Emin değilim ama bir deneyeceğim.",\n'
+            '    "aliases": [\n      "gave it a try",\n      "giving it a try"\n    ]\n  }\n]'
+        )
+        self.bulk.setMinimumHeight(140)
+        self.bulk.setMaximumHeight(240)
+        advanced_layout.addWidget(self.bulk)
+        advanced_layout.addWidget(button("JSON kartlarını kaydet", self.add_words))
+        self.advanced_container.setVisible(False)
+        right.addWidget(self.advanced_container)
+
+        right.addStretch(1)
+
+        outer.addLayout(left, 3)
+        outer.addLayout(right, 4)
         return page
+
+    @staticmethod
+    def _form_field(caption, widget):
+        column = QVBoxLayout()
+        column.addWidget(label(caption, "subtitle"))
+        column.addWidget(widget)
+        return column
+
+    def toggle_advanced_json(self):
+        visible = not self.advanced_container.isVisible()
+        self.advanced_container.setVisible(visible)
+        self.advanced_toggle.setText(
+            ("▾" if visible else "▸") + " Gelişmiş: JSON ile toplu ekle / aktar"
+        )
 
     def build_subtitles(self):
         page = QWidget()
@@ -916,7 +1137,7 @@ class MainWindow(QMainWindow):
             self.auto.start(self.pace.value() * 1000)
             self.next_card()
 
-    def tab_changed(self, _index):
+    def tab_changed(self, index):
         if not hasattr(self, "auto"):
             return
         self.stop_auto()
@@ -929,6 +1150,7 @@ class MainWindow(QMainWindow):
         self.live_text = ""
         self.render_subtitle()
         self.refresh_queue_preview()
+        self._sync_contextual_panels(index)
 
     def selected_word(self):
         item = self.table.item(self.table.currentRow(), 0)
@@ -968,31 +1190,64 @@ class MainWindow(QMainWindow):
         if word:
             self.current, self.quote, self.revealed = word, "", True
             self.render_card()
+            self._load_word_into_form(word)
 
-    def edit_selected(self):
-        import json
+    def _load_word_into_form(self, word):
+        self.form_term.setText(word.term)
+        self.form_meaning.setText(word.meaning)
+        self.form_explanation.setPlainText(word.explanation)
+        self.form_example.setText(word.example)
+        self.form_translation.setText(word.translation)
+        index = self.form_category.findData(word.category)
+        self.form_category.setCurrentIndex(max(0, index))
+        self.form_is_phrase.setChecked(word.is_phrase)
+        self.form_aliases.setText(", ".join(word.aliases))
 
-        word = self.selected_word()
-        if word is None:
+    def new_card_form(self):
+        self.table.clearSelection()
+        self.form_term.clear()
+        self.form_meaning.clear()
+        self.form_explanation.clear()
+        self.form_example.clear()
+        self.form_translation.clear()
+        self.form_category.setCurrentIndex(0)
+        self.form_is_phrase.setChecked(False)
+        self.form_aliases.clear()
+        self.form_term.setFocus()
+
+    def save_form_card(self):
+        term = self.form_term.text().strip()
+        if not normalize(term):
+            self.warning("Kalıp (term) alanı zorunlu.")
             return
 
-        payload = {
-            "term": word.term,
-            "meaning": word.meaning,
-            "explanation": word.explanation,
-            "example": word.example,
-            "translation": word.translation,
-            "aliases": word.aliases,
-        }
+        existing = next(
+            (w for w in self.store.words() if normalize(w.term) == normalize(term)),
+            None,
+        )
+        data = (
+            {field: getattr(existing, field) for field in ("known", "word_family", "related_usages")}
+            if existing else {}
+        )
+        data.update({
+            "term": term,
+            "meaning": self.form_meaning.text().strip(),
+            "explanation": self.form_explanation.toPlainText().strip(),
+            "example": self.form_example.text().strip(),
+            "translation": self.form_translation.text().strip(),
+            "category": self.form_category.currentData() or "",
+            "is_phrase": self.form_is_phrase.isChecked(),
+            "aliases": [a.strip() for a in self.form_aliases.text().split(",") if a.strip()],
+        })
 
-        self.bulk.setPlainText(
-            json.dumps(payload, ensure_ascii=False, indent=2)
-        )
-        self.bulk.setFocus()
-        self.word_status.setText(
-            "JSON'u düzenleyip Kaydet'e bas. "
-            "Gönderilmeyen alanlar korunur; boş değerler alanı temizler."
-        )
+        try:
+            word = Word.from_dict(data)
+            self.store.upsert([word], merge=False)
+            self.refresh_words()
+            self.word_status.setText(f"“{term}” kaydedildi.")
+            self.new_card_form()
+        except ValueError as error:
+            self.warning(str(error))
 
     def add_words(self):
         import json
