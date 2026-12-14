@@ -8,9 +8,9 @@ Apple TV izlerken kaydettiğin İngilizce kelime ve kalıpları gösteren, **var
 - **Anlama:** kalıbın filmde geçtiği önceki/şimdiki/sonraki altyazıyı incele; istersen isteğe bağlı bir AI sağlayıcısından bağlama özel açıklama al.
 - **Alıştırma:** Hızlı tekrar, Kelime Laboratuvarı (kategoriye göre pratik) ve kelime aileleri ile aktif olarak hatırla.
 
-## PyCharm'da başlat
+## Hızlı başlat
 
-1. ZIP'i çıkart. İçindeki `kalip-pusulasi-python` klasörünü PyCharm ile aç.
+1. İçindeki `kalip-pusulasi-python` klasörünü aç.
 2. Proje için **Python 3.11 veya 3.12** kullanan bir virtualenv seç/oluştur. M1 Mac'te mümkünse ARM64 Python kullan.
 3. PyCharm'ın Terminal bölümünde, proje klasöründe çalıştır:
 
